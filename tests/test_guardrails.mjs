@@ -74,7 +74,7 @@ test('Zero missing alt attributes on img tags and videos use preload="none"', ()
     assert.match(img, /\balt="[^"]+"/i, `Image missing non-empty alt: ${img}`);
   }
   const videos = indexHtml.match(/<video\b[^>]*>/gi) || [];
-  assert.equal(videos.length, 2, 'Expected 2 lightweight showcase <video> elements');
+  assert.equal(videos.length, 1, 'Expected exactly 1 lightweight showcase <video> element (single brand spot)');
   for (const vid of videos) {
     assert.match(vid, /\bpreload="none"/i, `Video must use preload="none": ${vid}`);
     assert.match(vid, /\bposter="[^"]+"/i, `Video must declare WebP poster: ${vid}`);
@@ -132,16 +132,14 @@ test('Netlify form, robots.txt, sitemap.xml, IndexNow key, and all media assets 
     'og-image.png',
     '9d4c2b81f3a64e75b801c2d9e4f7a6b3.txt',
     'assets/foundfast-logo-128.webp',
-    'assets/foundfast-hero.webp',
-    'assets/foundfast-hero-mobile.webp',
     'assets/foundfast-geo-ai.webp',
     'assets/foundfast-geo-ai-mobile.webp',
     'assets/foundfast-speed-audit.webp',
     'assets/foundfast-speed-audit-mobile.webp',
     'assets/foundfast-indexnow-sprint.webp',
     'assets/foundfast-indexnow-sprint-mobile.webp',
-    'assets/foundfast-showreel.mp4',
-    'assets/foundfast-ai-loop.mp4'
+    'assets/foundfast-brand-spot.mp4',
+    'assets/foundfast-brand-spot-poster.webp'
   ]) {
     const p = path.join(PUBLIC, rel);
     assert.ok(fs.existsSync(p) && fs.statSync(p).size > 0, `Missing or empty public/${rel}`);
