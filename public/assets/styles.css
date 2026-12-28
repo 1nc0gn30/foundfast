@@ -414,9 +414,11 @@ button, input, select, textarea {
   letter-spacing: -0.01em;
 }
 
-.hero-brand-item svg {
+.hero-brand-item svg,
+.hero-brand-item img {
   width: 20px;
   height: 20px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -603,10 +605,17 @@ button, input, select, textarea {
   color: var(--text);
 }
 
-.engine-cell svg {
+.engine-cell svg,
+.engine-cell img {
   width: 24px;
   height: 24px;
+  object-fit: contain;
   flex-shrink: 0;
+}
+
+.engine-cell img.logo-wordmark {
+  width: auto;
+  height: 22px;
 }
 
 /* ---------- Shared Section Architecture ---------- */

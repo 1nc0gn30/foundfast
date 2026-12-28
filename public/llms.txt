@@ -1,0 +1,20 @@
+# FoundFast
+
+> Website Speed Engineering, Google Search Console GEO Audits, and IndexNow AI Search Visibility for US businesses.
+
+FoundFast delivers zero-login Mobile Google Lighthouse & AI Search baseline audits within 24 hours, read-only Google Search Console buyer-prompt audits ($149, 100% credited), and flat-rate live speed, structured data, and IndexNow implementation sprints ($495, zero monthly retainers, 100% code ownership).
+
+## Core Links
+- [Homepage & Free HTML/Schema Pre-Check Tool](https://foundfast.online/)
+- [XML Sitemap](https://foundfast.online/sitemap.xml)
+- [Crawler Permissions](https://foundfast.online/robots.txt)
+
+## Service Tiers
+- **Step 01 — Free Public Website Snapshot ($0)**: External Mobile Google Lighthouse, Core Web Vitals, LocalBusiness & FAQPage schema detection, AI crawler check, and XML sitemap verification delivered in 24 hours from your public domain URL (zero passwords, zero DNS edits).
+- **Step 02 — Search Console & AI Prompt Deep Audit ($149)**: Safe 30-second read-only Google Search Console invite, 8+ word conversational buyer prompt extraction, unindexed/canonical teardown, competitor answer-engine gap map, and 30-day execution roadmap. 100% credited toward Step 03 within 30 days.
+- **Step 03 — Live Speed, GEO & IndexNow Sprint ($495 flat / $346 after audit credit)**: 90–100 Mobile Lighthouse speed engineering, direct-answer GEO copy and verified JSON-LD structured data, IndexNow instant push configured for Bing/ChatGPT/Perplexity, 2–3 new high-intent service pages, and verified Before/After proof with 100% code ownership.
+
+## Contact
+- Website: https://foundfast.online/
+- Call or Text: +1 (948) 204-7987
+- Service Area: Nationwide United States (38+ states served)

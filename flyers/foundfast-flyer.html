@@ -131,11 +131,16 @@
     .eng {
       background: #f8fafc;
       padding: 8px 6px;
-      text-align: center;
-      font-size: 10.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 10px;
       font-weight: 700;
       color: #0f172a;
     }
+    .eng img { width: 14px; height: 14px; object-fit: contain; flex-shrink: 0; }
+    .eng img.invert-on-light { filter: invert(1); }
 
     /* 4-Col Benchmark Strip */
     .metrics {
@@ -315,12 +320,12 @@
 
   <main class="body">
     <div class="engines">
-      <div class="eng">Google &amp; Gemini</div>
-      <div class="eng">ChatGPT Search</div>
-      <div class="eng">Claude</div>
-      <div class="eng">Perplexity AI</div>
-      <div class="eng">Microsoft Bing</div>
-      <div class="eng">DuckDuckGo &amp; Apple</div>
+      <div class="eng"><img src="../public/assets/logos/google.svg" alt="Google"><span>Google</span></div>
+      <div class="eng"><img class="invert-on-light" src="../public/assets/logos/openai.svg" alt="OpenAI"><span>OpenAI</span></div>
+      <div class="eng"><img src="../public/assets/logos/claude.svg" alt="Claude"><span>Claude</span></div>
+      <div class="eng"><img src="../public/assets/logos/gemini.svg" alt="Gemini"><span>Gemini</span></div>
+      <div class="eng"><img src="../public/assets/logos/bing.svg" alt="Bing"><span>Bing</span></div>
+      <div class="eng"><img src="../public/assets/logos/duckduckgo.png" alt="DuckDuckGo"><span>DuckDuckGo</span></div>
     </div>
 
     <div class="metrics">
