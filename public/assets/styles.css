@@ -357,16 +357,18 @@ button, input, select, textarea {
 
 .hero h1 {
   margin: 0;
-  font-size: clamp(2.65rem, 6vw, 4.95rem);
+  font-size: clamp(2.55rem, 5.6vw, 4.75rem);
   font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -0.045em;
+  line-height: 1.12;
+  letter-spacing: -0.042em;
   color: var(--text);
 }
 
 .hero-accent-line {
   display: block;
-  margin-top: 6px;
+  margin-top: 2px;
+  padding-bottom: 0.16em;
+  margin-bottom: -0.16em;
   background: linear-gradient(95deg, #f8fafc 10%, #93c5fd 58%, #34d399 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -374,20 +376,48 @@ button, input, select, textarea {
 }
 
 .hero-sub {
-  margin: 24px auto 0;
+  margin: 20px auto 0;
   max-width: 58ch;
-  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  font-size: clamp(0.98rem, 1.35vw, 1.12rem);
   line-height: 1.6;
   color: var(--text-secondary);
 }
 
 .hero-cta-row {
-  margin-top: 32px;
+  margin-top: 28px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
   flex-wrap: wrap;
+}
+
+.hero-brands {
+  margin: 26px auto 0;
+  max-width: 100%;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 22px;
+}
+
+.hero-brand-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  letter-spacing: -0.01em;
+}
+
+.hero-brand-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
 }
 
 /* Full-width obsidian hero visual stage */
@@ -557,14 +587,14 @@ button, input, select, textarea {
 
 .engine-cell {
   background: #070910;
-  padding: 16px 18px;
+  padding: 20px 16px;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  font-size: 0.88rem;
+  gap: 11px;
+  font-size: 0.9rem;
   font-weight: 600;
-  color: var(--text-secondary);
+  color: #e2e8f0;
   transition: background-color 160ms var(--ease), color 160ms var(--ease);
   min-width: 0;
 }
@@ -575,8 +605,8 @@ button, input, select, textarea {
 }
 
 .engine-cell svg {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   flex-shrink: 0;
 }
 
