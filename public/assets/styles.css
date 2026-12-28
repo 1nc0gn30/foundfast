@@ -420,19 +420,22 @@ section[id],
   color: var(--emerald);
 }
 
+@media (max-width: 767px) {
+  .card-border-beam::before {
+    animation: none;
+  }
+}
+
 .section {
   padding: 72px 0;
   contain: layout style;
 }
 
-#ai-search,
-#study,
-#reviews,
 #live-check,
 #request-audit,
 #faq {
   content-visibility: auto;
-  contain-intrinsic-size: auto 1400px;
+  contain-intrinsic-size: auto 980px;
 }
 
 .section-head {

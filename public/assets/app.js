@@ -532,11 +532,25 @@
         copyText(lastChecklistText, copyChecklistBtn, 'Checklist Copied');
       });
     }
-    const scheduleIdle = window.requestIdleCallback || ((fn) => window.setTimeout(fn, 1));
-    scheduleIdle(() => {
+    let analyzerBooted = false;
+    function bootAnalyzer() {
+      if (analyzerBooted) return;
+      analyzerBooted = true;
       htmlInput.value = SAMPLE_LOCAL_HTML;
       renderAnalysis(analyzeHtml(SAMPLE_LOCAL_HTML));
-    });
+    }
+    const toolSection = document.getElementById('live-check');
+    if (toolSection && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          bootAnalyzer();
+          io.disconnect();
+        }
+      }, { rootMargin: '400px' });
+      io.observe(toolSection);
+    } else {
+      bootAnalyzer();
+    }
   }
 
   /* ---------- Tab 2: Copy-Paste Schema & GEO Regex Generator ---------- */
@@ -662,11 +676,29 @@
   }
 
   if (qaList) {
-    const scheduleIdleQa = window.requestIdleCallback || ((fn) => window.setTimeout(fn, 1));
-    scheduleIdleQa(() => {
+    let qaBooted = false;
+    function bootQa() {
+      if (qaBooted) return;
+      qaBooted = true;
       renderQaInputs();
       buildSchemaScript();
-    });
+    }
+    const genTabBtn = document.getElementById('tab-generator');
+    if (genTabBtn) {
+      genTabBtn.addEventListener('click', bootQa, { once: true });
+    }
+    const toolSectionQa = document.getElementById('live-check');
+    if (toolSectionQa && 'IntersectionObserver' in window) {
+      const ioQa = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          bootQa();
+          ioQa.disconnect();
+        }
+      }, { rootMargin: '400px' });
+      ioQa.observe(toolSectionQa);
+    } else {
+      bootQa();
+    }
     [genName, genCity, genPhone, genUrl].forEach((el) => {
       if (el) el.addEventListener('input', buildSchemaScript);
     });

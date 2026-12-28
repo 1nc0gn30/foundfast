@@ -41,7 +41,50 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=optional">
   </noscript>
 
-  <link rel="stylesheet" href="/assets/styles.css?v=7">
+  <!-- Critical Above-the-Fold CSS (Zero Render-Blocking Roundtrip, Zero CLS) -->
+  <style>
+    :root{--bg:#FAF8F3;--surface:#FFFFFF;--surface-alt:#F2EFE7;--ink:#0B192C;--ink-muted:#334459;--emerald:#0B5E58;--emerald-strong:#0B5E58;--emerald-bright:#14B8A6;--emerald-tint:#E6F4F1;--amber:#854D0E;--amber-bright:#EAB308;--border:#DDD7C9;--border-strong:#C5BDA9;--obsidian:#070D19;--obsidian-surface:#0E1B2E;--obsidian-border:#1E3250;--navy:#0B192C;--navy-muted:#C4D2E3;--navy-emerald:#34D399;--navy-amber:#FACC15;--radius-sm:8px;--radius-md:14px;--radius-lg:20px;--font-sans:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-serif:'Instrument Serif',Georgia,serif;--font-mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--max-w:1200px}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);overflow-x:hidden}
+    img,svg,video{display:block;max-width:100%}
+    a{color:inherit}
+    .sr-only{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+    .skip-link{position:absolute;left:-9999px}
+    .container{width:100%;max-width:var(--max-w);margin:0 auto;padding:0 24px}
+    .signal-bar{height:3px;background:linear-gradient(90deg,var(--navy) 0%,var(--emerald-bright) 55%,var(--amber-bright) 100%)}
+    .site-header{position:sticky;top:0;z-index:100;background:rgba(250,248,243,.94);border-bottom:1px solid var(--border)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.18rem;flex-shrink:0}
+    .brand-logo{width:36px;height:36px;border-radius:9px;object-fit:cover}
+    .brand-tag{font-family:var(--font-mono);font-size:.66rem;font-weight:700;letter-spacing:.08em;padding:3px 8px;border-radius:999px;background:var(--emerald-tint);color:var(--emerald)}
+    .site-nav{display:flex;align-items:center;gap:22px}.site-nav a{text-decoration:none;font-size:.9rem;font-weight:600;color:var(--ink-muted)}
+    .header-actions{display:flex;align-items:center;gap:10px}
+    .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);cursor:pointer}
+    .menu-btn,.mobile-nav{display:none}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:var(--radius-sm);font-weight:700;font-size:.93rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap}
+    .btn-primary{background:var(--emerald-strong);color:#FFF}.btn-secondary{background:var(--surface);color:var(--ink);border-color:var(--border-strong)}.btn-ghost-play{background:var(--emerald-tint);color:var(--emerald);border-color:rgba(11,94,88,.35)}.btn-sm{min-height:44px;padding:0 16px;font-size:.88rem}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--emerald);margin:0 0 14px}
+    .eyebrow-dot{width:7px;height:7px;border-radius:50%;background:var(--emerald);flex-shrink:0}
+    .serif-accent{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--emerald)}
+    .hero{padding:52px 0 48px;border-bottom:1px solid var(--border)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.96fr);gap:40px;align-items:center}
+    .hero-title{margin:0 0 18px;font-size:clamp(2.25rem,4.2vw,3.45rem);line-height:1.07;letter-spacing:-.03em;font-weight:800}
+    .hero-sub{margin:0 0 24px;font-size:1.04rem;line-height:1.62;color:var(--ink-muted);max-width:56ch}
+    .hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}.hero-ctas .btn{padding:0 16px;font-size:.9rem}
+    .hero-trust{display:flex;flex-wrap:wrap;gap:8px}.trust-pill{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-family:var(--font-mono);font-size:.72rem;font-weight:600;color:var(--ink-muted)}
+    .card-border-beam{position:relative;border-radius:var(--radius-lg);padding:2px;background:var(--obsidian-border);overflow:hidden}
+    .showcase-inner{position:relative;z-index:1;background:var(--obsidian);border-radius:calc(var(--radius-lg) - 2px);overflow:hidden;color:#FAF8F3}
+    .showcase-chrome{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#0C1627;border-bottom:1px solid var(--obsidian-border);font-family:var(--font-mono);font-size:.7rem;color:var(--navy-muted)}
+    .media-stage{position:relative;aspect-ratio:16/9;width:100%;background:#0A1322;overflow:hidden}.media-poster,.media-poster img{width:100%;height:100%;object-fit:cover}.media-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none}
+    .media-play-btn{position:absolute;right:14px;bottom:14px;z-index:3;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.24);background:rgba(7,13,25,.86);color:#FFF;font-family:var(--font-mono);font-size:.74rem;font-weight:700;cursor:pointer}
+    .hud-dock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--obsidian-border);border-top:1px solid var(--obsidian-border)}.hud-chip{background:#0C1627;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+    @media(max-width:1024px){.site-nav{display:none}.menu-btn{display:inline-flex}.hero-grid{grid-template-columns:1fr;gap:28px}}
+    @media(max-width:767px){.container{padding:0 18px}.header-cta,.brand-tag{display:none}.hero{padding:36px 0}.hero-ctas .btn{width:100%}}
+  </style>
+
+  <!-- Non-blocking Full Stylesheet -->
+  <link rel="stylesheet" href="/assets/styles.css?v=8" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/assets/styles.css?v=8"></noscript>
 
   <!-- Schema.org @graph (WebApplication + LocalBusiness + FAQPage) -->
   <script type="application/ld+json">
@@ -1072,6 +1115,6 @@
     </div>
   </footer>
 
-  <script src="/assets/app.js?v=4" defer></script>
+  <script src="/assets/app.js?v=5" defer></script>
 </body>
 </html>
