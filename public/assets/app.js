@@ -3,31 +3,30 @@
 
   const GEO_REGEX = '^(\\S+\\s+){7,}\\S+$';
 
-  /* ---------- Theme Toggle ---------- */
-  const root = document.documentElement;
-  const themeBtn = document.getElementById('theme-toggle');
-  const storedTheme = localStorage.getItem('foundfast-theme');
-  const initialTheme = storedTheme === 'dark' ? 'dark' : 'light';
-
-  function applyTheme(theme) {
-    root.setAttribute('data-theme', theme);
-    if (themeBtn) {
-      const isDark = theme === 'dark';
-      themeBtn.setAttribute('aria-pressed', String(isDark));
-      themeBtn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
-      themeBtn.innerHTML = isDark
-        ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
-        : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
-    }
-  }
-
-  applyTheme(initialTheme);
-
-  if (themeBtn) {
-    themeBtn.addEventListener('click', () => {
-      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      localStorage.setItem('foundfast-theme', next);
-      applyTheme(next);
+  /* ---------- Interactive Vertical Speed & AI Telemetry Switcher ---------- */
+  const VERTICAL_DATA = {
+    hvac: { lh: '49 → 98', lcp: '5.4s → 0.9s', weight: '-91%', note: '4.8 MB → 420 KB' },
+    dental: { lh: '54 → 99', lcp: '4.6s → 0.8s', weight: '-87%', note: '3.6 MB → 468 KB' },
+    roofing: { lh: '40 → 98', lcp: '6.1s → 1.0s', weight: '-88%', note: '5.2 MB → 610 KB' },
+    saas: { lh: '63 → 100', lcp: '3.4s → 0.7s', weight: '-84%', note: '2.4 MB → 380 KB' }
+  };
+  const verticalBtns = Array.from(document.querySelectorAll('[data-vertical]'));
+  const telLh = document.getElementById('tel-lh');
+  const telLcp = document.getElementById('tel-lcp');
+  const telWeight = document.getElementById('tel-weight');
+  const telNote = document.getElementById('tel-note');
+  if (verticalBtns.length && telLh) {
+    verticalBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-vertical');
+        const data = VERTICAL_DATA[key];
+        if (!data) return;
+        verticalBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        telLh.textContent = data.lh;
+        if (telLcp) telLcp.textContent = data.lcp;
+        if (telWeight) telWeight.textContent = data.weight;
+        if (telNote) telNote.textContent = data.note;
+      });
     });
   }
 

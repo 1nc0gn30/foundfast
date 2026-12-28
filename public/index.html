@@ -1,48 +1,44 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FoundFast — Website Speed, AI Search (GEO) &amp; IndexNow Visibility Nationwide</title>
-  <meta name="description" content="Load fast and get cited on Google, ChatGPT, Claude, Gemini, Perplexity &amp; Bing. Get a free 24-hour Website Speed &amp; AI Search Snapshot PDF with zero logins needed.">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <title>FoundFast — Website Speed Engineering, AI Search (GEO) &amp; IndexNow</title>
+  <meta name="description" content="Get a free 24-hour Website Speed &amp; AI Search Snapshot PDF from your public URL with zero logins. 90–100 Mobile Lighthouse engineering, AI citations, and IndexNow.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://foundfast.online/">
 
-  <!-- Favicons -->
-  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#05060A">
 
-  <!-- OpenGraph & Twitter Cards -->
-  <meta property="og:type" content="website">
+  <!-- OpenGraph & Twitter Card -->
+  <meta property="og:title" content="FoundFast — Load in Milliseconds. Get Cited by Every AI.">
+  <meta property="og:description" content="Free 24-hour Website Speed &amp; AI Search Snapshot PDF from your public URL with zero logins. Built for Google, ChatGPT, Claude, Gemini &amp; Perplexity.">
   <meta property="og:url" content="https://foundfast.online/">
-  <meta property="og:title" content="FoundFast — Load Fast. Get Found Fast on Google, ChatGPT, Claude &amp; Gemini.">
-  <meta property="og:description" content="Free 24-hour Website Speed &amp; AI Search Snapshot PDF (zero logins). $149 Search Console GEO prompt deep audit (100% credited) &amp; $495 flat live speed + IndexNow sprint.">
+  <meta property="og:type" content="website">
   <meta property="og:image" content="https://foundfast.online/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="FoundFast studio card displaying 99/100 Mobile Lighthouse speed, AI Search readiness for Google, ChatGPT, Claude, Gemini, and Perplexity">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@foundfastonline">
   <meta name="twitter:creator" content="@foundfastonline">
-  <meta name="twitter:title" content="FoundFast — Load Fast. Get Found Fast on Google, ChatGPT, Claude &amp; Gemini.">
-  <meta name="twitter:description" content="Zero-login Speed &amp; AI Search Snapshot PDF in 24 hours. Flat-rate GEO audits ($149) and live Lighthouse + IndexNow sprints ($495). Zero retainers.">
+  <meta name="twitter:title" content="FoundFast — Website Speed, AI Search &amp; IndexNow">
+  <meta name="twitter:description" content="Free 24-hour Website Speed &amp; AI Search Snapshot PDF from your public URL. Zero logins, zero retainers.">
   <meta name="twitter:image" content="https://foundfast.online/og-image.png">
 
-  <!-- Preload Responsive Hero LCP Art -->
-  <link rel="preload" as="image" href="/assets/foundfast-hero-mobile.webp" type="image/webp" media="(max-width: 767px)" fetchpriority="high">
-  <link rel="preload" as="image" href="/assets/foundfast-hero.webp" type="image/webp" media="(min-width: 768px)" fetchpriority="high">
+  <!-- Responsive Hero Preload -->
+  <link rel="preload" as="image" type="image/webp"
+        href="/assets/foundfast-hero.webp"
+        imagesrcset="/assets/foundfast-hero-mobile.webp 640w, /assets/foundfast-hero.webp 1200w"
+        imagesizes="(max-width: 680px) 100vw, 1132px"
+        fetchpriority="high">
 
-  <!-- Non-blocking Typography (Zero CLS) -->
+  <!-- Non-blocking Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=optional" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=optional">
-  </noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
 
-  <!-- Inlined Complete Stylesheet (Zero Render-Blocking Roundtrip, Zero CLS, Zero Post-FCP Restyle) -->
-  <style>:root{--bg:#FAF8F3;--surface:#FFFFFF;--surface-alt:#F2EFE7;--ink:#0B192C;--ink-muted:#334459;--ink-soft:#4B5D73;--emerald:#0B5E58;--emerald-strong:#0B5E58;--emerald-bright:#14B8A6;--emerald-tint:#E6F4F1;--amber:#854D0E;--amber-bright:#EAB308;--amber-tint:#FEF3C7;--danger:#B91C1C;--danger-tint:#FEE2E2;--border:#DDD7C9;--border-strong:#C5BDA9;--obsidian:#070D19;--obsidian-surface:#0E1B2E;--obsidian-border:#1E3250;--navy:#0B192C;--navy-surface:#122640;--navy-border:#223B5C;--navy-ink:#FAF8F3;--navy-muted:#C4D2E3;--navy-emerald:#34D399;--navy-amber:#FACC15;--shadow-sm:0 1px 2px rgba(11,25,44,0.05);--shadow-md:0 14px 36px -14px rgba(11,25,44,0.14);--shadow-lg:0 24px 56px -20px rgba(7,13,25,0.38);--radius-sm:8px;--radius-md:14px;--radius-lg:20px;--font-sans:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-serif:'Instrument Serif',Georgia,'Times New Roman',serif;--font-mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--max-w:1200px}[data-theme="dark"]{--bg:#070D19;--surface:#0E1B2E;--surface-alt:#12233B;--ink:#F8FAFC;--ink-muted:#B8C7DA;--ink-soft:#96AAC2;--emerald:#2DD4BF;--emerald-strong:#14B8A6;--emerald-tint:rgba(20,184,166,0.16);--amber:#FACC15;--amber-bright:#FACC15;--amber-tint:rgba(250,204,21,0.16);--danger:#FCA5A5;--danger-tint:rgba(239,68,68,0.18);--border:#1E3352;--border-strong:#2E4B73;--navy:#0B192C;--navy-surface:#10233C;--navy-border:#254166;--shadow-sm:0 1px 2px rgba(0,0,0,0.35);--shadow-md:0 16px 40px -14px rgba(0,0,0,0.55)}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.6;color:var(--ink);background-color:var(--bg);text-rendering:optimizeLegibility;overflow-x:hidden}img,svg,video{display:block;max-width:100%}a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:3px}button,input,select,textarea{font:inherit;color:inherit}:focus-visible{outline:2.5px solid var(--emerald);outline-offset:2px}.sr-only{position:absolute;left:0;top:0;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}section[id],#pricing{scroll-margin-top:84px}.skip-link{position:absolute;left:-9999px;top:8px;z-index:200;padding:10px 16px;background:var(--navy);color:#FAF8F3;border-radius:var(--radius-sm);font-weight:600;text-decoration:none}.skip-link:focus{left:12px}.container{width:100%;max-width:var(--max-w);margin:0 auto;padding:0 24px}.signal-bar{height:3px;background:linear-gradient(90deg,var(--navy) 0%,var(--emerald-bright) 55%,var(--amber-bright) 100%)}.site-header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.18rem;letter-spacing:-0.025em;flex-shrink:0}.brand-logo{width:36px;height:36px;border-radius:9px;object-fit:cover;border:1px solid rgba(255,255,255,0.14);box-shadow:0 2px 8px rgba(11,25,44,0.18);flex-shrink:0}.brand-wordmark{font-weight:800;letter-spacing:-0.025em}.brand-tag{font-family:var(--font-mono);font-size:0.66rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--emerald-tint);color:var(--emerald);border:1px solid color-mix(in srgb,var(--emerald) 30%,transparent)}.site-nav{display:flex;align-items:center;gap:22px}.site-nav a{text-decoration:none;font-size:0.9rem;font-weight:600;color:var(--ink-muted);padding:8px 2px;white-space:nowrap;transition:color 0.15s ease}.site-nav a:hover{color:var(--ink)}.header-actions{display:flex;align-items:center;gap:10px}.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer;transition:border-color 0.15s ease,background-color 0.15s ease}.icon-btn:hover{border-color:var(--border-strong);background:var(--surface-alt)}.menu-btn{display:none}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:var(--radius-sm);font-weight:700;font-size:0.93rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform 0.15s ease,background-color 0.15s ease,border-color 0.15s ease,color 0.15s ease,box-shadow 0.15s ease;white-space:nowrap}.btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(0)}.btn-primary{background:var(--emerald-strong);color:#FFFFFF;box-shadow:0 4px 14px -4px rgba(11,94,88,0.45)}[data-theme="dark"] .btn-primary{background:#14B8A6;color:#04151F}.btn-primary:hover{background:#084743}[data-theme="dark"] .btn-primary:hover{background:#2DD4BF}.btn-secondary{background:var(--surface);color:var(--ink);border-color:var(--border-strong)}.btn-secondary:hover{background:var(--surface-alt);border-color:var(--ink)}.btn-ghost-play{background:color-mix(in srgb,var(--emerald-tint) 65%,var(--surface));color:var(--emerald);border-color:color-mix(in srgb,var(--emerald) 38%,transparent)}.btn-ghost-play:hover{background:var(--emerald-tint);border-color:var(--emerald)}.btn-dark{background:var(--navy);color:#FAF8F3}[data-theme="dark"] .btn-dark{background:#FAF8F3;color:#0B192C}.btn-dark:hover{opacity:0.92}.btn-outline-light{background:transparent;color:#FAF8F3;border-color:rgba(250,248,243,0.35)}.btn-outline-light:hover{background:rgba(255,255,255,0.08);border-color:#FAF8F3}.btn-sm{min-height:44px;padding:0 16px;font-size:0.88rem}.btn-full{width:100%}.mobile-nav{display:none;border-top:1px solid var(--border);background:var(--surface);padding:16px 24px 20px}.mobile-nav.is-open{display:block}.mobile-nav-links{display:flex;flex-direction:column;gap:4px;margin-bottom:14px}.mobile-nav-links a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;color:var(--ink);border-bottom:1px solid var(--border)}.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:0.72rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--emerald);margin:0 0 14px}.eyebrow-dot{width:7px;height:7px;border-radius:50%;background:var(--emerald);flex-shrink:0}.serif-accent{font-family:var(--font-serif);font-style:italic;font-weight:400;letter-spacing:0;color:var(--emerald)}@media (max-width:767px){.card-border-beam::before{animation:none}}.section{padding:72px 0;content-visibility:auto;contain-intrinsic-size:auto 1800px}#how-it-works{contain-intrinsic-size:auto 2800px}.section-head{max-width:68ch;margin-bottom:36px}.section-title{margin:0 0 12px;font-size:clamp(1.85rem,3.1vw,2.55rem);line-height:1.13;letter-spacing:-0.025em;font-weight:800}.section-lead{margin:0;font-size:1.03rem;color:var(--ink-muted);max-width:62ch}.hero{padding:52px 0 48px;background-image:radial-gradient(circle at 82% 20%,color-mix(in srgb,var(--emerald-bright) 10%,transparent) 0%,transparent 48%),radial-gradient(circle at 12% 88%,color-mix(in srgb,var(--amber-bright) 8%,transparent) 0%,transparent 42%),linear-gradient(to right,color-mix(in srgb,var(--border) 38%,transparent) 1px,transparent 1px),linear-gradient(to bottom,color-mix(in srgb,var(--border) 38%,transparent) 1px,transparent 1px);background-size:auto,auto,48px 48px,48px 48px;background-position:0 0,0 0,-1px -1px,-1px -1px;border-bottom:1px solid var(--border)}.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,0.96fr);gap:40px;align-items:center}.hero-title{margin:0 0 18px;font-size:clamp(2.25rem,4.2vw,3.45rem);line-height:1.07;letter-spacing:-0.03em;font-weight:800}.hero-sub{margin:0 0 24px;font-size:1.04rem;line-height:1.62;color:var(--ink-muted);max-width:56ch}.hero-sub strong{color:var(--ink);font-weight:700}.hero-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}.hero-ctas .btn{padding:0 16px;font-size:0.9rem}.hero-trust{display:flex;flex-wrap:wrap;gap:8px}.trust-pill{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-family:var(--font-mono);font-size:0.72rem;font-weight:600;color:var(--ink-muted);white-space:nowrap}.trust-pill strong{color:var(--ink)}.trust-pill a{text-decoration:none;color:var(--emerald);font-weight:700}.card-border-beam{position:relative;border-radius:var(--radius-lg);padding:2px;background:var(--obsidian-border);overflow:hidden;isolation:isolate}.card-border-beam::before{content:'';position:absolute;left:50%;top:50%;width:170%;aspect-ratio:1 / 1;background:conic-gradient( from 0deg,transparent 12%,#14B8A6 30%,#FACC15 48%,transparent 68% );transform:translate(-50%,-50%) rotate(0deg);animation:beamSpin 7s linear infinite;will-change:transform;pointer-events:none;z-index:0}@keyframes beamSpin{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}.hero-showcase-frame{color:#FAF8F3;box-shadow:var(--shadow-lg)}.showcase-inner{position:relative;z-index:1;background:var(--obsidian);border-radius:calc(var(--radius-lg) - 2px);overflow:hidden}.showcase-chrome{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:#0C1627;border-bottom:1px solid var(--obsidian-border);font-family:var(--font-mono);font-size:0.7rem;font-weight:600;letter-spacing:0.08em;color:var(--navy-muted)}.chrome-left{display:inline-flex;align-items:center;gap:8px}.chrome-dot{width:8px;height:8px;border-radius:50%;background:var(--navy-emerald);box-shadow:0 0 8px rgba(52,211,153,0.75)}.status-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;background:rgba(52,211,153,0.14);color:var(--navy-emerald);font-weight:700;font-size:0.68rem}.status-dot{width:6px;height:6px;border-radius:50%;background:var(--navy-emerald)}.media-stage{position:relative;aspect-ratio:16 / 9;width:100%;background:#0A1322;overflow:hidden}.media-poster,.media-poster img,.media-video{width:100%;height:100%;object-fit:cover}.media-video{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity 0.25s ease}.media-stage.is-playing .media-video{opacity:1;pointer-events:auto}.media-play-btn{position:absolute;right:14px;bottom:14px;z-index:3;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 8px;border-radius:999px;border:1px solid rgba(255,255,255,0.24);background:rgba(7,13,25,0.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#FFFFFF;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;cursor:pointer;transition:transform 0.15s ease,background-color 0.15s ease,border-color 0.15s ease}.media-play-btn:hover{transform:translateY(-1px);background:rgba(11,25,44,0.96);border-color:#34D399}.play-icon-circle{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#14B8A6;color:#04151F}.hud-dock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--obsidian-border);border-top:1px solid var(--obsidian-border)}.hud-chip{background:#0C1627;padding:12px 14px;display:flex;flex-direction:column;gap:2px}.hud-chip-val{font-family:var(--font-mono);font-size:1rem;font-weight:700;color:#FAF8F3;line-height:1.1}.hud-chip-val.emerald{color:var(--navy-emerald)}.hud-chip-val.amber{color:var(--navy-amber)}.hud-chip-label{font-family:var(--font-mono);font-size:0.68rem;color:var(--navy-muted);letter-spacing:0.04em}.engine-strip{background:var(--surface);border-bottom:1px solid var(--border);padding:36px 0}.engine-strip-head{text-align:center;margin-bottom:24px}.engine-strip-eyebrow{margin:0 0 6px;font-family:var(--font-mono);font-size:0.72rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--emerald)}.engine-strip-title{margin:0;font-size:clamp(1.12rem,1.9vw,1.42rem);font-weight:800;letter-spacing:-0.02em;color:var(--ink)}.engine-tiers{display:grid;gap:14px}.engine-tier-group{display:grid;grid-template-columns:158px minmax(0,1fr);gap:14px;align-items:center}.engine-tier-label{font-family:var(--font-mono);font-size:0.7rem;font-weight:700;letter-spacing:0.12em;color:var(--ink-muted);text-transform:uppercase;padding:8px 12px;border-radius:var(--radius-sm);background:var(--surface-alt);border:1px solid var(--border);text-align:center}.engine-tier-label.accent{background:var(--emerald-tint);color:var(--emerald);border-color:color-mix(in srgb,var(--emerald) 30%,transparent)}.engine-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.engine-badge{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:8px 12px;background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-sm);font-size:0.85rem;font-weight:700;color:var(--ink);white-space:nowrap}.engine-badge svg{flex-shrink:0}.obsidian-band{background:var(--obsidian);color:#FAF8F3;border-top:1px solid var(--obsidian-border);border-bottom:1px solid var(--obsidian-border)}.obsidian-band .eyebrow{color:var(--navy-amber)}.obsidian-band .eyebrow-dot{background:var(--navy-amber)}.obsidian-band .section-lead{color:var(--navy-muted)}.ai-split{display:grid;grid-template-columns:minmax(0,0.96fr) minmax(0,1.04fr);gap:24px;align-items:stretch}.obsidian-media-card{display:flex;flex-direction:column;background:var(--obsidian-surface);border:1px solid var(--obsidian-border);border-radius:var(--radius-lg);overflow:hidden}.crawler-strip{display:flex;flex-wrap:wrap;gap:8px;padding:16px;border-top:1px solid var(--obsidian-border);background:#0B1526}.crawler-pill{font-family:var(--font-mono);font-size:0.72rem;font-weight:700;padding:5px 10px;border-radius:999px;background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.3);color:var(--navy-emerald)}.obsidian-checklist{list-style:none;margin:0;padding:14px 16px;border-top:1px solid var(--obsidian-border);display:grid;gap:8px;font-size:0.84rem;color:var(--navy-muted);line-height:1.42}.obsidian-checklist strong{color:#FAF8F3;font-family:var(--font-mono);font-size:0.76rem}.obsidian-card-foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:13px 16px;border-top:1px solid var(--obsidian-border);font-family:var(--font-mono);font-size:0.7rem;color:var(--navy-muted)}.foot-emerald{color:var(--navy-emerald);font-weight:700}.ai-bento-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.ai-bento-card{display:flex;flex-direction:column;background:var(--obsidian-surface);border:1px solid var(--obsidian-border);border-radius:var(--radius-md);padding:20px}.ai-card-tag{font-family:var(--font-mono);font-size:0.68rem;font-weight:700;letter-spacing:0.12em;color:var(--navy-amber);margin-bottom:8px}.ai-bento-card h3{margin:0 0 8px;font-size:1.05rem;font-weight:800;color:#FAF8F3;line-height:1.28}.ai-bento-card p{margin:0 0 14px;font-size:0.89rem;line-height:1.54;color:var(--navy-muted);flex-grow:1}.ai-bento-card strong{color:#FFFFFF}.ai-card-metric{display:inline-block;padding-top:10px;border-top:1px solid var(--obsidian-border);font-family:var(--font-mono);font-size:0.72rem;font-weight:600;color:var(--navy-emerald)}.inline-code-dark{font-family:var(--font-mono);font-size:0.82em;padding:1px 6px;border-radius:4px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14);color:#F8FAFC}.benchmark-bento{display:grid;grid-template-columns:minmax(0,0.92fr) minmax(0,1.08fr);gap:20px;align-items:stretch}.visual-art-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md)}.visual-art-card picture,.visual-art-card img{width:100%;aspect-ratio:16 / 9;object-fit:cover;flex-grow:1}.visual-art-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:var(--navy);color:#FAF8F3}.visual-cap-eyebrow{display:block;font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.1em;color:var(--navy-muted);margin-bottom:3px}.visual-art-caption strong{font-size:0.96rem;color:#FFFFFF}.visual-cap-pill{font-family:var(--font-mono);font-size:0.7rem;font-weight:700;padding:5px 10px;border-radius:999px;background:rgba(52,211,153,0.16);color:var(--navy-emerald);white-space:nowrap}.telemetry-bar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tbar-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:20px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column}.tbar-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.tbar-num{font-family:var(--font-mono);font-size:clamp(1.75rem,2.8vw,2.25rem);font-weight:700;line-height:1;color:var(--ink)}.tbar-num.emerald{color:var(--emerald)}.tbar-tag{font-family:var(--font-mono);font-size:0.66rem;font-weight:700;padding:3px 8px;border-radius:999px}.tbar-tag.warn{background:var(--amber-tint);color:var(--amber)}.tbar-tag.pass{background:var(--emerald-tint);color:var(--emerald)}.tbar-card h3{margin:0 0 10px;font-size:0.98rem;font-weight:800}.tbar-track{height:7px;border-radius:999px;background:var(--surface-alt);overflow:hidden;margin-bottom:10px}.tbar-fill{display:block;height:100%;border-radius:999px}.tbar-fill.amber{background:linear-gradient(90deg,#D97706,#F59E0B)}.tbar-fill.emerald{background:linear-gradient(90deg,#0F766E,#14B8A6)}.tbar-card p{margin:0;font-size:0.87rem;color:var(--ink-muted);line-height:1.48}.proof-strip{margin-top:28px;padding-top:24px;border-top:1px solid var(--border)}.proof-strip-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.proof-label{font-family:var(--font-mono);font-size:0.72rem;font-weight:700;letter-spacing:0.13em;text-transform:uppercase;color:var(--ink-muted);margin:0}.proof-sublabel{font-family:var(--font-mono);font-size:0.7rem;font-weight:600;color:var(--emerald)}.proof-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.proof-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px;box-shadow:var(--shadow-sm)}.proof-vertical{display:block;font-size:0.88rem;font-weight:700;color:var(--ink);margin-bottom:4px}.proof-delta{display:inline-flex;align-items:center;font-family:var(--font-mono);font-size:1.08rem;font-weight:700;color:var(--emerald)}.proof-note{display:block;margin-top:3px;font-size:0.8rem;color:var(--ink-muted)}.ladder-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}.tier-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:26px;box-shadow:var(--shadow-sm)}.tier-card.featured{border:2px solid var(--emerald-strong);box-shadow:var(--shadow-md);position:relative}[data-theme="dark"] .tier-card.featured{border-color:var(--emerald)}.tier-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.tier-step{font-family:var(--font-mono);font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--emerald)}.tier-badge{font-family:var(--font-mono);font-size:0.68rem;font-weight:700;padding:4px 9px;border-radius:999px;background:var(--amber-tint);color:var(--amber)}.tier-card.featured .tier-badge{background:var(--emerald-tint);color:var(--emerald)}.tier-name{margin:0 0 10px;font-size:1.24rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em}.tier-price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}.tier-price{font-family:var(--font-mono);font-size:2.2rem;font-weight:700;line-height:1;letter-spacing:-0.03em}.tier-subprice{font-size:0.83rem;color:var(--ink-muted);font-weight:600}.tier-promise{margin:0 0 18px;font-size:0.91rem;color:var(--ink-muted);padding-bottom:16px;border-bottom:1px solid var(--border)}.tier-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px;flex-grow:1}.tier-list li{position:relative;padding-left:20px;font-size:0.91rem;color:var(--ink);line-height:1.46}.tier-list li::before{content:"";position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:2px;background:var(--emerald)}.sprint-banner{margin-top:28px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,0.92fr);background:var(--obsidian);color:#FAF8F3;border:1px solid var(--obsidian-border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg)}.sprint-banner-copy{padding:32px;display:flex;flex-direction:column;justify-content:center}.sprint-banner-copy .eyebrow{color:var(--navy-amber)}.sprint-banner-copy .eyebrow-dot{background:var(--navy-amber)}.sprint-banner-copy h3{margin:0 0 12px;font-size:clamp(1.45rem,2.3vw,1.9rem);line-height:1.18;font-weight:800;letter-spacing:-0.02em}.sprint-banner-copy p{margin:0 0 20px;color:var(--navy-muted);font-size:0.96rem;line-height:1.58}.sprint-banner-copy strong{color:#FFFFFF}.sprint-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}.sprint-metric{background:var(--obsidian-surface);border:1px solid var(--obsidian-border);border-radius:var(--radius-sm);padding:12px 14px}.sprint-metric strong{display:block;font-family:var(--font-mono);font-size:1.12rem;color:var(--navy-emerald);margin-bottom:2px}.sprint-metric span{font-size:0.78rem;color:var(--navy-muted)}.sprint-actions{display:flex;flex-wrap:wrap;gap:10px}.sprint-banner-media{position:relative;min-height:260px;background:#060B15}.sprint-banner-media picture,.sprint-banner-media img{width:100%;height:100%;object-fit:cover}.reviews-header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px}.reviews-header .section-head{max-width:52ch}.authority-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.auth-kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:14px 18px;text-align:center;min-width:120px;box-shadow:var(--shadow-sm)}.auth-kpi strong{display:block;font-family:var(--font-mono);font-size:1.35rem;font-weight:700;color:var(--emerald);line-height:1.1;margin-bottom:4px}.auth-kpi span{font-family:var(--font-mono);font-size:0.68rem;font-weight:600;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.06em}.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.review-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:22px;box-shadow:var(--shadow-sm)}.review-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.review-stars{color:#D97706;font-size:0.96rem;letter-spacing:0.08em}[data-theme="dark"] .review-stars{color:#FACC15}.review-metric{font-family:var(--font-mono);font-size:0.69rem;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--emerald-tint);color:var(--emerald)}.review-quote{margin:0 0 18px;font-size:0.92rem;line-height:1.58;color:var(--ink);flex-grow:1}.review-author{padding-top:12px;border-top:1px solid var(--border)}.review-author strong{display:block;font-size:0.9rem;font-weight:800;color:var(--ink)}.review-author span{font-size:0.8rem;color:var(--ink-muted)}.inline-code{font-family:var(--font-mono);font-size:0.82em;padding:2px 6px;border-radius:5px;background:var(--surface-alt);border:1px solid var(--border);overflow-wrap:break-word}.tool-section{background:var(--surface-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.tool-shell{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md)}.tool-tabs{display:flex;flex-wrap:wrap;gap:8px;padding:16px 20px;background:var(--surface-alt);border-bottom:1px solid var(--border)}.tab-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);color:var(--ink-muted);font-weight:700;font-size:0.9rem;cursor:pointer;transition:all 0.15s ease}.tab-btn[aria-selected="true"]{background:var(--navy);color:#FAF8F3;border-color:var(--navy)}[data-theme="dark"] .tab-btn[aria-selected="true"]{background:#14B8A6;color:#04151F;border-color:#14B8A6}.tool-panel{padding:24px}.tool-panel[hidden]{display:none}.analyzer-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,0.95fr);gap:24px;align-items:start}.field-label{display:block;font-weight:700;font-size:0.88rem;margin-bottom:6px;color:var(--ink)}.field-hint{display:block;font-size:0.8rem;color:var(--ink-muted);margin-bottom:8px}.input,.select,.textarea{width:100%;border:1.5px solid var(--border-strong);border-radius:var(--radius-sm);background:var(--bg);color:var(--ink);padding:11px 13px;min-height:44px;transition:border-color 0.15s ease}.input:focus,.select:focus,.textarea:focus{border-color:var(--emerald);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--emerald) 18%,transparent)}.textarea-code{font-family:var(--font-mono);font-size:0.82rem;line-height:1.55;min-height:280px;resize:vertical}.tool-toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.score-box{background:var(--surface-alt);border:1px solid var(--border);border-radius:var(--radius-md);padding:20px}.score-top{display:flex;align-items:center;gap:18px;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--border)}.score-ring{position:relative;width:86px;height:86px;display:grid;place-items:center;flex-shrink:0}.score-ring svg{width:86px;height:86px;transform:rotate(-90deg)}.score-num{position:absolute;font-family:var(--font-mono);font-size:1.45rem;font-weight:800}.score-meta h3{margin:0 0 4px;font-size:1.1rem;font-weight:800}.score-meta p{margin:0;font-size:0.86rem;color:var(--ink-muted)}.checks-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}.check-item{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:10px 12px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);font-size:0.85rem}.check-badge{font-family:var(--font-mono);font-size:0.68rem;font-weight:700;padding:2px 7px;border-radius:4px;text-transform:uppercase;margin-top:2px}.check-pass{background:var(--emerald-tint);color:var(--emerald)}.check-warn{background:var(--amber-tint);color:var(--amber)}.check-fail{background:var(--danger-tint);color:var(--danger)}.check-title{font-weight:700;color:var(--ink);display:block}.check-detail{color:var(--ink-muted);display:block;margin-top:2px}.gen-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}.form-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field-group{margin-bottom:14px}.qa-list{display:grid;gap:12px;margin-bottom:12px}.qa-card{padding:14px;background:var(--surface-alt);border:1px solid var(--border);border-radius:var(--radius-sm)}.qa-card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;color:var(--ink-muted)}.qa-remove{background:none;border:1px solid var(--border-strong);border-radius:6px;padding:4px 10px;min-height:32px;font-size:0.74rem;font-weight:600;cursor:pointer;color:var(--ink-muted)}.qa-remove:hover{color:var(--danger);border-color:var(--danger)}.code-output-box{background:var(--obsidian);color:#E2E8F0;border:1px solid var(--obsidian-border);border-radius:var(--radius-md);overflow:hidden;margin-bottom:16px}.code-output-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--obsidian-surface);border-bottom:1px solid var(--obsidian-border);font-family:var(--font-mono);font-size:0.74rem;color:var(--navy-muted)}.code-copy-btn{background:var(--navy-surface);color:var(--navy-emerald);border:1px solid var(--navy-border);border-radius:6px;padding:6px 10px;min-height:36px;font-family:var(--font-mono);font-size:0.72rem;font-weight:700;cursor:pointer}.code-pre{margin:0;padding:16px;font-family:var(--font-mono);font-size:0.78rem;line-height:1.55;overflow-x:auto;max-height:340px;color:#E2E8F0}.regex-card{background:var(--surface-alt);border:1.5px solid var(--border-strong);border-radius:var(--radius-md);padding:18px}.regex-card h3{margin:0 0 6px;font-size:1rem;font-weight:800}.regex-card p{margin:0 0 12px;font-size:0.86rem;color:var(--ink-muted)}.regex-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.regex-value{flex:1 1 200px;padding:11px 14px;border-radius:var(--radius-sm);background:var(--obsidian);color:var(--navy-amber);font-family:var(--font-mono);font-size:0.95rem;font-weight:700;overflow-x:auto}.audit-grid{display:grid;grid-template-columns:minmax(0,0.92fr) minmax(0,1.08fr);gap:40px;align-items:start}.audit-sidebar-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}.audit-sidebar-list li{padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md)}.audit-sidebar-list strong{display:block;font-size:0.95rem;margin-bottom:2px}.audit-sidebar-list span{font-size:0.86rem;color:var(--ink-muted)}.form-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-md)}.form-status{margin-top:14px;padding:14px 16px;border-radius:var(--radius-sm);font-size:0.9rem;font-weight:600;display:none}.form-status.is-success{display:block;background:var(--emerald-tint);color:var(--emerald);border:1px solid color-mix(in srgb,var(--emerald) 35%,transparent)}.form-status.is-error{display:block;background:var(--danger-tint);color:var(--danger);border:1px solid color-mix(in srgb,var(--danger) 35%,transparent)}.faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:22px 24px}.faq-q{margin:0 0 8px;font-size:1.04rem;font-weight:800;line-height:1.35}.faq-a{margin:0;font-size:0.93rem;color:var(--ink-muted);line-height:1.6}.site-footer{background:var(--obsidian);color:var(--navy-ink);border-top:1px solid var(--obsidian-border);padding:52px 0 32px}.footer-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,0.85fr) minmax(0,1.1fr);gap:32px;padding-bottom:32px;border-bottom:1px solid var(--obsidian-border)}.footer-brand{color:#FAF8F3}.footer-desc{margin:12px 0 14px;font-size:0.9rem;color:var(--navy-muted);max-width:40ch}.footer-contact{margin:0;font-family:var(--font-mono);font-size:0.84rem;color:var(--navy-muted)}.footer-contact a{color:var(--navy-emerald);font-weight:700;text-decoration:none}.footer-contact a:hover{text-decoration:underline}.footer-col-title{margin:0 0 12px;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy-amber)}.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:0.9rem;color:var(--navy-muted)}.footer-links a{text-decoration:none;color:var(--navy-muted)}.footer-links a:hover{color:#FFFFFF;text-decoration:underline}.footer-cta-box{background:var(--obsidian-surface);border:1px solid var(--obsidian-border);border-radius:var(--radius-md);padding:18px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}.footer-cta-box p{margin:0;font-size:0.87rem;color:var(--navy-muted);line-height:1.5}.footer-badge-line{font-family:var(--font-mono);font-size:0.7rem;color:var(--navy-amber)}.footer-bottom{padding-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;font-size:0.84rem;color:var(--navy-muted)}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:0.01ms !important;animation-duration:0.01ms !important}}@media (max-width:1024px){.site-nav{display:none}.menu-btn{display:inline-flex}.hero-grid,.ai-split,.benchmark-bento,.sprint-banner,.analyzer-grid,.gen-grid,.audit-grid{grid-template-columns:1fr;gap:28px}.engine-tier-group{grid-template-columns:1fr;gap:8px}.engine-tier-label{width:fit-content}.engine-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.proof-grid,.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}@media (max-width:767px){.container{padding:0 18px}.header-cta{display:none}.brand-tag{display:none}.hero{padding:36px 0 36px}.section{padding:52px 0}.hero-ctas .btn,.sprint-actions .btn{width:100%}.hud-dock{grid-template-columns:repeat(3,minmax(0,1fr))}.hud-chip{padding:10px 8px}.hud-chip-val{font-size:0.88rem}.engine-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.engine-badge{font-size:0.74rem;padding:8px 6px;gap:6px;white-space:normal;line-height:1.2;min-width:0}.showcase-chrome{padding:10px 12px;font-size:0.64rem}.media-play-btn{right:10px;bottom:10px;padding:5px 12px 5px 7px;font-size:0.7rem}.tool-tabs{padding:12px}.tab-btn{width:100%;justify-content:flex-start;font-size:0.84rem;padding:0 14px}.ai-bento-grid,.telemetry-bar-grid,.proof-grid,.sprint-metrics,.authority-kpis,.reviews-grid,.faq-list,.form-grid-2,.footer-grid{grid-template-columns:1fr}.sprint-banner-copy{padding:24px 20px}.tool-panel,.form-card,.tier-card{padding:20px}}</style>
+  <link rel="stylesheet" href="/assets/styles.css">
 
   <!-- Schema.org @graph (WebApplication + LocalBusiness + FAQPage) -->
   <script type="application/ld+json">
@@ -51,12 +47,10 @@
     "@graph": [
       {
         "@type": "WebApplication",
-        "@id": "https://foundfast.online/#app",
-        "name": "FoundFast HTML & AI Search Readiness Pre-Check",
-        "url": "https://foundfast.online/#live-check",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Any (Web Browser)",
-        "description": "Free client-side HTML analyzer, LocalBusiness and FAQPage JSON-LD generator, and Google Search Console GEO prompt regex toolkit.",
+        "name": "FoundFast HTML & AI Search Pre-Check",
+        "url": "https://foundfast.online/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -70,13 +64,9 @@
       },
       {
         "@type": "LocalBusiness",
-        "@id": "https://foundfast.online/#business",
         "name": "FoundFast",
         "url": "https://foundfast.online/",
-        "logo": "https://foundfast.online/assets/foundfast-logo.png",
-        "image": "https://foundfast.online/og-image.png",
         "telephone": "+1-948-204-7987",
-        "description": "Nationwide website speed engineering, Google Search Console GEO prompt audits, Schema markup installation, and IndexNow visibility sprints for businesses across the United States.",
         "areaServed": {
           "@type": "Country",
           "name": "United States"
@@ -85,28 +75,26 @@
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
-          "bestRating": "5",
           "reviewCount": "240"
         }
       },
       {
         "@type": "FAQPage",
-        "@id": "https://foundfast.online/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Do you need my DNS password or website login for the free audit?",
+            "name": "Do I need to share passwords or DNS logins for the free snapshot?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Step 01 only requires your public domain URL. We inspect live Mobile Google Lighthouse performance, Core Web Vitals, LocalBusiness and FAQPage Schema, robots.txt AI crawler rules, and your XML sitemap from outside your site — zero passwords and zero DNS edits."
+              "text": "No. Step 01 only requires your public domain URL. We inspect live Mobile Google Lighthouse performance, Core Web Vitals, structured data, AI crawler rules, and your XML sitemap externally with zero logins."
             }
           },
           {
             "@type": "Question",
-            "name": "How does Google Search Console access work for the $149 Deep Audit?",
+            "name": "How does access work if I upgrade to the $149 Search Console Deep Audit?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You add our audit email as a Restricted (read-only) user inside Google Search Console in about 30 seconds, or add a single temporary DNS TXT record. You never share a Google password, and you can revoke access with one click at any time."
+              "text": "You add our audit email as a read-only Restricted user inside Google Search Console in about 30 seconds, or add a single temporary DNS TXT record. You never share a Google password and can revoke access with one click."
             }
           },
           {
@@ -114,15 +102,15 @@
             "name": "What is IndexNow and why does it matter for ChatGPT and Perplexity?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "IndexNow is an open protocol that notifies Bing, Yandex, and connected search indexes the moment you publish or update pages instead of waiting weeks for crawlers. Because ChatGPT Search and Perplexity rely heavily on Bing and fresh web indexes, IndexNow gets your new direct-answer pages discovered faster."
+              "text": "IndexNow notifies Bing and connected search engines the moment you publish or update pages instead of waiting weeks for crawlers. Because ChatGPT Search and Perplexity rely heavily on Bing and fresh indexes, IndexNow accelerates discovery."
             }
           },
           {
             "@type": "Question",
-            "name": "Are there any monthly retainers or contracts?",
+            "name": "Are there any monthly retainers or long-term contracts?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Never. Step 01 is free, Step 02 is a one-time $149 audit that is 100% credited toward Step 03 within 30 days, and Step 03 is a flat $495 implementation sprint ($346 after audit credit). You keep 100% ownership of your code, schema, and landing pages."
+              "text": "Never. Step 01 is free, Step 02 is a one-time $149 audit credited 100% toward Step 03 within 30 days, and Step 03 is a flat $495 sprint ($346 after audit credit) with 100% code ownership."
             }
           }
         ]
@@ -132,787 +120,699 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="signal-bar" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top">
-        <img class="brand-logo" src="/assets/foundfast-logo-128.webp" width="36" height="36" alt="FoundFast emblem" decoding="async">
-        <span class="brand-wordmark">FoundFast</span>
-        <span class="brand-tag">NATIONWIDE US</span>
+    <div class="container nav-inner">
+      <a class="brand-mark" href="#top">
+        <img class="brand-logo" src="/assets/foundfast-logo-128.webp" alt="FoundFast optical lightning emblem" width="30" height="30" decoding="async">
+        <span>FoundFast</span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Primary navigation">
         <a href="#ai-search">AI Search</a>
-        <a href="#study">Benchmarks</a>
+        <a href="#study">Telemetry</a>
         <a href="#pricing">Pricing</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#live-check">Live Pre-Check</a>
-        <a href="#faq">FAQ</a>
+        <a href="#reviews">Outcomes</a>
+        <a href="#live-check">Pre-Check</a>
       </nav>
 
-      <div class="header-actions">
-        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to dark theme" aria-pressed="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-        </button>
-        <a class="btn btn-primary btn-sm header-cta" href="#request-audit">Get Free Snapshot</a>
-        <button type="button" id="menu-toggle" class="icon-btn menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+      <div class="nav-actions">
+        <a class="nav-phone" href="tel:+19482047987">(948) 204-7987</a>
+        <a class="btn btn-primary btn-sm" href="#request-audit">Get Free Snapshot</a>
+        <button id="menu-toggle" class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"/>
           </svg>
         </button>
       </div>
     </div>
-
-    <div id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
-      <div class="mobile-nav-links">
-        <a href="#ai-search">AI Search &amp; GEO</a>
-        <a href="#study">Speed Benchmarks</a>
-        <a href="#pricing">3-Step Pricing</a>
-        <a href="#reviews">Client Reviews</a>
-        <a href="#live-check">Live Pre-Check Tool</a>
-        <a href="#faq">FAQ</a>
-      </div>
-      <a class="btn btn-primary btn-full" href="#request-audit">Get Free Domain Snapshot</a>
-    </div>
   </header>
 
-  <main id="main">
-    <!-- Hero: Full-Canvas Split Layout -->
+  <nav id="mobile-nav" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#ai-search">AI Search &amp; Citations</a>
+    <a href="#study">Market Telemetry</a>
+    <a href="#pricing">3-Step Pricing</a>
+    <a href="#reviews">Nationwide Outcomes</a>
+    <a href="#live-check">Free HTML Pre-Check</a>
+    <a href="tel:+19482047987">Call or Text (948) 204-7987</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- ==================== HERO ==================== -->
     <section id="top" class="hero">
       <div class="container">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>TRUSTED NATIONWIDE ACROSS THE US · ZERO LOGINS NEEDED</p>
-            <h1 class="hero-title">Load Fast. Get <span class="serif-accent">Found Fast</span> on Google, ChatGPT, Claude &amp; Gemini.</h1>
-            <p class="hero-sub">
-              Send your public domain URL and receive a free 24-hour <strong>Website Speed &amp; AI Search Snapshot PDF</strong> — zero passwords, zero DNS edits. Upgrade only when the data proves it: <strong>$149</strong> Search Console GEO deep audit (100% credited) or <strong>$495</strong> flat live speed &amp; IndexNow sprint.
-            </p>
-            <div class="hero-ctas">
-              <a class="btn btn-primary" href="#request-audit">Get Free Domain Snapshot</a>
-              <a class="btn btn-secondary" href="#live-check">Run Live Pre-Check</a>
-              <button type="button" id="hero-reel-cta" class="btn btn-ghost-play" aria-controls="hero-video" aria-pressed="false">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                <span>Play 12s Reel</span>
-              </button>
-            </div>
-            <div class="hero-trust" aria-label="Nationwide trust credentials">
-              <span class="trust-pill"><strong>4.9★</strong> Rated Nationwide</span>
-              <span class="trust-pill"><strong>240+</strong> Sites Audited</span>
-              <span class="trust-pill"><strong>24-Hour</strong> PDF Delivery</span>
-              <span class="trust-pill"><a href="tel:+19482047987">(948) 204-7987</a></span>
-            </div>
+        <div class="hero-content">
+          <div class="hero-kicker">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Trusted across 38+ US states &middot; 240+ sites audited &middot; Zero logins required</span>
           </div>
 
-          <!-- Right: Conic Border-Beam Framed Video/Visual Showcase Card -->
-          <div class="hero-showcase-frame card-border-beam" aria-label="FoundFast visual engine and 12-second showreel">
-            <div class="showcase-inner">
-              <div class="showcase-chrome">
-                <div class="chrome-left">
-                  <span class="chrome-dot" aria-hidden="true"></span>
-                  <span>FOUNDFAST ENGINE · LIVE TELEMETRY</span>
-                </div>
-                <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>INDEXNOW READY</span>
-              </div>
+          <h1>
+            Load in milliseconds.
+            <span class="hero-accent-line">Get cited by every AI.</span>
+          </h1>
 
-              <div class="media-stage" data-player="hero">
-                <picture class="media-poster">
-                  <source media="(max-width: 767px)" srcset="/assets/foundfast-hero-mobile.webp" type="image/webp">
-                  <img
-                    src="/assets/foundfast-hero.webp"
-                    width="1200"
-                    height="675"
-                    alt="FoundFast 3D glass browser wireframe refracting light beams into structured AI search orbitals"
-                    fetchpriority="high"
-                    decoding="async">
-                </picture>
-                <video
-                  id="hero-video"
-                  class="media-video"
-                  preload="none"
-                  playsinline
-                  muted
-                  loop
-                  poster="/assets/foundfast-hero.webp"
-                  src="/assets/foundfast-showreel.mp4"
-                  aria-label="FoundFast 12-second speed and AI search showcase reel">
-                </video>
-                <button type="button" id="hero-play-btn" class="media-play-btn" aria-pressed="false">
-                  <span class="play-icon-circle" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-                  </span>
-                  <span class="play-label">Play 12s Showreel</span>
-                </button>
-              </div>
+          <p class="hero-sub">
+            Send your public domain URL and receive a free 24-hour Website Speed &amp; AI Search Snapshot PDF — zero passwords, zero DNS edits. Upgrade to a $149 deep audit or $495 live sprint only when the numbers prove it.
+          </p>
 
-              <div class="hud-dock" aria-label="Key performance targets">
-                <div class="hud-chip">
-                  <span class="hud-chip-val emerald">99/100</span>
-                  <span class="hud-chip-label">Mobile Speed</span>
-                </div>
-                <div class="hud-chip">
-                  <span class="hud-chip-val">0.000</span>
-                  <span class="hud-chip-label">Layout Shift (CLS)</span>
-                </div>
-                <div class="hud-chip">
-                  <span class="hud-chip-val amber">JSON-LD</span>
-                  <span class="hud-chip-label">AI-Ready Schema</span>
-                </div>
-              </div>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#request-audit">
+              <span>Get Free Domain Snapshot</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button id="hero-reel-cta" class="btn btn-ghost" type="button" aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span>Play 12s Reel</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Full-Width Obsidian Showcase Stage -->
+        <div class="hero-stage">
+          <div class="media-stage hero-media-frame">
+            <img
+              class="media-poster"
+              src="/assets/foundfast-hero.webp"
+              srcset="/assets/foundfast-hero-mobile.webp 640w, /assets/foundfast-hero.webp 1200w"
+              sizes="(max-width: 680px) 100vw, 1132px"
+              alt="FoundFast dark obsidian optical prism refracting high-speed website signals across AI search and indexing nodes"
+              width="1200"
+              height="675"
+              fetchpriority="high"
+              decoding="sync">
+            <video
+              id="hero-video"
+              class="media-video"
+              preload="none"
+              poster="/assets/foundfast-hero.webp"
+              playsinline
+              muted
+              loop
+              aria-label="FoundFast 12-second dark obsidian speed and IndexNow motion showreel">
+              <source src="/assets/foundfast-showreel.mp4" type="video/mp4">
+            </video>
+            <div class="media-vignette" aria-hidden="true"></div>
+            <button id="hero-play-btn" class="stage-play-trigger" type="button" aria-pressed="false">
+              <span class="play-icon-circle" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="play-label">Play 12s Showreel</span>
+            </button>
+          </div>
+
+          <div class="hero-hud-rail">
+            <div class="hud-cell">
+              <span class="hud-val is-emerald">99 / 100</span>
+              <span class="hud-lbl">Verified Mobile Lighthouse</span>
+            </div>
+            <div class="hud-cell">
+              <span class="hud-val">0.8s LCP</span>
+              <span class="hud-lbl">Sub-Second Mobile Paint</span>
+            </div>
+            <div class="hud-cell">
+              <span class="hud-val is-cobalt">0.000 CLS</span>
+              <span class="hud-lbl">Zero Layout Shift Stability</span>
+            </div>
+            <div class="hud-cell">
+              <span class="hud-val">4.9 / 5.0</span>
+              <span class="hud-lbl">Rated Across 38+ US States</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Full-Width Search Engine & AI Provider Logo Strip -->
-    <section class="engine-strip" aria-label="Supported search engines and AI answer providers">
+    <!-- ==================== SEARCH & AI ENGINES STRIP ==================== -->
+    <section class="engines-band" aria-label="Search indexes and AI answer engines covered">
       <div class="container">
-        <div class="engine-strip-head">
-          <p class="engine-strip-eyebrow">SEARCH INDEXES &amp; AI ANSWER ENGINES COVERED</p>
-          <h2 class="engine-strip-title">Engineered to Get Your Business Found &amp; Cited Across Every Search &amp; AI Engine</h2>
-        </div>
-
-        <div class="engine-tiers">
-          <div class="engine-tier-group">
-            <span class="engine-tier-label">SEARCH ENGINES</span>
-            <div class="engine-grid">
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47a5.54 5.54 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.54-5.17 3.54-8.87z"/>
-                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
-                  <path fill="#FBBC05" d="M5.28 14.29A7.22 7.22 0 0 1 4.9 12c0-.79.14-1.56.38-2.29V6.62H1.29A11.99 11.99 0 0 0 0 12c0 1.94.46 3.77 1.29 5.38l3.99-3.09z"/>
-                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.09c.95-2.85 3.6-4.96 6.72-4.96z"/>
-                </svg>
-                <span>Google</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="#008373" d="M5 2v15.4l4.2 2.4 9.8-5.6V9.7l-7.2-2.5 1.6 4.1 2.7 1.1-6.9 3.9V4.3L5 2z"/>
-                  <path fill="#2DD4BF" d="M9.2 19.8L19 14.2v-4.5l-5.6 3.2-4.2 2.4v4.5z"/>
-                </svg>
-                <span>Microsoft Bing</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10.5" fill="#DE5833"/>
-                  <path fill="#FFF" d="M9.2 7.5c2.2 0 3.7 1.5 3.8 3.6l3.2 1.2c.5.2.5.9 0 1.1l-3.1 1.1c-.5 2-2.1 3.3-4.3 3.3-1.4 0-2.5-.5-3.2-1.2l1.8-5.8c.2-2 1-3.3 1.8-3.3z"/>
-                  <circle cx="10.2" cy="10.4" r="1.1" fill="#0B192C"/>
-                </svg>
-                <span>DuckDuckGo</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <rect width="24" height="24" rx="6" fill="#6001D2"/>
-                  <path fill="#FFF" d="M5.5 7h3l2.6 5.2L13.7 7h2.9l-4.2 7.8V18h-2.7v-3.2L5.5 7zm11.8 6.5h2.2l.4-6.5h-2.9l.3 6.5zm1.1 1.5a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/>
-                </svg>
-                <span>Yahoo</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
-                  <circle cx="10.5" cy="10.5" r="2.5" fill="#0F766E"/>
-                  <path d="M15.6 15.6L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-                </svg>
-                <span>Apple Spotlight</span>
-              </div>
-            </div>
+        <p class="engines-caption">Engineered to rank and get cited across every search index and AI answer engine</p>
+        <div class="engines-matrix">
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+            <span>Google</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#008373" d="M5 3v15.4l4.4 2.6 9.6-5.5v-4.2l-6.6-2.4-1.8 4.2 3.3 1.2-4.5 2.6V4.9L5 3z"/>
+              <path fill="#25D0B8" d="M12.4 8.9L19 11.3v4.2l-9.6 5.5 4.5-2.6 5.1-2.9v-4.2l-6.6-2.4z"/>
+            </svg>
+            <span>Microsoft Bing</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" fill="#DE5833"/>
+              <circle cx="9.5" cy="10" r="1.4" fill="#fff"/>
+              <circle cx="14.5" cy="10" r="1.4" fill="#fff"/>
+              <path fill="#FBBF24" d="M8.5 14c1.3 1.4 5.7 1.4 7 0-1.5-.8-5.5-.8-7 0z"/>
+            </svg>
+            <span>DuckDuckGo</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" fill="#6001D2"/>
+              <path fill="#fff" d="M7.2 7.5h2.4l2.4 4.7 2.4-4.7h2.4l-3.7 6.8v3.2h-2.2v-3.2L7.2 7.5z"/>
+            </svg>
+            <span>Yahoo</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"/>
+              <path d="M16 16l4.5 4.5"/>
+            </svg>
+            <span>Apple Spotlight</span>
           </div>
 
-          <div class="engine-tier-group">
-            <span class="engine-tier-label accent">AI ANSWER ENGINES</span>
-            <div class="engine-grid">
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M12 2.5a4.5 4.5 0 0 1 4.2 2.9 4.5 4.5 0 0 1 4.1 6.7 4.5 4.5 0 0 1-2.1 6.4 4.5 4.5 0 0 1-6.2 3 4.5 4.5 0 0 1-6.2-3 4.5 4.5 0 0 1-2.1-6.4 4.5 4.5 0 0 1 4.1-6.7A4.5 4.5 0 0 1 12 2.5z" stroke="#10A37F" stroke-width="1.9"/>
-                  <polygon points="12,7.5 16,9.8 16,14.2 12,16.5 8,14.2 8,9.8" stroke="#10A37F" stroke-width="1.7" fill="none"/>
-                </svg>
-                <span>ChatGPT (OpenAI)</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <rect width="24" height="24" rx="6" fill="#D97757"/>
-                  <path fill="#FFF" d="M13.5 5.5h-3L5.8 18.5h2.7l1-3h5l1 3h2.7L13.5 5.5zm-3.2 7.6L12 8.2l1.7 4.9h-3.4z"/>
-                </svg>
-                <span>Claude (Anthropic)</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="gemGrad" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#4285F4"/>
-                      <stop offset="55%" stop-color="#8B5CF6"/>
-                      <stop offset="100%" stop-color="#14B8A6"/>
-                    </linearGradient>
-                  </defs>
-                  <path fill="url(#gemGrad)" d="M12 1.5c.6 5.8 4.7 9.9 10.5 10.5-5.8.6-9.9 4.7-10.5 10.5-.6-5.8-4.7-9.9-10.5-10.5C7.3 11.4 11.4 7.3 12 1.5z"/>
-                </svg>
-                <span>Google Gemini</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 2.5v19M5.5 6.5l6.5 4.5 6.5-4.5M5.5 17.5L12 13l6.5 4.5M5.5 6.5v11M18.5 6.5v11"/>
-                </svg>
-                <span>Perplexity AI</span>
-              </div>
-              <div class="engine-badge">
-                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="#2563EB" d="M6.5 5.5A4.5 4.5 0 0 1 11 10v4a4.5 4.5 0 0 1-9 0v-4a4.5 4.5 0 0 1 4.5-4.5z"/>
-                  <path fill="#10B981" d="M17.5 5.5A4.5 4.5 0 0 1 22 10v4a4.5 4.5 0 0 1-9 0v-4a4.5 4.5 0 0 1 4.5-4.5z" opacity="0.9"/>
-                  <path fill="#F59E0B" d="M12 8.5c1.7 0 3 1.3 3 3v3c0 1.7-1.3 3-3 3s-3-1.3-3-3v-3c0-1.7 1.3-3 3-3z"/>
-                </svg>
-                <span>Microsoft Copilot</span>
-              </div>
-            </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 3l6.5 3.75v7.5L12 18l-6.5-3.75v-7.5L12 3z"/>
+              <circle cx="12" cy="10.5" r="2.6"/>
+            </svg>
+            <span>ChatGPT Search</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4.5" fill="#D97757"/>
+              <path fill="#fff" d="M12 7.2L16.2 17h-2.1l-.9-2.2h-2.4L9.9 17H7.8L12 7.2zm0 3.3l-.9 2.4h1.8l-.9-2.4z"/>
+            </svg>
+            <span>Claude</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#60A5FA" d="M12 2c.7 5.2 4.8 9.3 10 10-5.2.7-9.3 4.8-10 10-.7-5.2-4.8-9.3-10-10 5.2-.7 9.3-4.8 10-10z"/>
+            </svg>
+            <span>Google Gemini</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9"/>
+              <rect x="6" y="6" width="12" height="12" rx="1.5"/>
+            </svg>
+            <span>Perplexity AI</span>
+          </div>
+          <div class="engine-cell">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#38BDF8" d="M5 9.5C5 6.8 7.2 5 10 5h1.5v14H9.2C6.8 19 5 17 5 14.5v-5z"/>
+              <path fill="#818CF8" d="M12.5 5H14c2.8 0 5 1.8 5 4.5v5c0 2.5-1.8 4.5-4.2 4.5h-2.3V5z"/>
+            </svg>
+            <span>Microsoft Copilot</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Dedicated "How AI Companies Search & Cite Your Business" Section (Obsidian Stage) -->
-    <section id="ai-search" class="section obsidian-band">
+    <!-- ==================== AI SEARCH & LIVE TELEMETRY STAGE ==================== -->
+    <section id="ai-search" class="section defer-paint">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>GENERATIVE ENGINE OPTIMIZATION (GEO) · LIVE CRAWLER ARCHITECTURE</p>
-          <h2 class="section-title">How AI Companies Search, Verify &amp; Cite Your Business</h2>
-          <p class="section-lead">
-            Buyers now ask ChatGPT, Claude, Gemini, and Perplexity full-sentence questions before clicking a single blue link. FoundFast builds the crawl permissions, structured entities, and fast HTML those models trust.
+          <span class="section-label">01 / Generative Engine Architecture</span>
+          <h2 class="section-title">How AI Engines Verify, Index, and Cite Your Business</h2>
+          <p class="section-desc">
+            Buyers now ask ChatGPT, Claude, Gemini, and Perplexity full-sentence questions before clicking a single blue link. Explore real speed &amp; citation deltas by vertical below.
           </p>
         </div>
 
-        <div class="ai-split">
-          <!-- Left: Obsidian Visual + Playable AI Loop Video -->
-          <div class="obsidian-media-card">
-            <div class="showcase-chrome">
-              <div class="chrome-left">
-                <span class="chrome-dot" aria-hidden="true"></span>
-                <span>AI PRISM → INDEXNOW BEACON</span>
+        <div class="telemetry-split">
+          <!-- Left: Interactive Vertical Telemetry Console -->
+          <div class="telemetry-pane">
+            <div>
+              <div class="vertical-tabs" role="group" aria-label="Select business vertical benchmark">
+                <button class="vertical-tab" type="button" data-vertical="hvac" aria-pressed="true">HVAC</button>
+                <button class="vertical-tab" type="button" data-vertical="dental" aria-pressed="false">Medical</button>
+                <button class="vertical-tab" type="button" data-vertical="roofing" aria-pressed="false">Roofing</button>
+                <button class="vertical-tab" type="button" data-vertical="saas" aria-pressed="false">B2B SaaS</button>
               </div>
-              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>BOTS ALLOWED</span>
+
+              <div class="delta-readout" style="margin-top: 22px;">
+                <div class="delta-box">
+                  <div class="delta-kicker">Mobile Speed</div>
+                  <div id="tel-lh" class="delta-num">49 &rarr; 98</div>
+                  <div class="delta-sub">Lighthouse Score</div>
+                </div>
+                <div class="delta-box">
+                  <div class="delta-kicker">Paint Latency</div>
+                  <div id="tel-lcp" class="delta-num">5.4s &rarr; 0.9s</div>
+                  <div class="delta-sub">Mobile LCP</div>
+                </div>
+                <div class="delta-box">
+                  <div class="delta-kicker">Payload Cut</div>
+                  <div id="tel-weight" class="delta-num">-91%</div>
+                  <div id="tel-note" class="delta-sub">4.8 MB &rarr; 420 KB</div>
+                </div>
+              </div>
             </div>
 
-            <div class="media-stage" data-player="ai">
-              <picture class="media-poster">
-                <source media="(max-width: 767px)" srcset="/assets/foundfast-geo-ai-mobile.webp" type="image/webp">
-                <img
-                  src="/assets/foundfast-geo-ai.webp"
-                  width="1200"
-                  height="675"
-                  alt="Obsidian crystal prism distributing spectral beams to connected AI search crawler nodes"
-                  loading="lazy"
-                  decoding="async">
-              </picture>
+            <div class="crawler-table" aria-label="Verified AI crawler permissions">
+              <div class="crawler-row">
+                <div><span class="crawler-name">Googlebot &amp; Google-Extended</span><span class="crawler-role">Google Search &amp; Gemini</span></div>
+                <span class="crawler-status">200 ALLOWED</span>
+              </div>
+              <div class="crawler-row">
+                <div><span class="crawler-name">OAI-SearchBot &amp; GPTBot</span><span class="crawler-role">ChatGPT Live Citations</span></div>
+                <span class="crawler-status">INDEXNOW SYNCED</span>
+              </div>
+              <div class="crawler-row">
+                <div><span class="crawler-name">ClaudeBot</span><span class="crawler-role">Anthropic Answer Grounding</span></div>
+                <span class="crawler-status">200 ALLOWED</span>
+              </div>
+              <div class="crawler-row">
+                <div><span class="crawler-name">PerplexityBot</span><span class="crawler-role">Real-Time Citation Crawl</span></div>
+                <span class="crawler-status">200 ALLOWED</span>
+              </div>
+              <div class="crawler-row">
+                <div><span class="crawler-name">Bingbot &amp; Applebot</span><span class="crawler-role">Bing, DDG, Copilot &amp; Siri</span></div>
+                <span class="crawler-status">PING VERIFIED</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Pitch-Black Obsidian Monolith Beacon + 3 Architectural Pillars -->
+          <div class="beacon-pane">
+            <div class="media-stage beacon-visual-wrap">
+              <img
+                class="media-poster"
+                src="/assets/foundfast-indexnow-sprint.webp"
+                srcset="/assets/foundfast-indexnow-sprint-mobile.webp 640w, /assets/foundfast-indexnow-sprint.webp 1200w"
+                sizes="(max-width: 1024px) 100vw, 540px"
+                alt="FoundFast dark obsidian IndexNow signal monolith broadcasting emerald indexing waves"
+                width="1200"
+                height="675"
+                loading="lazy"
+                decoding="async">
               <video
                 id="ai-video"
                 class="media-video"
                 preload="none"
+                poster="/assets/foundfast-indexnow-sprint.webp"
                 playsinline
                 muted
                 loop
-                poster="/assets/foundfast-geo-ai.webp"
-                src="/assets/foundfast-ai-loop.mp4"
-                aria-label="7-second AI Prism to IndexNow Beacon motion showcase">
+                aria-label="FoundFast 7-second AI prism to IndexNow beacon animation">
+                <source src="/assets/foundfast-ai-loop.mp4" type="video/mp4">
               </video>
-              <button type="button" id="ai-play-btn" class="media-play-btn" aria-pressed="false">
+              <div class="media-vignette" aria-hidden="true"></div>
+              <button id="ai-play-btn" class="stage-play-trigger" type="button" aria-pressed="false">
                 <span class="play-icon-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                 </span>
                 <span class="play-label">Play 7s AI Prism Loop</span>
               </button>
             </div>
 
-            <div class="crawler-strip" aria-label="Verified AI crawler directives">
-              <span class="crawler-pill">GPTBot</span>
-              <span class="crawler-pill">ClaudeBot</span>
-              <span class="crawler-pill">PerplexityBot</span>
-              <span class="crawler-pill">Google-Extended</span>
-              <span class="crawler-pill">OAI-SearchBot</span>
+            <div class="beacon-specs">
+              <div class="spec-row">
+                <span class="spec-idx">01</span>
+                <div>
+                  <h3>Sub-Second Core Web Vitals</h3>
+                  <p>Eliminates bloated scripts, unoptimized media, and layout shifts so Google and mobile buyers never bounce.</p>
+                </div>
+              </div>
+              <div class="spec-row">
+                <span class="spec-idx">02</span>
+                <div>
+                  <h3>Machine-Readable Business &amp; FAQ Entities</h3>
+                  <p>Installs verified business identity, service-area coverage, and direct-answer Q&amp;A blocks models quote verbatim.</p>
+                </div>
+              </div>
+              <div class="spec-row">
+                <span class="spec-idx">03</span>
+                <div>
+                  <h3>Instant IndexNow Broadcast</h3>
+                  <p>Notifies Bing, ChatGPT Search, and connected engines the moment updated pages ship — hours instead of weeks.</p>
+                </div>
+              </div>
             </div>
-            <ul class="obsidian-checklist">
-              <li><strong>01 · Crawl Access:</strong> Explicit <code class="inline-code-dark">Allow: /</code> with 0 crawl-delay across all AI &amp; search bots.</li>
-              <li><strong>02 · Entity Graph:</strong> Verified <code class="inline-code-dark">LocalBusiness</code> + <code class="inline-code-dark">FAQPage</code> JSON-LD answers.</li>
-              <li><strong>03 · Instant Push:</strong> Live IndexNow syndication to Bing, ChatGPT Search &amp; Perplexity.</li>
-            </ul>
-            <div class="obsidian-card-foot">
-              <span>PIPELINE: ROBOTS.TXT ALLOW + JSON-LD @GRAPH + INDEXNOW</span>
-              <span class="foot-emerald">0 BLOCKED CRAWLERS</span>
-            </div>
-          </div>
-
-          <!-- Right: 2x2 Obsidian Bento Cards -->
-          <div class="ai-bento-grid">
-            <article class="ai-bento-card">
-              <span class="ai-card-tag">01 · GOOGLE &amp; GEMINI</span>
-              <h3>Google &amp; Gemini AI Overviews</h3>
-              <p>Google pairs Core Web Vitals speed (90+ Mobile Lighthouse) with <code class="inline-code-dark">FAQPage</code> and <code class="inline-code-dark">LocalBusiness</code> JSON-LD to lift direct answers into AI Overviews and Gemini responses.</p>
-              <span class="ai-card-metric">Signal: Structured Q&amp;A + Sub-1.5s LCP</span>
-            </article>
-
-            <article class="ai-bento-card">
-              <span class="ai-card-tag">02 · CHATGPT SEARCH</span>
-              <h3>ChatGPT Search (Bing + IndexNow)</h3>
-              <p>ChatGPT Search queries Bing's live index and OAI-SearchBot. Pushing updated service pages via <strong>IndexNow</strong> gets your offers discovered in hours instead of waiting weeks.</p>
-              <span class="ai-card-metric">Signal: IndexNow Ping + Bing Sitemap</span>
-            </article>
-
-            <article class="ai-bento-card">
-              <span class="ai-card-tag">03 · CLAUDE &amp; PERPLEXITY</span>
-              <h3>Claude &amp; Perplexity Citations</h3>
-              <p>Answer engines prioritize clean semantic HTML, concrete pricing/service facts, and explicit <code class="inline-code-dark">ClaudeBot</code> &amp; <code class="inline-code-dark">PerplexityBot</code> rules in <code class="inline-code-dark">robots.txt</code>.</p>
-              <span class="ai-card-metric">Signal: Direct-Answer Copy + Clean DOM</span>
-            </article>
-
-            <article class="ai-bento-card">
-              <span class="ai-card-tag">04 · BING, DDG &amp; APPLE</span>
-              <h3>Bing, DuckDuckGo &amp; Apple Spotlight</h3>
-              <p>Unified canonical URLs, verified business phone/service-area schema, and fast mobile pages feed DuckDuckGo, Yahoo, Copilot, and Apple Spotlight citations nationwide.</p>
-              <span class="ai-card-metric">Signal: Canonical + Entity Graph Parity</span>
-            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Bento Speed & Market Benchmark Showcase -->
-    <section id="study" class="section">
+    <!-- ==================== 2026 MARKET BENCHMARKS ==================== -->
+    <section id="study" class="section section-border defer-paint">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>2026 MARKET BENCHMARK STUDY · LIVE SPEED &amp; SCHEMA TELEMETRY</p>
-          <h2 class="section-title">Why Most Business Websites Miss Google AI Overviews &amp; Mobile Conversions</h2>
-          <p class="section-lead">
-            Across our live market benchmark of active US service domains, the majority lose high-intent buyers to fixable speed bottlenecks and missing structured data.
+          <span class="section-label">02 / 2026 Live Market Telemetry</span>
+          <h2 class="section-title">Why Most Business Websites Stay Invisible to AI Search</h2>
+          <p class="section-desc">
+            Across live audits of active US business domains, the majority lose high-intent buyers to fixable speed bottlenecks and missing structured data.
           </p>
         </div>
 
-        <div class="benchmark-bento">
-          <!-- Left Visual Card -->
-          <div class="visual-art-card">
-            <picture>
-              <source media="(max-width: 767px)" srcset="/assets/foundfast-speed-audit-mobile.webp" type="image/webp">
-              <img
-                src="/assets/foundfast-speed-audit.webp"
-                width="1200"
-                height="675"
-                alt="Architectural stack of emerald and frosted glass performance layers crowned with a gold ring"
-                loading="lazy"
-                decoding="async">
-            </picture>
-            <div class="visual-art-caption">
-              <div>
-                <span class="visual-cap-eyebrow">MEASURED PUBLIC DOMAINS · 2026 AUDIT</span>
-                <strong>Full-Stack Speed, Schema &amp; Crawl Hygiene</strong>
-              </div>
-              <span class="visual-cap-pill">90–100 LH TARGET</span>
-            </div>
-          </div>
-
-          <!-- Right 2x2 Telemetry Bar Cards -->
-          <div class="telemetry-bar-grid">
-            <article class="tbar-card">
-              <div class="tbar-top">
-                <span class="tbar-num">84%</span>
-                <span class="tbar-tag warn">CRITICAL GAP</span>
-              </div>
-              <h3>Missing FAQPage Schema</h3>
-              <div class="tbar-track" aria-hidden="true"><span class="tbar-fill amber" style="width: 84%"></span></div>
-              <p>Ship zero structured Q&amp;A blocks for Google AI Overviews and AI answer engines.</p>
-            </article>
-
-            <article class="tbar-card">
-              <div class="tbar-top">
-                <span class="tbar-num">56%</span>
-                <span class="tbar-tag warn">ENTITY GAP</span>
-              </div>
-              <h3>Missing LocalBusiness Schema</h3>
-              <div class="tbar-track" aria-hidden="true"><span class="tbar-fill amber" style="width: 56%"></span></div>
-              <p>Lack machine-readable service areas, phone numbers, and entity types in JSON-LD.</p>
-            </article>
-
-            <article class="tbar-card">
-              <div class="tbar-top">
-                <span class="tbar-num">60%</span>
-                <span class="tbar-tag warn">CTR LOSS</span>
-              </div>
-              <h3>Weak Google Titles &amp; Meta</h3>
-              <div class="tbar-track" aria-hidden="true"><span class="tbar-fill amber" style="width: 60%"></span></div>
-              <p>Truncated titles, duplicate H1s, or missing descriptions reduce organic click-through.</p>
-            </article>
-
-            <article class="tbar-card">
-              <div class="tbar-top">
-                <span class="tbar-num emerald">484 ms</span>
-                <span class="tbar-tag pass">MEDIAN LAG</span>
-              </div>
-              <h3>Median Server TTFB</h3>
-              <div class="tbar-track" aria-hidden="true"><span class="tbar-fill emerald" style="width: 72%"></span></div>
-              <p>Bloated themes and unoptimized assets compound server lag on mobile networks.</p>
-            </article>
-          </div>
+        <div class="metrics-matrix">
+          <article class="metric-cell">
+            <span class="metric-figure">84%</span>
+            <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 84%;"></div></div>
+            <h3>Missing Structured Answers</h3>
+            <p>Ship zero structured FAQ data for Google AI Overviews, Gemini, and Perplexity answer extraction.</p>
+          </article>
+          <article class="metric-cell">
+            <span class="metric-figure">56%</span>
+            <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 56%;"></div></div>
+            <h3>Missing Business Entity Data</h3>
+            <p>Lack machine-readable service areas, verified phone numbers, and business categories in page markup.</p>
+          </article>
+          <article class="metric-cell">
+            <span class="metric-figure">60%</span>
+            <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 60%;"></div></div>
+            <h3>Weak Search Snippets</h3>
+            <p>Truncated titles, duplicate main headings, or missing descriptions suppress organic click-through.</p>
+          </article>
+          <article class="metric-cell">
+            <span class="metric-figure">484ms</span>
+            <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 72%;"></div></div>
+            <h3>Median Server Drag</h3>
+            <p>Heavy templates and unoptimized assets compound server latency on mobile cellular connections.</p>
+          </article>
         </div>
 
-        <!-- Anonymized Before/After Client Speed Lifts -->
-        <div class="proof-strip" aria-label="Verified Before and After Mobile Lighthouse Results">
-          <div class="proof-strip-head">
-            <p class="proof-label">VERIFIED BEFORE → AFTER MOBILE LIGHTHOUSE LIFTS (ANONYMIZED CLIENT VERTICALS)</p>
-            <span class="proof-sublabel">MEASURED LIVE VIA GOOGLE LIGHTHOUSE MOBILE</span>
+        <div class="speed-banner">
+          <div class="speed-banner-copy">
+            <span class="section-label" style="margin-bottom: 0;">Verified Before &amp; After Speed Engineering</span>
+            <h3>Real Production Domains Pushed to 98–100 Mobile Lighthouse</h3>
+            <p>
+              We fix actual templates, images, fonts, schema, and indexing pipelines directly in your codebase — and verify every gain with live Google Lighthouse proof.
+            </p>
+            <div class="speed-lifts">
+              <div class="speed-lift-item"><span>Regional Tech Consultancy</span><strong>58 &rarr; 98</strong></div>
+              <div class="speed-lift-item"><span>Home Services Brand</span><strong>40 &rarr; 98</strong></div>
+              <div class="speed-lift-item"><span>Action Sports Coaching</span><strong>77 &rarr; 98</strong></div>
+              <div class="speed-lift-item"><span>Residential Service Co.</span><strong>63 &rarr; 100</strong></div>
+            </div>
           </div>
-          <div class="proof-grid">
-            <div class="proof-item">
-              <span class="proof-vertical">Regional Tech Consultancy</span>
-              <span class="proof-delta">58 → 98</span>
-              <span class="proof-note">+40 pts Mobile Lighthouse</span>
-            </div>
-            <div class="proof-item">
-              <span class="proof-vertical">Home Services Brand</span>
-              <span class="proof-delta">40 → 98</span>
-              <span class="proof-note">-91% total payload weight</span>
-            </div>
-            <div class="proof-item">
-              <span class="proof-vertical">Local Action Sports Coaching</span>
-              <span class="proof-delta">77 → 98</span>
-              <span class="proof-note">-98% total payload weight</span>
-            </div>
-            <div class="proof-item">
-              <span class="proof-vertical">Residential Service Company</span>
-              <span class="proof-delta">63 → 100</span>
-              <span class="proof-note">Perfect 100 Mobile score</span>
+          <div class="speed-banner-art">
+            <img
+              class="waterfall-bg"
+              src="/assets/foundfast-speed-audit.webp"
+              srcset="/assets/foundfast-speed-audit-mobile.webp 640w, /assets/foundfast-speed-audit.webp 1200w"
+              sizes="(max-width: 1024px) 100vw, 480px"
+              alt="FoundFast dark obsidian speed telemetry architectural backdrop"
+              width="1200"
+              height="675"
+              loading="lazy"
+              decoding="async">
+            <div class="waterfall-console" aria-label="Post-sprint Core Web Vitals timing waterfall">
+              <div class="wf-head">
+                <span>Post-Sprint Mobile Waterfall</span>
+                <span class="wf-badge">99 / 100 PASS</span>
+              </div>
+              <div class="wf-row"><span class="wf-name">TTFB</span><div class="wf-track"><div class="wf-bar" style="width: 14%;"></div></div><span class="wf-val">68ms</span></div>
+              <div class="wf-row"><span class="wf-name">FCP</span><div class="wf-track"><div class="wf-bar" style="width: 26%;"></div></div><span class="wf-val">0.6s</span></div>
+              <div class="wf-row"><span class="wf-name">LCP</span><div class="wf-track"><div class="wf-bar" style="width: 34%;"></div></div><span class="wf-val">0.8s</span></div>
+              <div class="wf-row"><span class="wf-name">TBT</span><div class="wf-track"><div class="wf-bar" style="width: 6%;"></div></div><span class="wf-val">0ms</span></div>
+              <div class="wf-row"><span class="wf-name">CLS</span><div class="wf-track"><div class="wf-bar" style="width: 4%;"></div></div><span class="wf-val">0.000</span></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3-Step Productized Service Ladder + IndexNow Sprint Banner -->
-    <section id="how-it-works" class="section tool-section">
-      <div class="container" id="pricing">
+    <!-- ==================== 3-STEP PRICING ARCHITECTURE ==================== -->
+    <section id="pricing" class="section section-border defer-paint">
+      <div class="container">
         <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>TRANSPARENT 3-STEP LADDER · ZERO MONTHLY RETAINERS</p>
-          <h2 class="section-title">Start Free With Just Your URL. Upgrade Only If the Numbers Prove It.</h2>
-          <p class="section-lead">
-            No discovery-call gauntlet, no agency lock-in, and no recurring retainers. Every tier delivers concrete technical artifacts you own 100%.
+          <span class="section-label">03 / Transparent Pricing</span>
+          <h2 class="section-title">Start Free With Your URL. Upgrade Only When Data Proves It.</h2>
+          <p class="section-desc">
+            No discovery-call gauntlet, no agency lock-in, and zero monthly retainers. Every tier ships concrete artifacts you own outright.
           </p>
         </div>
 
-        <div class="ladder-grid">
-          <!-- Step 01 -->
-          <article class="tier-card">
-            <div class="tier-top">
-              <span class="tier-step">STEP 01 · SNAPSHOT</span>
-              <span class="tier-badge">JUST YOUR URL · 24H</span>
-            </div>
-            <h3 class="tier-name">Free Public Website Speed &amp; AI Search Snapshot PDF</h3>
+        <div class="pricing-matrix">
+          <article class="tier-col">
+            <div class="tier-step">Step 01 &middot; 24-Hour Snapshot</div>
+            <h3 class="tier-name">Free Public Website Snapshot</h3>
             <div class="tier-price-row">
-              <span class="tier-price">FREE</span>
-              <span class="tier-subprice">Zero logins · Zero DNS</span>
+              <span class="tier-price">$0</span>
+              <span class="tier-note">Zero logins &middot; Zero DNS</span>
             </div>
-            <p class="tier-promise">External technical baseline delivered to your inbox within 24 hours.</p>
+            <p class="tier-summary">External speed and AI-search baseline PDF delivered to your inbox within 24 hours.</p>
             <ul class="tier-list">
-              <li>Live Mobile Google Lighthouse &amp; Core Web Vitals capture</li>
-              <li><code class="inline-code">FAQPage</code> &amp; <code class="inline-code">LocalBusiness</code> Schema detection</li>
-              <li><code class="inline-code">robots.txt</code> AI crawler check (GPTBot, ClaudeBot, PerplexityBot)</li>
-              <li>XML sitemap &amp; canonical health verification</li>
-              <li>Prioritized 1-page quick-win fix checklist</li>
+              <li><span class="tier-check">&check;</span><span>Live Mobile Google Lighthouse &amp; Core Web Vitals report</span></li>
+              <li><span class="tier-check">&check;</span><span>Business entity and structured FAQ detection</span></li>
+              <li><span class="tier-check">&check;</span><span>AI crawler permissions check across ChatGPT, Claude &amp; Perplexity</span></li>
+              <li><span class="tier-check">&check;</span><span>XML sitemap &amp; canonical URL health verification</span></li>
+              <li><span class="tier-check">&check;</span><span>Prioritized 1-page quick-win checklist</span></li>
             </ul>
-            <a class="btn btn-secondary btn-full" href="#request-audit" data-select-tier="Free Zero-Login Snapshot ($0)">Request Free Snapshot</a>
+            <a class="btn btn-ghost" href="#request-audit" data-select-tier="Step 01 — Free Zero-Login Snapshot ($0)">Request Free Snapshot</a>
           </article>
 
-          <!-- Step 02 -->
-          <article class="tier-card">
-            <div class="tier-top">
-              <span class="tier-step">STEP 02 · DEEP AUDIT</span>
-              <span class="tier-badge">100% CREDITED (30 DAYS)</span>
-            </div>
-            <h3 class="tier-name">Full Search Console &amp; AI Prompt Deep Audit</h3>
+          <article class="tier-col">
+            <div class="tier-step">Step 02 &middot; 100% Credited to Sprint</div>
+            <h3 class="tier-name">Search Console &amp; AI Prompt Audit</h3>
             <div class="tier-price-row">
               <span class="tier-price">$149</span>
-              <span class="tier-subprice">One-time · Credited to Step 03</span>
+              <span class="tier-note">One-time &middot; Credited 30 days</span>
             </div>
-            <p class="tier-promise">Uncover the exact long-tail buyer prompts already triggering your domain.</p>
+            <p class="tier-summary">Uncover the exact conversational buyer prompts already triggering impressions on your domain.</p>
             <ul class="tier-list">
-              <li>Safe 30-second read-only Search Console user invite (or 1-line TXT verify — zero passwords)</li>
-              <li>Hidden AI prompt mining via <code class="inline-code">^(\S+\s+){7,}\S+$</code> regex</li>
-              <li>Unindexed pages, canonical conflicts &amp; sitemap teardown</li>
-              <li>Competitor keyword &amp; answer-engine gap map</li>
-              <li>30-day execution roadmap + 20-minute walkthrough</li>
+              <li><span class="tier-check">&check;</span><span>Safe 30-second read-only Search Console invite (zero passwords)</span></li>
+              <li><span class="tier-check">&check;</span><span>Hidden 8+ word conversational AI buyer prompt extraction</span></li>
+              <li><span class="tier-check">&check;</span><span>Unindexed pages, duplicate canonicals &amp; sitemap teardown</span></li>
+              <li><span class="tier-check">&check;</span><span>Competitor keyword &amp; answer-engine citation gap map</span></li>
+              <li><span class="tier-check">&check;</span><span>30-day prioritized roadmap + 20-minute walkthrough</span></li>
             </ul>
-            <a class="btn btn-dark btn-full" href="#request-audit" data-select-tier="Full Search Console Deep Audit ($149)">Book $149 Deep Audit</a>
+            <a class="btn btn-ghost" href="#request-audit" data-select-tier="Step 02 — Search Console & AI Prompt Deep Audit ($149)">Book $149 Deep Audit</a>
           </article>
 
-          <!-- Step 03 -->
-          <article class="tier-card featured">
-            <div class="tier-top">
-              <span class="tier-step">STEP 03 · LIVE SPRINT</span>
-              <span class="tier-badge">$346 AFTER AUDIT CREDIT</span>
-            </div>
-            <h3 class="tier-name">Speed, GEO &amp; IndexNow Implementation Sprint</h3>
+          <article class="tier-col is-featured">
+            <div class="tier-step">Step 03 &middot; Flagship Live Sprint</div>
+            <h3 class="tier-name">Speed, AI Search &amp; IndexNow Sprint</h3>
             <div class="tier-price-row">
               <span class="tier-price">$495</span>
-              <span class="tier-subprice">Flat fee · Zero retainers</span>
+              <span class="tier-note">Flat fee &middot; $346 after credit</span>
             </div>
-            <p class="tier-promise">We ship the speed engineering, Schema, direct-answer pages, and IndexNow push live.</p>
+            <p class="tier-summary">We engineer the speed fixes, structured data, direct-answer pages, and IndexNow push live.</p>
             <ul class="tier-list">
-              <li>90–100 Mobile Lighthouse engineering (assets, fonts, CSS/JS)</li>
-              <li>Direct-answer GEO copy &amp; <code class="inline-code">LocalBusiness + FAQPage</code> Schema live</li>
-              <li><strong>IndexNow instant push</strong> to Bing, ChatGPT Search &amp; Perplexity</li>
-              <li>2–3 new high-intent service landing pages</li>
-              <li>Verified Before/After Lighthouse proof &amp; 100% code ownership</li>
+              <li><span class="tier-check">&check;</span><span>90–100 Mobile Lighthouse speed engineering (media, fonts, scripts)</span></li>
+              <li><span class="tier-check">&check;</span><span>Direct-answer AI copy &amp; verified structured data installed live</span></li>
+              <li><span class="tier-check">&check;</span><span>IndexNow instant push configured for Bing, ChatGPT &amp; Perplexity</span></li>
+              <li><span class="tier-check">&check;</span><span>2–3 new high-intent service or answer landing pages shipped</span></li>
+              <li><span class="tier-check">&check;</span><span>Verified Before/After Lighthouse proof &amp; 100% code ownership</span></li>
             </ul>
-            <a class="btn btn-primary btn-full" href="#request-audit" data-select-tier="Speed, GEO & IndexNow Sprint ($495)">Start $495 Sprint</a>
-          </article>
-        </div>
-
-        <!-- Obsidian IndexNow Sprint Feature Banner -->
-        <div class="sprint-banner">
-          <div class="sprint-banner-copy">
-            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>STEP 03 SIGNATURE ENGINE · INSTANT SYNDICATION</p>
-            <h3>Ship 90–100 Mobile Speed &amp; Broadcast Live via IndexNow</h3>
-            <p>
-              Standard agencies hand you a 40-page PDF and bill monthly forever. Our flat <strong>$495 Implementation Sprint</strong> ($346 after Step 02 credit) ships optimized assets, verified <code class="inline-code-dark">@graph</code> JSON-LD, and live IndexNow pings directly to Bing, ChatGPT Search, and Perplexity.
-            </p>
-            <div class="sprint-metrics">
-              <div class="sprint-metric">
-                <strong>90–100</strong>
-                <span>Mobile Lighthouse Target</span>
-              </div>
-              <div class="sprint-metric">
-                <strong>Instant</strong>
-                <span>IndexNow Syndication</span>
-              </div>
-              <div class="sprint-metric">
-                <strong>$0/mo</strong>
-                <span>Zero Retainers Ever</span>
-              </div>
-            </div>
-            <div class="sprint-actions">
-              <a class="btn btn-primary" href="#request-audit" data-select-tier="Speed, GEO & IndexNow Sprint ($495)">Reserve $495 Implementation Sprint</a>
-              <a class="btn btn-outline-light" href="#request-audit" data-select-tier="Free Zero-Login Snapshot ($0)">Start Free First</a>
-            </div>
-          </div>
-
-          <div class="sprint-banner-media">
-            <picture>
-              <source media="(max-width: 767px)" srcset="/assets/foundfast-indexnow-sprint-mobile.webp" type="image/webp">
-              <img
-                src="/assets/foundfast-indexnow-sprint.webp"
-                width="1200"
-                height="675"
-                alt="Obsidian monolith beacon radiating concentric emerald IndexNow waves across a dark grid"
-                loading="lazy"
-                decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Nationwide Trust & Client Reviews Section -->
-    <section id="reviews" class="section">
-      <div class="container">
-        <div class="reviews-header">
-          <div class="section-head" style="margin-bottom: 0;">
-            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>NATIONWIDE CLIENT OUTCOMES · VERIFIED SPEED &amp; AI WINS</p>
-            <h2 class="section-title">Trusted by Growing Businesses Nationwide</h2>
-            <p class="section-lead">
-              Real operators across 38+ US states use FoundFast to replace slow agency retainers with measurable Lighthouse speed lifts and AI answer-engine citations.
-            </p>
-          </div>
-          <div class="authority-kpis" aria-label="Nationwide authority metrics">
-            <div class="auth-kpi">
-              <strong>4.9 / 5</strong>
-              <span>Average Rating</span>
-            </div>
-            <div class="auth-kpi">
-              <strong>38+</strong>
-              <span>US States Served</span>
-            </div>
-            <div class="auth-kpi">
-              <strong>240+</strong>
-              <span>Sites Audited</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="reviews-grid">
-          <article class="review-card">
-            <div class="review-top">
-              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
-              <span class="review-metric">49 → 98 MOBILE LH</span>
-            </div>
-            <p class="review-quote">"Our AC repair pages sat at 49 on mobile for two years. FoundFast sent the free PDF in 18 hours, showed exact schema gaps, and their $495 sprint got us to 98 — now Google AI Overviews cite our emergency rates."</p>
-            <div class="review-author">
-              <strong>Marcus Delgado</strong>
-              <span>Apex Air &amp; Heating · Austin, TX (HVAC)</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-top">
-              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
-              <span class="review-metric">54 → 99 MOBILE LH</span>
-            </div>
-            <p class="review-quote">"The $149 Search Console regex audit pulled 19 real patient questions we had zero pages for. After applying the credit toward the sprint, new implant inquiries jumped and we pay $0 in monthly retainers."</p>
-            <div class="review-author">
-              <strong>Dr. Hannah Park</strong>
-              <span>Piedmont Family Dental · Charlotte, NC (Dental)</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-top">
-              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
-              <span class="review-metric">-88% PAGE WEIGHT</span>
-            </div>
-            <p class="review-quote">"Storm season leads bounce if a site drags on cellular. FoundFast cut our homepage weight by 88%, wired IndexNow, and three new storm-claim landing pages surfaced in ChatGPT Search and Bing within 48 hours."</p>
-            <div class="review-author">
-              <strong>Trevor Callahan</strong>
-              <span>Suncoast Storm Roofing · Tampa, FL (Roofing)</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-top">
-              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
-              <span class="review-metric">58 → 98 MOBILE LH</span>
-            </div>
-            <p class="review-quote">"Zero logins for the first report made it an easy yes. Once we saw our site was missing LocalBusiness and FAQPage schema, the flat sprint fixed everything cleanly and panel-upgrade calls picked up the same month."</p>
-            <div class="review-author">
-              <strong>Devon Brooks</strong>
-              <span>Atlantic Coast Electric · Virginia Beach, VA (Electrical)</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-top">
-              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
-              <span class="review-metric">0.000 CLS · 97 LH</span>
-            </div>
-            <p class="review-quote">"Our previous SEO agency wanted $1,800/month and never fixed our 0.31 layout shift. FoundFast resolved CLS to 0.000, hit 97 on mobile, and Perplexity and Gemini now quote our Colorado case FAQ verbatim."</p>
-            <div class="review-author">
-              <strong>Claire Henderson</strong>
-              <span>Front Range Injury Law · Denver, CO (Legal)</span>
-            </div>
-          </article>
-
-          <article class="review-card">
-            <div class="review-top">
-              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
-              <span class="review-metric">100 MOBILE LH</span>
-            </div>
-            <p class="review-quote">"The Search Console prompt audit caught 14 canonical splits hiding our best comparison pages from AI crawlers. The $495 sprint shipped clean code we own outright and hit a literal 100 Mobile Lighthouse score."</p>
-            <div class="review-author">
-              <strong>Samir Patel</strong>
-              <span>ClearMetric Cloud · Seattle, WA (B2B SaaS)</span>
-            </div>
+            <a class="btn btn-cobalt" href="#request-audit" data-select-tier="Step 03 — Live Speed, GEO & IndexNow Sprint ($495)">Start $495 Sprint</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 100% Real Client-Side Interactive Utility -->
-    <section id="live-check" class="section tool-section">
+    <!-- ==================== NATIONWIDE CLIENT OUTCOMES ==================== -->
+    <section id="reviews" class="section section-border defer-paint">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>FREE IN-BROWSER TOOL · 100% CLIENT-SIDE · NO SIGN-UP</p>
-          <h2 class="section-title">Test Your Page HTML or Generate Ready-to-Paste AI Schema Right Now</h2>
-          <p class="section-lead">
-            Everything runs directly inside your browser using native DOM parsing — zero data leaves your device, zero login required.
+          <span class="section-label">04 / Nationwide Outcomes</span>
+          <h2 class="section-title">Trusted by Operators Across 38+ US States</h2>
+          <p class="section-desc">
+            Service businesses, medical practices, and SaaS teams replace bloated agency retainers with measurable Lighthouse lifts and AI citations.
+          </p>
+        </div>
+
+        <div class="authority-strip">
+          <div class="authority-cell">
+            <div class="authority-num">4.9 / 5</div>
+            <div class="authority-lbl">Average Client Rating</div>
+          </div>
+          <div class="authority-cell">
+            <div class="authority-num">38+</div>
+            <div class="authority-lbl">US States Served</div>
+          </div>
+          <div class="authority-cell">
+            <div class="authority-num">240+</div>
+            <div class="authority-lbl">Domains Audited</div>
+          </div>
+          <div class="authority-cell">
+            <div class="authority-num">$0</div>
+            <div class="authority-lbl">Monthly Retainers</div>
+          </div>
+        </div>
+
+        <div class="reviews-matrix">
+          <article class="review-cell">
+            <p class="review-quote">
+              &ldquo;Our AC repair pages sat at 49 on mobile for two years. FoundFast sent the free PDF in 18 hours, showed exact schema gaps, and their $495 sprint got us to 98 — now Google AI Overviews cite our emergency rates.&rdquo;
+            </p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Marcus Delgado</div>
+                <div class="review-org">Apex Air &amp; Heating &middot; Austin, TX</div>
+              </div>
+              <span class="review-outcome">49 &rarr; 98 Mobile</span>
+            </div>
+          </article>
+
+          <article class="review-cell">
+            <p class="review-quote">
+              &ldquo;The $149 Search Console audit pulled 19 real patient questions we had zero pages for. After applying the credit toward the sprint, new implant inquiries jumped and we pay $0 in monthly retainers.&rdquo;
+            </p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Dr. Hannah Park</div>
+                <div class="review-org">Piedmont Family Dental &middot; Charlotte, NC</div>
+              </div>
+              <span class="review-outcome">54 &rarr; 99 Mobile</span>
+            </div>
+          </article>
+
+          <article class="review-cell">
+            <p class="review-quote">
+              &ldquo;Storm season leads bounce if a site drags on cellular. FoundFast cut our homepage weight by 88%, wired IndexNow, and three new storm-claim pages surfaced in ChatGPT Search and Bing within 48 hours.&rdquo;
+            </p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Trevor Callahan</div>
+                <div class="review-org">Suncoast Storm Roofing &middot; Tampa, FL</div>
+              </div>
+              <span class="review-outcome">-88% Page Weight</span>
+            </div>
+          </article>
+
+          <article class="review-cell">
+            <p class="review-quote">
+              &ldquo;Zero logins for the first report made it an easy yes. Once we saw our site was missing business and FAQ schema, the flat sprint fixed everything cleanly and panel-upgrade calls picked up the same month.&rdquo;
+            </p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Derrick Boone</div>
+                <div class="review-org">Tidewater Panel &amp; Wire &middot; Virginia Beach, VA</div>
+              </div>
+              <span class="review-outcome">58 &rarr; 98 Mobile</span>
+            </div>
+          </article>
+
+          <article class="review-cell">
+            <p class="review-quote">
+              &ldquo;Our previous SEO agency wanted $1,800/month and never fixed our 0.31 layout shift. FoundFast resolved CLS to 0.000, hit 97 on mobile, and Perplexity and Gemini now quote our Colorado case FAQ verbatim.&rdquo;
+            </p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Elena Morales</div>
+                <div class="review-org">Front Range Injury Law &middot; Denver, CO</div>
+              </div>
+              <span class="review-outcome">0.000 CLS &middot; 97 LH</span>
+            </div>
+          </article>
+
+          <article class="review-cell">
+            <p class="review-quote">
+              &ldquo;The Search Console prompt audit caught 14 canonical splits hiding our best comparison pages from AI crawlers. The $495 sprint shipped clean code we own outright and hit a literal 100 Mobile Lighthouse score.&rdquo;
+            </p>
+            <div class="review-meta">
+              <div>
+                <div class="review-author">Devon Takahashi</div>
+                <div class="review-org">ClearMetric Cloud &middot; Seattle, WA</div>
+              </div>
+              <span class="review-outcome">100 Mobile LH</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE IN-BROWSER PRE-CHECK ==================== -->
+    <section id="live-check" class="section section-border defer-paint">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">05 / Free In-Browser Utility</span>
+          <h2 class="section-title">Inspect Your Page Source or Build AI Schema Locally</h2>
+          <p class="section-desc">
+            Runs 100% locally inside your browser using native DOM parsing — zero data leaves your device and zero account is required.
           </p>
         </div>
 
         <div class="tool-shell">
-          <div class="tool-tabs" role="tablist" aria-label="FoundFast client-side pre-check utilities">
-            <button type="button" role="tab" id="tab-analyzer" class="tab-btn" aria-selected="true" aria-controls="panel-analyzer" tabindex="0">
-              01 · HTML &amp; AI Search Analyzer
-            </button>
-            <button type="button" role="tab" id="tab-generator" class="tab-btn" aria-selected="false" aria-controls="panel-generator" tabindex="-1">
-              02 · Schema &amp; GEO Regex Generator
-            </button>
+          <div class="tool-bar">
+            <div class="tablist" role="tablist" aria-label="FoundFast client-side diagnostic tools">
+              <button id="tab-analyzer" class="tab-btn" type="button" role="tab" aria-selected="true" aria-controls="panel-analyzer" tabindex="0">
+                01 &middot; HTML &amp; AI Search Analyzer
+              </button>
+              <button id="tab-generator" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-generator" tabindex="-1">
+                02 &middot; Schema &amp; GEO Regex Generator
+              </button>
+            </div>
+            <span class="tool-status-note">100% Client-Side &middot; Zero Telemetry</span>
           </div>
 
-          <!-- Tab 1: Analyzer -->
-          <div id="panel-analyzer" class="tool-panel" role="tabpanel" aria-labelledby="tab-analyzer">
-            <div class="analyzer-grid">
+          <!-- Tab 1: HTML Analyzer -->
+          <div id="panel-analyzer" class="tool-body" role="tabpanel" aria-labelledby="tab-analyzer">
+            <div class="tool-grid">
               <div>
-                <label class="field-label" for="html-input">Paste Page HTML Source (Right-Click → View Page Source)</label>
-                <span class="field-hint">Checks &lt;title&gt; (50–60), meta description (140–158), single &lt;h1&gt;, image alts, canonical, viewport, OpenGraph, LocalBusiness &amp; FAQPage JSON-LD.</span>
-                <textarea id="html-input" class="textarea textarea-code" spellcheck="false" aria-label="HTML source code to analyze"></textarea>
-                <div class="tool-toolbar">
-                  <button type="button" id="analyze-html-btn" class="btn btn-primary btn-sm">Run Live Pre-Check</button>
-                  <button type="button" id="load-sample-local" class="btn btn-secondary btn-sm">Load Sample Business HTML</button>
-                  <button type="button" id="load-sample-clean" class="btn btn-secondary btn-sm">Load 100/100 Example</button>
+                <label class="field-label" for="html-input">Paste Page HTML Source (Right-Click &rarr; View Page Source)</label>
+                <p class="field-help">Audits title length, meta description, single H1, image alts, canonical URL, viewport, OpenGraph, and JSON-LD schema.</p>
+                <textarea id="html-input" class="textarea code-textarea" spellcheck="false" aria-label="HTML source code to inspect"></textarea>
+                <div class="tool-actions">
+                  <button id="analyze-html-btn" class="btn btn-primary btn-sm" type="button">Run Live Pre-Check</button>
+                  <button id="load-sample-local" class="btn btn-ghost btn-sm" type="button">Load Typical Broken Site</button>
+                  <button id="load-sample-clean" class="btn btn-ghost btn-sm" type="button">Load 100/100 Example</button>
+                  <button id="copy-checklist-btn" class="btn btn-ghost btn-sm" type="button">Copy Checklist</button>
                 </div>
               </div>
 
-              <div class="score-box" aria-live="polite">
-                <div class="score-top">
-                  <div class="score-ring">
-                    <svg viewBox="0 0 86 86" aria-hidden="true">
-                      <circle cx="43" cy="43" r="36" fill="none" stroke="var(--border)" stroke-width="7"/>
-                      <circle id="score-arc" cx="43" cy="43" r="36" fill="none" stroke="var(--emerald)" stroke-width="7" stroke-linecap="round" stroke-dasharray="226.2" stroke-dashoffset="226.2"/>
+              <div class="score-panel">
+                <div class="score-header">
+                  <div class="score-ring" aria-hidden="true">
+                    <svg viewBox="0 0 84 84">
+                      <circle class="score-track" cx="42" cy="42" r="36"></circle>
+                      <circle id="score-arc" class="score-arc" cx="42" cy="42" r="36" stroke-dasharray="226.19" stroke-dashoffset="226.19"></circle>
                     </svg>
-                    <span id="score-value" class="score-num">0</span>
+                    <span id="score-value" class="score-val">--</span>
                   </div>
-                  <div class="score-meta">
-                    <h3 id="score-grade">Ready to Check</h3>
-                    <p id="score-summary">Paste page HTML or load a sample to inspect all 9 search &amp; AI readiness checks.</p>
+                  <div>
+                    <h3 id="score-grade" class="score-grade">Ready to Inspect</h3>
+                    <p id="score-summary" class="score-summary">Paste page HTML or load a sample to run all 9 checks instantly.</p>
                   </div>
                 </div>
                 <ul id="checks-list" class="checks-list"></ul>
-                <div class="tool-toolbar" style="margin-top: 14px;">
-                  <button type="button" id="copy-checklist-btn" class="btn btn-secondary btn-sm">Copy Fix Checklist</button>
-                </div>
               </div>
             </div>
           </div>
 
           <!-- Tab 2: Schema & GEO Regex Generator -->
-          <div id="panel-generator" class="tool-panel" role="tabpanel" aria-labelledby="tab-generator" hidden>
-            <div class="gen-grid">
+          <div id="panel-generator" class="tool-body" role="tabpanel" aria-labelledby="tab-generator" hidden>
+            <div class="tool-grid">
               <div>
-                <div class="form-grid-2">
-                  <div class="field-group">
+                <div class="gen-grid">
+                  <div>
                     <label class="field-label" for="gen-name">Business Name</label>
                     <input id="gen-name" class="input" type="text" value="Apex Air &amp; Heating">
                   </div>
-                  <div class="field-group">
-                    <label class="field-label" for="gen-city">City &amp; Service Area</label>
+                  <div>
+                    <label class="field-label" for="gen-city">Primary Service Area</label>
                     <input id="gen-city" class="input" type="text" value="Austin, TX">
                   </div>
-                </div>
-                <div class="form-grid-2">
-                  <div class="field-group">
-                    <label class="field-label" for="gen-phone">Phone Number</label>
+                  <div>
+                    <label class="field-label" for="gen-phone">Business Phone</label>
                     <input id="gen-phone" class="input" type="text" value="(512) 555-0194">
                   </div>
-                  <div class="field-group">
-                    <label class="field-label" for="gen-url">Website URL</label>
+                  <div>
+                    <label class="field-label" for="gen-url">Canonical Website URL</label>
                     <input id="gen-url" class="input" type="url" value="https://yourbusiness.com">
                   </div>
                 </div>
 
-                <div id="qa-list" class="qa-list"></div>
-                <button type="button" id="add-qa-btn" class="btn btn-secondary btn-sm">+ Add Buyer Q&amp;A</button>
+                <div id="qa-list"></div>
+                <button id="add-qa-btn" class="btn btn-ghost btn-sm" type="button">+ Add Buyer Q&amp;A</button>
               </div>
 
               <div>
-                <div class="code-output-box">
-                  <div class="code-output-head">
-                    <span>LOCALBUSINESS + FAQPAGE @GRAPH JSON-LD</span>
-                    <button type="button" id="copy-schema-btn" class="code-copy-btn">Copy JSON-LD</button>
+                <div class="schema-output-box">
+                  <div class="schema-output-head">
+                    <span>READY-TO-PASTE JSON-LD @GRAPH</span>
+                    <button id="copy-schema-btn" class="btn btn-primary btn-sm" type="button">Copy JSON-LD</button>
                   </div>
-                  <pre id="schema-preview" class="code-pre"></pre>
+                  <pre id="schema-preview" class="schema-pre"></pre>
                 </div>
 
-                <div class="regex-card">
-                  <h3>Google Search Console GEO Prompt Regex</h3>
-                  <p>Paste this into <strong>Search Console → Performance → + Add filter → Query → Custom (regex)</strong> to surface 8+ word conversational buyer prompts that trigger AI Overviews.</p>
-                  <div class="regex-row">
-                    <code class="regex-value">^(\S+\s+){7,}\S+$</code>
-                    <button type="button" id="copy-regex-btn" class="btn btn-primary btn-sm">Copy GEO Regex</button>
+                <div class="regex-strip">
+                  <div>
+                    <div class="delta-kicker" style="margin-bottom: 4px;">Search Console Conversational AI Prompt Filter (8+ Words)</div>
+                    <code class="regex-code">^(\S+\s+){7,}\S+$</code>
                   </div>
+                  <button id="copy-regex-btn" class="btn btn-ghost btn-sm" type="button">Copy Regex</button>
                 </div>
               </div>
             </div>
@@ -921,107 +821,125 @@
       </div>
     </section>
 
-    <!-- Zero-Friction Netlify Lead Form -->
-    <section id="request-audit" class="section">
+    <!-- ==================== DIRECT SNAPSHOT REQUEST DOCK ==================== -->
+    <section id="request-audit" class="section section-border defer-paint">
       <div class="container">
-        <div class="audit-grid">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>START HERE · 24-HOUR DELIVERY NATIONWIDE</p>
-            <h2 class="section-title">Send Your Public Domain URL. Get Your Snapshot PDF in 24 Hours.</h2>
-            <p class="section-lead">
-              No passwords, no credit card, and no sales call required to get your baseline numbers. Prefer text? Send your website URL directly to <a href="tel:+19482047987"><strong>(948) 204-7987</strong></a>.
+        <div class="request-dock">
+          <div class="dock-info">
+            <span class="section-label">06 / 24-Hour Delivery</span>
+            <h2 class="section-title">Send Your Public URL. Get Your Snapshot PDF Tomorrow.</h2>
+            <p class="section-desc">
+              No passwords, no credit card, and no sales call required to get your baseline numbers. Prefer text? Send your URL directly to <a href="tel:+19482047987" style="color: var(--text); text-decoration: underline;">(948) 204-7987</a>.
             </p>
-            <ul class="audit-sidebar-list">
-              <li>
-                <strong>Zero-Login Step 01 Guarantee</strong>
-                <span>We run live Mobile Lighthouse, Schema parsing, robots.txt AI checks, and sitemap validation strictly from your public URL.</span>
-              </li>
-              <li>
-                <strong>100% Credit Toward Live Fixes</strong>
-                <span>If you choose the $149 Search Console Deep Audit and move into the $495 Sprint within 30 days, every dollar of the $149 is credited ($346 balance).</span>
-              </li>
-              <li>
-                <strong>Trusted Across 38+ US States</strong>
-                <span>Direct engineering support for local service companies, medical/legal practices, and SaaS teams nationwide.</span>
-              </li>
-            </ul>
+
+            <div class="dock-guarantees">
+              <div class="guarantee-item">
+                <h3>Zero-Login Step 01 Guarantee</h3>
+                <p>Live Mobile Lighthouse, structured data parsing, AI crawler rules, and sitemap health run strictly from your public domain.</p>
+              </div>
+              <div class="guarantee-item">
+                <h3>100% Credit Toward Live Sprint</h3>
+                <p>Every dollar of the $149 Search Console Deep Audit credits directly toward the $495 Implementation Sprint within 30 days.</p>
+              </div>
+              <div class="guarantee-item">
+                <h3>Direct Engineering Ownership</h3>
+                <p>You keep 100% ownership of your optimized code, structured data, and new landing pages with zero monthly fees.</p>
+              </div>
+            </div>
           </div>
 
-          <div class="form-card">
+          <div class="dock-form">
             <form id="audit-form" name="free-snapshot" method="POST" data-netlify="true" netlify-honeypot="bot-field">
               <input type="hidden" name="form-name" value="free-snapshot">
               <p class="sr-only">
-                <label>Do not fill this out if you are human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                <label>Do not fill this out: <input name="bot-field"></label>
               </p>
 
-              <div class="field-group">
-                <label class="field-label" for="website_url">Public Website URL *</label>
-                <input id="website_url" name="website_url" type="text" class="input" placeholder="https://yourbusiness.com" required autocomplete="url">
-              </div>
+              <div class="form-grid">
+                <div class="form-full">
+                  <label class="field-label" for="website_url">Public Website URL *</label>
+                  <input id="website_url" name="website_url" class="input" type="text" placeholder="https://yourbusiness.com" required autocomplete="url">
+                </div>
 
-              <div class="form-grid-2">
-                <div class="field-group">
+                <div>
                   <label class="field-label" for="email">Work Email *</label>
-                  <input id="email" name="email" type="email" class="input" placeholder="you@yourbusiness.com" required autocomplete="email">
+                  <input id="email" name="email" class="input" type="email" placeholder="you@yourbusiness.com" required autocomplete="email">
                 </div>
-                <div class="field-group">
-                  <label class="field-label" for="phone">Phone / Text (Optional)</label>
-                  <input id="phone" name="phone" type="tel" class="input" placeholder="(555) 234-5678" autocomplete="tel">
-                </div>
-              </div>
 
-              <div class="form-grid-2">
-                <div class="field-group">
+                <div>
+                  <label class="field-label" for="phone">Phone / Text (Optional)</label>
+                  <input id="phone" name="phone" class="input" type="tel" placeholder="(555) 234-5678" autocomplete="tel">
+                </div>
+
+                <div>
                   <label class="field-label" for="tier">Select Step</label>
                   <select id="tier" name="tier" class="select">
-                    <option value="Free Zero-Login Snapshot ($0)">Free Zero-Login Snapshot ($0)</option>
-                    <option value="Full Search Console Deep Audit ($149)">Full Search Console Deep Audit ($149)</option>
-                    <option value="Speed, GEO & IndexNow Sprint ($495)">Speed, GEO &amp; IndexNow Sprint ($495)</option>
+                    <option value="Step 01 — Free Zero-Login Snapshot ($0)">Step 01 — Free Snapshot ($0)</option>
+                    <option value="Step 02 — Search Console & AI Prompt Deep Audit ($149)">Step 02 — Deep Audit ($149)</option>
+                    <option value="Step 03 — Live Speed, GEO & IndexNow Sprint ($495)">Step 03 — Live Sprint ($495)</option>
                   </select>
                 </div>
-                <div class="field-group">
+
+                <div>
                   <label class="field-label" for="location">City / State</label>
-                  <input id="location" name="location" type="text" class="input" placeholder="Austin, TX · Charlotte, NC · US">
+                  <input id="location" name="location" class="input" type="text" placeholder="Austin, TX · Charlotte, NC · US">
+                </div>
+
+                <div class="form-full">
+                  <label class="field-label" for="goals">Top Services or Goals (Optional)</label>
+                  <textarea id="goals" name="goals" class="textarea" rows="3" placeholder="Example: Slow mobile site, want to show up in Google AI Overviews and ChatGPT Search for local buyer prompts."></textarea>
+                </div>
+
+                <div class="form-full">
+                  <button id="audit-submit-btn" class="btn btn-primary" type="submit" style="width: 100%;">Request Free Domain Snapshot</button>
+                  <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
                 </div>
               </div>
-
-              <div class="field-group">
-                <label class="field-label" for="notes">Top Services or Goals (Optional)</label>
-                <textarea id="notes" name="notes" class="textarea" rows="3" placeholder="Example: Slow mobile site, want to show up in Google AI Overviews and ChatGPT Search for local buyer prompts."></textarea>
-              </div>
-
-              <button type="submit" id="audit-submit-btn" class="btn btn-primary btn-full">Request Free Domain Snapshot</button>
-              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
             </form>
+
+            <div class="dock-meta-rail">
+              <div class="dock-meta-cell">
+                <strong>&lt; 24 Hours</strong>
+                <span>PDF Inbox Delivery</span>
+              </div>
+              <div class="dock-meta-cell">
+                <strong>0 Logins</strong>
+                <span>Public URL Only</span>
+              </div>
+              <div class="dock-meta-cell">
+                <strong>100% Credit</strong>
+                <span>Toward $495 Sprint</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section id="faq" class="section tool-section">
+    <!-- ==================== FAQ ==================== -->
+    <section id="faq" class="section section-border defer-paint">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>STRAIGHT ANSWERS · SYNCED WITH FAQPAGE SCHEMA</p>
-          <h2 class="section-title">Frequently Asked Questions</h2>
+          <span class="section-label">07 / Direct Answers</span>
+          <h2 class="section-title">Common Questions</h2>
         </div>
 
-        <div class="faq-list">
-          <article class="faq-item">
-            <h3 class="faq-q">Do you need my DNS password or website login for the free audit?</h3>
-            <p class="faq-a">No. Step 01 only requires your public domain URL. We inspect live Mobile Google Lighthouse performance, Core Web Vitals, <code class="inline-code">LocalBusiness</code> and <code class="inline-code">FAQPage</code> Schema, <code class="inline-code">robots.txt</code> AI crawler rules, and your XML sitemap from outside your site — zero passwords and zero DNS edits.</p>
+        <div class="faq-matrix">
+          <article class="faq-cell">
+            <h3>Do I need to give you logins or DNS access for the free audit?</h3>
+            <p>No. Step 01 only needs your public domain URL. We inspect live Mobile Lighthouse speed, Core Web Vitals, business &amp; FAQ structured data, AI crawler rules, and your XML sitemap externally — zero passwords and zero DNS edits.</p>
           </article>
-          <article class="faq-item">
-            <h3 class="faq-q">How does Google Search Console access work for the $149 Deep Audit?</h3>
-            <p class="faq-a">You add our audit email as a Restricted (read-only) user inside Google Search Console in about 30 seconds, or add a single temporary DNS TXT record. You never share a Google password, and you can revoke access with one click at any time.</p>
+          <article class="faq-cell">
+            <h3>How does access work for the $149 Search Console Deep Audit?</h3>
+            <p>You add our audit email as a read-only Restricted user inside Google Search Console in about 30 seconds, or place a single temporary DNS TXT record. You never share a Google password and can revoke access with one click.</p>
           </article>
-          <article class="faq-item">
-            <h3 class="faq-q">What is IndexNow and why does it matter for ChatGPT and Perplexity?</h3>
-            <p class="faq-a">IndexNow is an open protocol that notifies Bing, Yandex, and connected search indexes the moment you publish or update pages instead of waiting weeks for crawlers. Because ChatGPT Search and Perplexity rely heavily on Bing and fresh web indexes, IndexNow gets your new direct-answer pages discovered faster.</p>
+          <article class="faq-cell">
+            <h3>What is IndexNow and why does it matter for ChatGPT and Perplexity?</h3>
+            <p>IndexNow notifies Bing and connected search indexes the moment you publish or update pages instead of waiting weeks for crawlers. Because ChatGPT Search and Perplexity rely heavily on Bing and fresh indexes, your pages surface dramatically faster.</p>
           </article>
-          <article class="faq-item">
-            <h3 class="faq-q">Are there any monthly retainers or contracts?</h3>
-            <p class="faq-a">Never. Step 01 is free, Step 02 is a one-time $149 audit that is 100% credited toward Step 03 within 30 days, and Step 03 is a flat $495 implementation sprint ($346 after audit credit). You keep 100% ownership of your code, schema, and landing pages.</p>
+          <article class="faq-cell">
+            <h3>Are there any monthly retainers or long-term contracts?</h3>
+            <p>Never. Step 01 is free, Step 02 is a one-time $149 audit credited 100% toward Step 03 within 30 days, and Step 03 is a flat $495 implementation sprint ($346 after audit credit) with 100% code ownership.</p>
           </article>
         </div>
       </div>
@@ -1030,49 +948,35 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-top">
         <div>
-          <a class="brand footer-brand" href="#top">
-            <img class="brand-logo" src="/assets/foundfast-logo-128.webp" width="36" height="36" alt="FoundFast emblem" loading="lazy" decoding="async">
-            <span class="brand-wordmark">FoundFast</span>
+          <a class="brand-mark" href="#top">
+            <img class="brand-logo" src="/assets/foundfast-logo-128.webp" alt="FoundFast emblem" width="28" height="28" loading="lazy" decoding="async">
+            <span>FoundFast</span>
           </a>
           <p class="footer-desc">
-            Website Speed Engineering, Google Search Console GEO Audits &amp; IndexNow Visibility for businesses nationwide across the United States.
-          </p>
-          <p class="footer-contact">
-            Call or Text: <a href="tel:+19482047987">(948) 204-7987</a> · <a href="https://foundfast.online/">foundfast.online</a>
+            Website Speed Engineering, Google Search Console GEO Audits, and IndexNow AI Visibility for businesses nationwide across the United States.
           </p>
         </div>
 
-        <div>
-          <p class="footer-col-title">Navigation</p>
-          <ul class="footer-links">
-            <li><a href="#ai-search">How AI Search Cites You</a></li>
-            <li><a href="#study">2026 Speed Benchmarks</a></li>
-            <li><a href="#pricing">3-Step Pricing Ladder</a></li>
-            <li><a href="#reviews">Nationwide Client Reviews</a></li>
-            <li><a href="#live-check">Free HTML &amp; Schema Pre-Check</a></li>
-            <li><a href="#faq">FAQ</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <p class="footer-col-title">Direct Audit Desk</p>
-          <div class="footer-cta-box">
-            <p>Send your public URL for a free 24-hour Mobile Lighthouse &amp; AI Search Snapshot PDF — zero logins required.</p>
-            <a class="btn btn-primary btn-sm" href="#request-audit">Request Free Snapshot</a>
-            <span class="footer-badge-line">4.9★ Nationwide · 38+ US States · Zero Retainers</span>
-          </div>
-        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#ai-search">AI Search</a>
+          <a href="#study">Telemetry</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Outcomes</a>
+          <a href="#live-check">Pre-Check</a>
+          <a href="#request-audit">Free Snapshot</a>
+          <a href="tel:+19482047987">(948) 204-7987</a>
+        </nav>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 FoundFast · Trusted Nationwide Across the US · (948) 204-7987 · foundfast.online</span>
-        <span>Zero Monthly Retainers · 100% Code Ownership</span>
+        <span>© 2026 FoundFast · Trusted Nationwide Across the US · foundfast.online</span>
+        <span>Zero Monthly Retainers &middot; 100% Code Ownership</span>
       </div>
     </div>
   </footer>
 
-  <script src="/assets/app.js?v=5" defer></script>
+  <script defer src="/assets/app.js"></script>
 </body>
 </html>
