@@ -422,13 +422,14 @@ section[id],
 
 .section {
   padding: 72px 0;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 620px;
+  contain: layout style;
 }
 
-.site-footer {
+#live-check,
+#request-audit,
+#faq {
   content-visibility: auto;
-  contain-intrinsic-size: auto 340px;
+  contain-intrinsic-size: auto 900px;
 }
 
 .section-head {
