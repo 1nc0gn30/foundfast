@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FoundFast — Free Website Speed &amp; AI Search Snapshot Flyer</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <style>
+    @page {
+      size: 8.5in 11in;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 8.5in;
+      height: 11in;
+      overflow: hidden;
+      background: #FAF8F3;
+      color: #0B192C;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 8.5in;
+      height: 11in;
+      display: flex;
+      flex-direction: column;
+      background: #FAF8F3;
+      background-image:
+        linear-gradient(to right, rgba(197, 189, 169, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(197, 189, 169, 0.25) 1px, transparent 1px);
+      background-size: 0.35in 0.35in;
+    }
+    .top-rule {
+      height: 0.09in;
+      background: linear-gradient(90deg, #0B192C 0%, #0F766E 58%, #EAB308 100%);
+      flex-shrink: 0;
+    }
+    .inner {
+      padding: 0.36in 0.48in 0.32in;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.2in;
+    }
+
+    /* Header */
+    .hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 0.16in;
+      border-bottom: 1.5px solid #D8D1C2;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .brand-name {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+    .brand-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #0F766E;
+      margin-top: 2px;
+    }
+    .hdr-right {
+      text-align: right;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .hdr-pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #0B192C;
+      color: #FACC15;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .hdr-region {
+      display: block;
+      font-size: 10px;
+      color: #3D4E63;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero-block {
+      display: grid;
+      grid-template-columns: 1.38fr 0.62fr;
+      gap: 0.24in;
+      align-items: center;
+    }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: #0F766E;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 35px;
+      line-height: 1.06;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+    .serif {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      color: #0F766E;
+    }
+    .lead {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #3D4E63;
+      font-weight: 500;
+    }
+    .lead strong {
+      color: #0B192C;
+      font-weight: 700;
+    }
+    .proof-box {
+      background: #0B192C;
+      color: #FAF8F3;
+      border-radius: 14px;
+      padding: 14px 15px;
+      border: 1.5px solid #223B5C;
+    }
+    .proof-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #FACC15;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .proof-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 5px 0;
+      border-bottom: 1px solid #1E3452;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+    }
+    .proof-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .proof-row span:last-child {
+      color: #34D399;
+      font-weight: 700;
+    }
+
+    /* Benchmark Band */
+    .study-band {
+      background: #0B192C;
+      color: #FAF8F3;
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .study-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #C2D0E0;
+      text-transform: uppercase;
+    }
+    .study-head strong {
+      color: #FACC15;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    .stat {
+      background: #122640;
+      border: 1px solid #223B5C;
+      border-radius: 10px;
+      padding: 10px 11px;
+    }
+    .stat-n {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 21px;
+      font-weight: 700;
+      color: #FACC15;
+      line-height: 1.05;
+      margin-bottom: 4px;
+    }
+    .stat:last-child .stat-n {
+      color: #34D399;
+    }
+    .stat-l {
+      font-size: 9.8px;
+      line-height: 1.32;
+      color: #D9E2EC;
+      font-weight: 600;
+    }
+
+    /* 3-Step Ladder */
+    .sec-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      color: #0F766E;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .step-card {
+      background: #FFFFFF;
+      border: 1.5px solid #D8D1C2;
+      border-radius: 13px;
+      padding: 14px 14px 13px;
+      display: flex;
+      flex-direction: column;
+    }
+    .step-card.featured {
+      border: 2px solid #0F766E;
+      background: #F4FBF9;
+    }
+    .step-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: #0F766E;
+      margin-bottom: 6px;
+    }
+    .step-badge {
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: #FEF3C7;
+      color: #92400E;
+      font-size: 8px;
+    }
+    .step-card.featured .step-badge {
+      background: #0F766E;
+      color: #FFFFFF;
+    }
+    .step-price {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 25px;
+      font-weight: 700;
+      color: #0B192C;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .step-name {
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 8px;
+      color: #0B192C;
+    }
+    .step-list {
+      list-style: none;
+      display: grid;
+      gap: 5px;
+      font-size: 10.2px;
+      line-height: 1.36;
+      color: #2D3D52;
+    }
+    .step-list li {
+      position: relative;
+      padding-left: 12px;
+    }
+    .step-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 6px;
+      height: 6px;
+      border-radius: 1.5px;
+      background: #0F766E;
+    }
+
+    /* Bottom Scan CTA Strip */
+    .cta-strip {
+      background: #FFFFFF;
+      border: 2px solid #0B192C;
+      border-radius: 14px;
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: center;
+    }
+    .cta-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #0F766E;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .cta-title {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .cta-desc {
+      font-size: 11px;
+      line-height: 1.45;
+      color: #3D4E63;
+      margin-bottom: 10px;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .contact-chip {
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: #0B192C;
+      color: #FAF8F3;
+    }
+    .contact-chip.url {
+      background: #E6F4F1;
+      color: #0B5E58;
+      border: 1px solid #0F766E;
+    }
+    .qr-box {
+      text-align: center;
+      padding: 8px;
+      background: #FFFFFF;
+      border: 1.5px solid #D8D1C2;
+      border-radius: 10px;
+    }
+    .qr-box img {
+      width: 1.18in;
+      height: 1.18in;
+      display: block;
+      margin: 0 auto 4px;
+    }
+    .qr-cap {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8px;
+      font-weight: 700;
+      color: #0B192C;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Footer */
+    .ftr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.8px;
+      color: #526378;
+      padding-top: 6px;
+      border-top: 1px solid #D8D1C2;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="top-rule"></div>
+    <div class="inner">
+      <header class="hdr">
+        <div class="brand">
+          <svg viewBox="0 0 64 64" width="42" height="42" role="img" aria-label="FoundFast emblem">
+            <rect width="64" height="64" rx="14" fill="#0B192C"/>
+            <path d="M41 13 A20 20 0 0 1 51 23" fill="none" stroke="#14B8A6" stroke-width="3" stroke-linecap="round"/>
+            <path d="M44 20 A11 11 0 0 1 48 26" fill="none" stroke="#EAB308" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M14 17 H36 L33.5 23.5 H21.5 V29 H31.5 L29 35.5 H21.5 V47 H14 Z" fill="#FAF8F3"/>
+            <path d="M37 28 H51 L48.5 34.5 H42.5 V38.5 H48 L45.5 44.5 H42.5 V47 H35.5 V35.5 L37 28 Z" fill="#14B8A6"/>
+            <circle cx="50" cy="14" r="3" fill="#EAB308"/>
+          </svg>
+          <div>
+            <div class="brand-name">FoundFast</div>
+            <div class="brand-sub">Website Speed · Search Console GEO · IndexNow</div>
+          </div>
+        </div>
+        <div class="hdr-right">
+          <span class="hdr-pill">FREE 24H SNAPSHOT PDF</span>
+          <span class="hdr-region">Hampton Roads (757) &amp; Remote US</span>
+        </div>
+      </header>
+
+      <section class="hero-block">
+        <div>
+          <div class="eyebrow">ZERO PASSWORDS · ZERO DNS EDITS · ZERO RETAINERS</div>
+          <h1>Load Fast. Get <span class="serif">Found Fast</span> on Google &amp; AI Search.</h1>
+          <p class="lead">
+            Send your public website URL and receive a <strong>Free 24-Hour Lighthouse Speed &amp; AI Search Snapshot PDF</strong>. See exactly why Google, ChatGPT Search, and Perplexity skip your site — and upgrade only when the numbers justify it.
+          </p>
+        </div>
+        <div class="proof-box">
+          <div class="proof-title">Verified Mobile Lighthouse Lifts</div>
+          <div class="proof-row"><span>757tech.pro</span><span>58 → 98</span></div>
+          <div class="proof-row"><span>nealfrazier.tech</span><span>40 → 98</span></div>
+          <div class="proof-row"><span>gorillafunk.website</span><span>77 → 98</span></div>
+          <div class="proof-row"><span>coastalcurb.com</span><span>63 → 100</span></div>
+        </div>
+      </section>
+
+      <section class="study-band">
+        <div class="study-head">
+          <span><strong>2026 HAMPTON ROADS STUDY (N = 25)</strong></span>
+          <span>VIRGINIA BEACH · NORFOLK · CHESAPEAKE · PENINSULA</span>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-n">84%</span>
+            <span class="stat-l">Missing FAQPage Schema for Google AI Overviews</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">56%</span>
+            <span class="stat-l">Missing LocalBusiness JSON-LD entity data</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">60%</span>
+            <span class="stat-l">Weak or broken Google titles &amp; meta descriptions</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">484 ms</span>
+            <span class="stat-l">Median server TTFB before speed fixes</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-label">TRANSPARENT 3-STEP PRODUCTIZED LADDER · YOU OWN 100% OF YOUR CODE</div>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-top">
+              <span>STEP 01 · SNAPSHOT</span>
+              <span class="step-badge">24H DELIVERY</span>
+            </div>
+            <div class="step-price">$0</div>
+            <div class="step-name">Free Speed &amp; AI Search Snapshot PDF</div>
+            <ul class="step-list">
+              <li>Just your public domain URL — zero logins or DNS</li>
+              <li>Live Mobile Google Lighthouse &amp; Core Web Vitals</li>
+              <li>FAQPage &amp; LocalBusiness Schema check</li>
+              <li>robots.txt AI-bot &amp; XML sitemap audit</li>
+              <li>Prioritized quick-win fix checklist</li>
+            </ul>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span>STEP 02 · DEEP AUDIT</span>
+              <span class="step-badge">100% CREDITED</span>
+            </div>
+            <div class="step-price">$149</div>
+            <div class="step-name">Search Console &amp; AI Prompt Deep Audit</div>
+            <ul class="step-list">
+              <li>30-second read-only Search Console invite (no password)</li>
+              <li>Hidden 8+ word AI prompt mining regex</li>
+              <li>Unindexed, canonical &amp; sitemap teardown</li>
+              <li>Local competitor keyword gap map</li>
+              <li>30-day roadmap + 20-min walkthrough</li>
+            </ul>
+          </article>
+
+          <article class="step-card featured">
+            <div class="step-top">
+              <span>STEP 03 · SPRINT</span>
+              <span class="step-badge">$346 AFTER CREDIT</span>
+            </div>
+            <div class="step-price">$495</div>
+            <div class="step-name">Speed, GEO &amp; IndexNow Live Sprint</div>
+            <ul class="step-list">
+              <li>90–100 Mobile Lighthouse engineering</li>
+              <li>Direct-answer GEO copy &amp; Schema installed live</li>
+              <li>IndexNow instant push to Bing, ChatGPT &amp; Perplexity</li>
+              <li>2–3 new high-intent local landing pages</li>
+              <li>Verified Before/After proof · zero retainers</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-strip">
+        <div>
+          <div class="cta-eyebrow">SCAN OR TEXT YOUR DOMAIN URL TODAY</div>
+          <div class="cta-title">Get Your Free 24-Hour Speed &amp; AI Search Snapshot PDF</div>
+          <p class="cta-desc">
+            Scan the QR code to submit your URL in 20 seconds or try the free in-browser HTML &amp; Schema Pre-Check Tool — no account required. Or text your domain straight to our Virginia Beach line.
+          </p>
+          <div class="contact-row">
+            <span class="contact-chip">CALL / TEXT: (948) 204-7987</span>
+            <span class="contact-chip url">foundfast.online</span>
+          </div>
+        </div>
+        <div class="qr-box">
+          <img src="./qr-foundfast.svg" alt="QR code to open FoundFast Free Website Speed and AI Search Audit">
+          <span class="qr-cap">Scan for Free Audit</span>
+        </div>
+      </section>
+
+      <footer class="ftr">
+        <span>FoundFast · Virginia Beach / Hampton Roads (757) &amp; Remote US</span>
+        <span>Zero Monthly Retainers · 100% Ownership · Neal Frazier Tech (@1nc0gn30)</span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
