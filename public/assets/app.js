@@ -67,17 +67,24 @@
       if (extBtn) {
         extBtn.setAttribute('aria-pressed', String(playing));
         const extSpan = extBtn.querySelector('span');
-        if (extSpan) extSpan.textContent = playing ? pauseLabel : 'Play 12s Reel';
+        if (extSpan) extSpan.textContent = playing ? pauseLabel : 'Watch 12s Product Demo';
       }
     }
 
     async function togglePlayback() {
       if (video.paused) {
         try {
+          video.muted = false;
           await video.play();
           syncState(true);
         } catch {
-          syncState(false);
+          try {
+            video.muted = true;
+            await video.play();
+            syncState(true);
+          } catch {
+            syncState(false);
+          }
         }
       } else {
         video.pause();
@@ -102,15 +109,15 @@
     videoId: 'hero-video',
     buttonId: 'hero-play-btn',
     externalBtnId: 'hero-reel-cta',
-    playLabel: 'Play 12s Showreel',
-    pauseLabel: 'Pause Showreel'
+    playLabel: 'Watch 12s Demo',
+    pauseLabel: 'Pause Demo'
   });
 
   setupVideoPlayer({
     videoId: 'ai-video',
     buttonId: 'ai-play-btn',
-    playLabel: 'Play 7s AI Prism Loop',
-    pauseLabel: 'Pause AI Loop'
+    playLabel: 'Watch 9s AI Citation Demo',
+    pauseLabel: 'Pause Demo'
   });
 
   /* ---------- Tier Pre-Selection ---------- */
