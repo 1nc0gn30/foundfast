@@ -422,6 +422,13 @@ section[id],
 
 .section {
   padding: 72px 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 620px;
+}
+
+.site-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 340px;
 }
 
 .section-head {
