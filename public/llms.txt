@@ -4,8 +4,12 @@
 
 FoundFast delivers zero-login Mobile Google Lighthouse & AI Search baseline audits within 24 hours, read-only Google Search Console buyer-prompt audits ($149, 100% credited), and flat-rate live speed, structured data, and IndexNow implementation sprints ($495, zero monthly retainers, 100% code ownership).
 
-## Core Links
+## Core Links & Service Pages
 - [Homepage & Free HTML/Schema Pre-Check Tool](https://foundfast.online/)
+- [Website Speed Optimization Service ($495 Flat)](https://foundfast.online/website-speed-optimization/)
+- [Google Search Console Audit Service ($149 Credited)](https://foundfast.online/google-search-console-audit/)
+- [AI Search & GEO Optimization (ChatGPT, Claude, Perplexity)](https://foundfast.online/ai-search-geo-optimization/)
+- [IndexNow Setup & Multi-Engine Instant Indexing](https://foundfast.online/indexnow-setup/)
 - [XML Sitemap](https://foundfast.online/sitemap.xml)
 - [Crawler Permissions](https://foundfast.online/robots.txt)
 
