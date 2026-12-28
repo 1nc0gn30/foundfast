@@ -425,11 +425,14 @@ section[id],
   contain: layout style;
 }
 
+#ai-search,
+#study,
+#reviews,
 #live-check,
 #request-audit,
 #faq {
   content-visibility: auto;
-  contain-intrinsic-size: auto 900px;
+  contain-intrinsic-size: auto 1400px;
 }
 
 .section-head {
