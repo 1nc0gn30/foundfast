@@ -67,7 +67,7 @@
       if (extBtn) {
         extBtn.setAttribute('aria-pressed', String(playing));
         const extSpan = extBtn.querySelector('span');
-        if (extSpan) extSpan.textContent = playing ? pauseLabel : 'Watch 12s Product Demo';
+        if (extSpan) extSpan.textContent = playing ? pauseLabel : 'Watch 10s Commercial';
       }
     }
 
@@ -109,15 +109,15 @@
     videoId: 'hero-video',
     buttonId: 'hero-play-btn',
     externalBtnId: 'hero-reel-cta',
-    playLabel: 'Watch 12s Demo',
-    pauseLabel: 'Pause Demo'
+    playLabel: 'Play Commercial (Sound On)',
+    pauseLabel: 'Pause Commercial'
   });
 
   setupVideoPlayer({
     videoId: 'ai-video',
     buttonId: 'ai-play-btn',
-    playLabel: 'Watch 9s AI Citation Demo',
-    pauseLabel: 'Pause Demo'
+    playLabel: 'Play Client Spot (10s)',
+    pauseLabel: 'Pause Spot'
   });
 
   /* ---------- Tier Pre-Selection ---------- */

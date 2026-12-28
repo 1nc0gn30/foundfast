@@ -454,9 +454,15 @@ button, input, select, textarea {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   background: #05060a;
+}
+
+.media-stage.is-playing .stage-play-trigger,
+.media-stage.is-playing .media-vignette {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .media-video {
