@@ -1,9 +1,3 @@
-@property --beam-angle {
-  syntax: '<angle>';
-  initial-value: 0deg;
-  inherits: false;
-}
-
 :root {
   --bg: #FAF8F3;
   --surface: #FFFFFF;
@@ -534,45 +528,53 @@ section[id],
   font-weight: 700;
 }
 
-/* Conic Border-Beam Showcase Frame */
+/* Conic Border-Beam Showcase Frame (100% GPU-Composited Transform) */
 .card-border-beam {
   position: relative;
   border-radius: var(--radius-lg);
+  padding: 2px;
+  background: var(--obsidian-border);
+  overflow: hidden;
   isolation: isolate;
 }
 
 .card-border-beam::before {
   content: '';
   position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 2px;
+  left: 50%;
+  top: 50%;
+  width: 170%;
+  aspect-ratio: 1 / 1;
   background: conic-gradient(
-    from var(--beam-angle),
-    transparent 10%,
-    #14B8A6 28%,
+    from 0deg,
+    transparent 12%,
+    #14B8A6 30%,
     #FACC15 48%,
     transparent 68%
   );
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  animation: beamRotate 6s linear infinite;
+  transform: translate(-50%, -50%) rotate(0deg);
+  animation: beamSpin 7s linear infinite;
+  will-change: transform;
   pointer-events: none;
-  z-index: 4;
+  z-index: 0;
 }
 
-@keyframes beamRotate {
-  to { --beam-angle: 360deg; }
+@keyframes beamSpin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
 }
 
 .hero-showcase-frame {
-  background: var(--obsidian);
   color: #FAF8F3;
-  border: 1px solid var(--obsidian-border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
   box-shadow: var(--shadow-lg);
+}
+
+.showcase-inner {
+  position: relative;
+  z-index: 1;
+  background: var(--obsidian);
+  border-radius: calc(var(--radius-lg) - 2px);
+  overflow: hidden;
 }
 
 .showcase-chrome {

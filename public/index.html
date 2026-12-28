@@ -37,7 +37,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=optional">
   </noscript>
 
-  <link rel="stylesheet" href="/assets/styles.css?v=3">
+  <link rel="stylesheet" href="/assets/styles.css?v=4">
 
   <!-- Schema.org @graph (WebApplication + LocalBusiness + FAQPage) -->
   <script type="application/ld+json">
@@ -204,56 +204,58 @@
 
           <!-- Right: Conic Border-Beam Framed Video/Visual Showcase Card -->
           <div class="hero-showcase-frame card-border-beam" aria-label="FoundFast visual engine and 12-second showreel">
-            <div class="showcase-chrome">
-              <div class="chrome-left">
-                <span class="chrome-dot" aria-hidden="true"></span>
-                <span>FOUNDFAST ENGINE · LIVE TELEMETRY</span>
+            <div class="showcase-inner">
+              <div class="showcase-chrome">
+                <div class="chrome-left">
+                  <span class="chrome-dot" aria-hidden="true"></span>
+                  <span>FOUNDFAST ENGINE · LIVE TELEMETRY</span>
+                </div>
+                <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>INDEXNOW READY</span>
               </div>
-              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>INDEXNOW READY</span>
-            </div>
 
-            <div class="media-stage" data-player="hero">
-              <picture class="media-poster">
-                <source media="(max-width: 767px)" srcset="/assets/foundfast-hero-mobile.webp" type="image/webp">
-                <img
-                  src="/assets/foundfast-hero.webp"
-                  width="1200"
-                  height="675"
-                  alt="FoundFast 3D glass browser wireframe refracting light beams into structured AI search orbitals"
-                  fetchpriority="high"
-                  decoding="async">
-              </picture>
-              <video
-                id="hero-video"
-                class="media-video"
-                preload="none"
-                playsinline
-                muted
-                loop
-                poster="/assets/foundfast-hero.webp"
-                src="/assets/foundfast-showreel.mp4"
-                aria-label="FoundFast 12-second speed and AI search showcase reel">
-              </video>
-              <button type="button" id="hero-play-btn" class="media-play-btn" aria-label="Play 12-second FoundFast showreel" aria-pressed="false">
-                <span class="play-icon-circle" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-                </span>
-                <span class="play-label">Play 12s Showreel</span>
-              </button>
-            </div>
+              <div class="media-stage" data-player="hero">
+                <picture class="media-poster">
+                  <source media="(max-width: 767px)" srcset="/assets/foundfast-hero-mobile.webp" type="image/webp">
+                  <img
+                    src="/assets/foundfast-hero.webp"
+                    width="1200"
+                    height="675"
+                    alt="FoundFast 3D glass browser wireframe refracting light beams into structured AI search orbitals"
+                    fetchpriority="high"
+                    decoding="async">
+                </picture>
+                <video
+                  id="hero-video"
+                  class="media-video"
+                  preload="none"
+                  playsinline
+                  muted
+                  loop
+                  poster="/assets/foundfast-hero.webp"
+                  src="/assets/foundfast-showreel.mp4"
+                  aria-label="FoundFast 12-second speed and AI search showcase reel">
+                </video>
+                <button type="button" id="hero-play-btn" class="media-play-btn" aria-label="Play 12-second FoundFast showreel" aria-pressed="false">
+                  <span class="play-icon-circle" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                  <span class="play-label">Play 12s Showreel</span>
+                </button>
+              </div>
 
-            <div class="hud-dock" aria-label="Key performance targets">
-              <div class="hud-chip">
-                <span class="hud-chip-val emerald">99/100</span>
-                <span class="hud-chip-label">Mobile Speed</span>
-              </div>
-              <div class="hud-chip">
-                <span class="hud-chip-val">0.000</span>
-                <span class="hud-chip-label">Layout Shift (CLS)</span>
-              </div>
-              <div class="hud-chip">
-                <span class="hud-chip-val amber">JSON-LD</span>
-                <span class="hud-chip-label">AI-Ready Schema</span>
+              <div class="hud-dock" aria-label="Key performance targets">
+                <div class="hud-chip">
+                  <span class="hud-chip-val emerald">99/100</span>
+                  <span class="hud-chip-label">Mobile Speed</span>
+                </div>
+                <div class="hud-chip">
+                  <span class="hud-chip-val">0.000</span>
+                  <span class="hud-chip-label">Layout Shift (CLS)</span>
+                </div>
+                <div class="hud-chip">
+                  <span class="hud-chip-val amber">JSON-LD</span>
+                  <span class="hud-chip-label">AI-Ready Schema</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1066,6 +1068,6 @@
     </div>
   </footer>
 
-  <script src="/assets/app.js?v=3" defer></script>
+  <script src="/assets/app.js?v=4" defer></script>
 </body>
 </html>

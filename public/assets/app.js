@@ -532,8 +532,11 @@
         copyText(lastChecklistText, copyChecklistBtn, 'Checklist Copied');
       });
     }
-    htmlInput.value = SAMPLE_LOCAL_HTML;
-    renderAnalysis(analyzeHtml(SAMPLE_LOCAL_HTML));
+    const scheduleIdle = window.requestIdleCallback || ((fn) => window.setTimeout(fn, 1));
+    scheduleIdle(() => {
+      htmlInput.value = SAMPLE_LOCAL_HTML;
+      renderAnalysis(analyzeHtml(SAMPLE_LOCAL_HTML));
+    });
   }
 
   /* ---------- Tab 2: Copy-Paste Schema & GEO Regex Generator ---------- */
@@ -659,8 +662,11 @@
   }
 
   if (qaList) {
-    renderQaInputs();
-    buildSchemaScript();
+    const scheduleIdleQa = window.requestIdleCallback || ((fn) => window.setTimeout(fn, 1));
+    scheduleIdleQa(() => {
+      renderQaInputs();
+      buildSchemaScript();
+    });
     [genName, genCity, genPhone, genUrl].forEach((el) => {
       if (el) el.addEventListener('input', buildSchemaScript);
     });
