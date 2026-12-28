@@ -428,14 +428,12 @@ section[id],
 
 .section {
   padding: 72px 0;
-  contain: layout style;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1800px;
 }
 
-#live-check,
-#request-audit,
-#faq {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 980px;
+#how-it-works {
+  contain-intrinsic-size: auto 2800px;
 }
 
 .section-head {
