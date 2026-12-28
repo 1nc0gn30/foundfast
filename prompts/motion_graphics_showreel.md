@@ -25,10 +25,10 @@
 
 ### Scene 4 (10.5s – 13.0s) · Verified Before/After Proof
 - **Visual**: Four crisp telemetry rows snap in sequentially:
-  - `757tech.pro` · `58 → 98`
-  - `nealfrazier.tech` · `40 → 98 (-91% payload)`
-  - `gorillafunk.website` · `77 → 98 (-98% payload)`
-  - `coastalcurb.com` · `63 → 100`
+  - `Regional Tech Consultancy` · `58 → 98`
+  - `Home Services Brand` · `40 → 98 (-91% payload)`
+  - `Local Action Sports Coaching` · `77 → 98 (-98% payload)`
+  - `Residential Service Company` · `63 → 100`
 
 ### Scene 5 (13.0s – 15.0s) · Brand Lockup & CTA
 - **Visual**: The emerald radar ring collapses cleanly into the geometric `FF` FoundFast mark.

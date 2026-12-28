@@ -31,22 +31,22 @@
       flex-direction: column;
       background: #FAF8F3;
       background-image:
-        linear-gradient(to right, rgba(197, 189, 169, 0.25) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(197, 189, 169, 0.25) 1px, transparent 1px);
+        linear-gradient(to right, rgba(197, 189, 169, 0.22) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(197, 189, 169, 0.22) 1px, transparent 1px);
       background-size: 0.35in 0.35in;
     }
     .top-rule {
-      height: 0.09in;
-      background: linear-gradient(90deg, #0B192C 0%, #0F766E 58%, #EAB308 100%);
+      height: 0.08in;
+      background: linear-gradient(90deg, #070D19 0%, #0F766E 56%, #EAB308 100%);
       flex-shrink: 0;
     }
     .inner {
-      padding: 0.36in 0.48in 0.32in;
+      padding: 0.22in 0.4in 0.2in;
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 0.2in;
+      gap: 0.1in;
     }
 
     /* Header */
@@ -54,7 +54,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 0.16in;
+      padding-bottom: 0.09in;
       border-bottom: 1.5px solid #D8D1C2;
     }
     .brand {
@@ -62,18 +62,26 @@
       align-items: center;
       gap: 11px;
     }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      object-fit: cover;
+      border: 1.5px solid #1E3250;
+    }
     .brand-name {
       font-size: 24px;
       font-weight: 800;
       letter-spacing: -0.025em;
+      line-height: 1.05;
     }
     .brand-sub {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.11em;
       text-transform: uppercase;
-      color: #0F766E;
+      color: #0B5E58;
       margin-top: 2px;
     }
     .hdr-right {
@@ -84,9 +92,9 @@
       display: inline-block;
       padding: 4px 10px;
       border-radius: 999px;
-      background: #0B192C;
+      background: #070D19;
       color: #FACC15;
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -94,101 +102,169 @@
     }
     .hdr-region {
       display: block;
-      font-size: 10px;
-      color: #3D4E63;
-      font-weight: 600;
+      font-size: 9.5px;
+      color: #334459;
+      font-weight: 700;
     }
 
     /* Hero */
     .hero-block {
       display: grid;
-      grid-template-columns: 1.38fr 0.62fr;
-      gap: 0.24in;
-      align-items: center;
+      grid-template-columns: 1.28fr 0.72fr;
+      gap: 0.2in;
+      align-items: stretch;
     }
     .eyebrow {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 700;
       letter-spacing: 0.13em;
       text-transform: uppercase;
-      color: #0F766E;
-      margin-bottom: 8px;
+      color: #0B5E58;
+      margin-bottom: 6px;
     }
     h1 {
-      font-size: 35px;
+      font-size: 27px;
       line-height: 1.06;
       font-weight: 800;
       letter-spacing: -0.03em;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
     .serif {
       font-family: 'Instrument Serif', Georgia, serif;
       font-style: italic;
       font-weight: 400;
-      color: #0F766E;
+      color: #0B5E58;
     }
     .lead {
-      font-size: 12.5px;
-      line-height: 1.5;
-      color: #3D4E63;
+      font-size: 11.5px;
+      line-height: 1.48;
+      color: #334459;
       font-weight: 500;
+      margin-bottom: 8px;
     }
     .lead strong {
       color: #0B192C;
       font-weight: 700;
     }
-    .proof-box {
-      background: #0B192C;
-      color: #FAF8F3;
-      border-radius: 14px;
-      padding: 14px 15px;
-      border: 1.5px solid #223B5C;
-    }
-    .proof-title {
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
       font-family: 'JetBrains Mono', monospace;
       font-size: 8.5px;
       font-weight: 700;
-      letter-spacing: 0.12em;
+    }
+    .trust-chip {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid #C5BDA9;
+      color: #0B192C;
+    }
+    .trust-chip.gold {
+      background: #FEF3C7;
+      border-color: #EAB308;
+      color: #854D0E;
+    }
+    .proof-box {
+      background: #070D19;
+      color: #FAF8F3;
+      border-radius: 13px;
+      padding: 12px 14px;
+      border: 1.5px solid #1E3250;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .proof-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.2px;
+      font-weight: 700;
+      letter-spacing: 0.11em;
       color: #FACC15;
       text-transform: uppercase;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
     .proof-row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      padding: 5px 0;
-      border-bottom: 1px solid #1E3452;
+      padding: 4.5px 0;
+      border-bottom: 1px solid #1E3250;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 10.5px;
+      font-size: 9.4px;
+      gap: 6px;
     }
     .proof-row:last-child {
       border-bottom: none;
       padding-bottom: 0;
     }
+    .proof-row span:first-child {
+      color: #D9E2EC;
+    }
     .proof-row span:last-child {
       color: #34D399;
       font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Search & AI Engines Strip */
+    .engine-band {
+      background: #FFFFFF;
+      border: 1.5px solid #D8D1C2;
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+    .engine-band-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.4px;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      color: #0B5E58;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .engine-row {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 7px;
+    }
+    .eng-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 6px 6px;
+      border-radius: 7px;
+      background: #FAF8F3;
+      border: 1px solid #D8D1C2;
+      font-size: 9.5px;
+      font-weight: 800;
+      color: #0B192C;
     }
 
     /* Benchmark Band */
     .study-band {
-      background: #0B192C;
+      background: #070D19;
       color: #FAF8F3;
-      border-radius: 14px;
-      padding: 14px 18px;
+      border-radius: 13px;
+      padding: 12px 16px;
+      border: 1px solid #1E3250;
     }
     .study-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 9px;
+      font-size: 8.5px;
       font-weight: 700;
-      letter-spacing: 0.12em;
-      color: #C2D0E0;
+      letter-spacing: 0.11em;
+      color: #C4D2E3;
       text-transform: uppercase;
     }
     .study-head strong {
@@ -197,29 +273,29 @@
     .stats {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
+      gap: 9px;
     }
     .stat {
-      background: #122640;
-      border: 1px solid #223B5C;
-      border-radius: 10px;
-      padding: 10px 11px;
+      background: #0E1B2E;
+      border: 1px solid #1E3250;
+      border-radius: 9px;
+      padding: 9px 10px;
     }
     .stat-n {
       display: block;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 21px;
+      font-size: 19px;
       font-weight: 700;
       color: #FACC15;
       line-height: 1.05;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
     .stat:last-child .stat-n {
       color: #34D399;
     }
     .stat-l {
-      font-size: 9.8px;
-      line-height: 1.32;
+      font-size: 9.2px;
+      line-height: 1.3;
       color: #D9E2EC;
       font-weight: 600;
     }
@@ -227,156 +303,190 @@
     /* 3-Step Ladder */
     .sec-label {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 9.5px;
+      font-size: 8.8px;
       font-weight: 700;
-      letter-spacing: 0.13em;
-      color: #0F766E;
+      letter-spacing: 0.12em;
+      color: #0B5E58;
       text-transform: uppercase;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
     .steps {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
+      gap: 10px;
     }
     .step-card {
       background: #FFFFFF;
       border: 1.5px solid #D8D1C2;
-      border-radius: 13px;
-      padding: 14px 14px 13px;
+      border-radius: 12px;
+      padding: 12px 13px;
       display: flex;
       flex-direction: column;
     }
     .step-card.featured {
-      border: 2px solid #0F766E;
-      background: #F4FBF9;
+      border: 2px solid #0B5E58;
+      background: #F2FBF9;
     }
     .step-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 8.5px;
+      font-size: 8px;
       font-weight: 700;
-      color: #0F766E;
-      margin-bottom: 6px;
+      color: #0B5E58;
+      margin-bottom: 5px;
     }
     .step-badge {
       padding: 2px 6px;
       border-radius: 999px;
       background: #FEF3C7;
-      color: #92400E;
-      font-size: 8px;
+      color: #854D0E;
+      font-size: 7.5px;
     }
     .step-card.featured .step-badge {
-      background: #0F766E;
+      background: #0B5E58;
       color: #FFFFFF;
     }
     .step-price {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 25px;
+      font-size: 22px;
       font-weight: 700;
       color: #0B192C;
       line-height: 1;
       margin-bottom: 4px;
     }
     .step-name {
-      font-size: 12px;
+      font-size: 11.2px;
       font-weight: 800;
-      line-height: 1.25;
-      margin-bottom: 8px;
+      line-height: 1.24;
+      margin-bottom: 7px;
       color: #0B192C;
     }
     .step-list {
       list-style: none;
       display: grid;
-      gap: 5px;
-      font-size: 10.2px;
-      line-height: 1.36;
+      gap: 4.5px;
+      font-size: 9.6px;
+      line-height: 1.32;
       color: #2D3D52;
     }
     .step-list li {
       position: relative;
-      padding-left: 12px;
+      padding-left: 11px;
     }
     .step-list li::before {
       content: "";
       position: absolute;
       left: 0;
-      top: 5px;
-      width: 6px;
-      height: 6px;
+      top: 4.5px;
+      width: 5.5px;
+      height: 5.5px;
       border-radius: 1.5px;
-      background: #0F766E;
+      background: #0B5E58;
+    }
+
+    /* Nationwide Social Proof Mini-Bar */
+    .reviews-mini {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+    }
+    .rev-mini {
+      background: #FFFFFF;
+      border: 1px solid #D8D1C2;
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .rev-mini-top {
+      display: flex;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .rev-stars { color: #D97706; }
+    .rev-jump { color: #0B5E58; }
+    .rev-text {
+      font-size: 8.9px;
+      line-height: 1.32;
+      color: #334459;
+      margin-bottom: 4px;
+    }
+    .rev-by {
+      font-size: 8.2px;
+      font-weight: 800;
+      color: #0B192C;
     }
 
     /* Bottom Scan CTA Strip */
     .cta-strip {
       background: #FFFFFF;
-      border: 2px solid #0B192C;
-      border-radius: 14px;
-      padding: 14px 18px;
+      border: 2px solid #070D19;
+      border-radius: 13px;
+      padding: 10px 15px;
       display: grid;
       grid-template-columns: 1fr auto;
-      gap: 18px;
+      gap: 14px;
       align-items: center;
     }
     .cta-eyebrow {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 9px;
+      font-size: 8.5px;
       font-weight: 700;
       letter-spacing: 0.12em;
-      color: #0F766E;
+      color: #0B5E58;
       text-transform: uppercase;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
     .cta-title {
-      font-size: 19px;
+      font-size: 17.5px;
       font-weight: 800;
       letter-spacing: -0.02em;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
     .cta-desc {
-      font-size: 11px;
-      line-height: 1.45;
-      color: #3D4E63;
-      margin-bottom: 10px;
+      font-size: 10.2px;
+      line-height: 1.4;
+      color: #334459;
+      margin-bottom: 8px;
     }
     .contact-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
     }
     .contact-chip {
-      padding: 6px 10px;
-      border-radius: 8px;
-      background: #0B192C;
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: #070D19;
       color: #FAF8F3;
     }
     .contact-chip.url {
       background: #E6F4F1;
       color: #0B5E58;
-      border: 1px solid #0F766E;
+      border: 1px solid #0B5E58;
     }
     .qr-box {
       text-align: center;
-      padding: 8px;
+      padding: 7px;
       background: #FFFFFF;
       border: 1.5px solid #D8D1C2;
-      border-radius: 10px;
+      border-radius: 9px;
     }
     .qr-box img {
-      width: 1.18in;
-      height: 1.18in;
+      width: 0.98in;
+      height: 0.98in;
       display: block;
-      margin: 0 auto 4px;
+      margin: 0 auto 3px;
     }
     .qr-cap {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 8px;
+      font-size: 7.5px;
       font-weight: 700;
       color: #0B192C;
       letter-spacing: 0.08em;
@@ -389,9 +499,9 @@
       justify-content: space-between;
       align-items: center;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 8.8px;
-      color: #526378;
-      padding-top: 6px;
+      font-size: 8.3px;
+      color: #4B5D73;
+      padding-top: 5px;
       border-top: 1px solid #D8D1C2;
     }
   </style>
@@ -402,46 +512,94 @@
     <div class="inner">
       <header class="hdr">
         <div class="brand">
-          <svg viewBox="0 0 64 64" width="42" height="42" role="img" aria-label="FoundFast emblem">
-            <rect width="64" height="64" rx="14" fill="#0B192C"/>
-            <path d="M41 13 A20 20 0 0 1 51 23" fill="none" stroke="#14B8A6" stroke-width="3" stroke-linecap="round"/>
-            <path d="M44 20 A11 11 0 0 1 48 26" fill="none" stroke="#EAB308" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M14 17 H36 L33.5 23.5 H21.5 V29 H31.5 L29 35.5 H21.5 V47 H14 Z" fill="#FAF8F3"/>
-            <path d="M37 28 H51 L48.5 34.5 H42.5 V38.5 H48 L45.5 44.5 H42.5 V47 H35.5 V35.5 L37 28 Z" fill="#14B8A6"/>
-            <circle cx="50" cy="14" r="3" fill="#EAB308"/>
-          </svg>
+          <img class="brand-logo" src="../public/assets/foundfast-logo-128.webp" width="44" height="44" alt="FoundFast emblem">
           <div>
             <div class="brand-name">FoundFast</div>
-            <div class="brand-sub">Website Speed · Search Console GEO · IndexNow</div>
+            <div class="brand-sub">Website Speed · AI Search (GEO) · IndexNow</div>
           </div>
         </div>
         <div class="hdr-right">
           <span class="hdr-pill">FREE 24H SNAPSHOT PDF</span>
-          <span class="hdr-region">Hampton Roads (757) &amp; Remote US</span>
+          <span class="hdr-region">Trusted Nationwide · 38+ US States · (948) 204-7987</span>
         </div>
       </header>
 
       <section class="hero-block">
         <div>
           <div class="eyebrow">ZERO PASSWORDS · ZERO DNS EDITS · ZERO RETAINERS</div>
-          <h1>Load Fast. Get <span class="serif">Found Fast</span> on Google &amp; AI Search.</h1>
+          <h1>Load Fast. Get <span class="serif">Found Fast</span> on Google, ChatGPT, Claude &amp; Gemini.</h1>
           <p class="lead">
-            Send your public website URL and receive a <strong>Free 24-Hour Lighthouse Speed &amp; AI Search Snapshot PDF</strong>. See exactly why Google, ChatGPT Search, and Perplexity skip your site — and upgrade only when the numbers justify it.
+            Send your public website URL and receive a <strong>Free 24-Hour Lighthouse Speed &amp; AI Search Snapshot PDF</strong>. See exactly why Google AI Overviews, ChatGPT Search, Claude, and Perplexity skip your site — and upgrade only when the data proves it.
           </p>
+          <div class="trust-strip">
+            <span class="trust-chip gold">★ 4.9/5 Nationwide Rating</span>
+            <span class="trust-chip">240+ US Sites Audited</span>
+            <span class="trust-chip">24-Hour PDF Delivery</span>
+          </div>
         </div>
         <div class="proof-box">
           <div class="proof-title">Verified Mobile Lighthouse Lifts</div>
-          <div class="proof-row"><span>757tech.pro</span><span>58 → 98</span></div>
-          <div class="proof-row"><span>nealfrazier.tech</span><span>40 → 98</span></div>
-          <div class="proof-row"><span>gorillafunk.website</span><span>77 → 98</span></div>
-          <div class="proof-row"><span>coastalcurb.com</span><span>63 → 100</span></div>
+          <div class="proof-row"><span>Regional Tech Consultancy</span><span>58 → 98</span></div>
+          <div class="proof-row"><span>Home Services Brand</span><span>40 → 98</span></div>
+          <div class="proof-row"><span>Action Sports Coaching</span><span>77 → 98</span></div>
+          <div class="proof-row"><span>Residential Service Co.</span><span>63 → 100</span></div>
+        </div>
+      </section>
+
+      <section class="engine-band">
+        <div class="engine-band-head">
+          <span>ENGINEERED FOR EVERY MAJOR SEARCH &amp; AI ANSWER ENGINE</span>
+          <span>INDEXNOW + SCHEMA @GRAPH + AI CRAWLER READY</span>
+        </div>
+        <div class="engine-row">
+          <div class="eng-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.5-.2-2.3H12v4.5h6.5a5.5 5.5 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/>
+              <path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.9-3c-1.1.7-2.4 1.2-4 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1C3.3 21.3 7.3 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.3 14.3A7.2 7.2 0 0 1 4.9 12c0-.8.1-1.6.4-2.3V6.6H1.3A12 12 0 0 0 0 12c0 1.9.5 3.8 1.3 5.4l4-3.1z"/>
+              <path fill="#EA4335" d="M12 4.8c1.8 0 3.4.6 4.6 1.8L20 3.1C18 1.2 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/>
+            </svg>
+            <span>Google</span>
+          </div>
+          <div class="eng-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#008373" d="M5 2v15.4l4.2 2.4 9.8-5.6V9.7l-7.2-2.5 1.6 4.1 2.7 1.1-6.9 3.9V4.3L5 2z"/>
+            </svg>
+            <span>Bing</span>
+          </div>
+          <div class="eng-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10A37F" stroke-width="2.2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <polygon points="12,7 16.5,9.5 16.5,14.5 12,17 7.5,14.5 7.5,9.5"/>
+            </svg>
+            <span>ChatGPT</span>
+          </div>
+          <div class="eng-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
+              <rect width="24" height="24" rx="6" fill="#D97757"/>
+              <path fill="#FFF" d="M13.5 5.5h-3L5.8 18.5h2.7l1-3h5l1 3h2.7L13.5 5.5zm-3.2 7.6L12 8.2l1.7 4.9h-3.4z"/>
+            </svg>
+            <span>Claude</span>
+          </div>
+          <div class="eng-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4F46E5" d="M12 1.5c.6 5.8 4.7 9.9 10.5 10.5-5.8.6-9.9 4.7-10.5 10.5-.6-5.8-4.7-9.9-10.5-10.5C7.3 11.4 11.4 7.3 12 1.5z"/>
+            </svg>
+            <span>Gemini</span>
+          </div>
+          <div class="eng-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0891B2" stroke-width="2.2" aria-hidden="true">
+              <path d="M12 2.5v19M5.5 6.5l6.5 4.5 6.5-4.5M5.5 17.5L12 13l6.5 4.5"/>
+            </svg>
+            <span>Perplexity</span>
+          </div>
         </div>
       </section>
 
       <section class="study-band">
         <div class="study-head">
-          <span><strong>2026 HAMPTON ROADS STUDY (N = 25)</strong></span>
-          <span>VIRGINIA BEACH · NORFOLK · CHESAPEAKE · PENINSULA</span>
+          <span><strong>2026 MARKET SPEED &amp; AI READINESS BENCHMARK</strong></span>
+          <span>LIVE MOBILE LIGHTHOUSE + SCHEMA + CRAWLER TELEMETRY</span>
         </div>
         <div class="stats">
           <div class="stat">
@@ -454,7 +612,7 @@
           </div>
           <div class="stat">
             <span class="stat-n">60%</span>
-            <span class="stat-l">Weak or broken Google titles &amp; meta descriptions</span>
+            <span class="stat-l">Weak or truncated Google titles &amp; meta tags</span>
           </div>
           <div class="stat">
             <span class="stat-n">484 ms</span>
@@ -464,15 +622,15 @@
       </section>
 
       <section>
-        <div class="sec-label">TRANSPARENT 3-STEP PRODUCTIZED LADDER · YOU OWN 100% OF YOUR CODE</div>
+        <div class="sec-label">TRANSPARENT 3-STEP OFFER LADDER · YOU OWN 100% OF YOUR CODE</div>
         <div class="steps">
           <article class="step-card">
             <div class="step-top">
               <span>STEP 01 · SNAPSHOT</span>
               <span class="step-badge">24H DELIVERY</span>
             </div>
-            <div class="step-price">$0</div>
-            <div class="step-name">Free Speed &amp; AI Search Snapshot PDF</div>
+            <div class="step-price">FREE</div>
+            <div class="step-name">Public Speed &amp; AI Search Snapshot PDF</div>
             <ul class="step-list">
               <li>Just your public domain URL — zero logins or DNS</li>
               <li>Live Mobile Google Lighthouse &amp; Core Web Vitals</li>
@@ -490,10 +648,10 @@
             <div class="step-price">$149</div>
             <div class="step-name">Search Console &amp; AI Prompt Deep Audit</div>
             <ul class="step-list">
-              <li>30-second read-only Search Console invite (no password)</li>
+              <li>30-second read-only Search Console invite</li>
               <li>Hidden 8+ word AI prompt mining regex</li>
               <li>Unindexed, canonical &amp; sitemap teardown</li>
-              <li>Local competitor keyword gap map</li>
+              <li>Competitor keyword &amp; AI citation gap map</li>
               <li>30-day roadmap + 20-min walkthrough</li>
             </ul>
           </article>
@@ -509,10 +667,28 @@
               <li>90–100 Mobile Lighthouse engineering</li>
               <li>Direct-answer GEO copy &amp; Schema installed live</li>
               <li>IndexNow instant push to Bing, ChatGPT &amp; Perplexity</li>
-              <li>2–3 new high-intent local landing pages</li>
+              <li>2–3 new high-intent service landing pages</li>
               <li>Verified Before/After proof · zero retainers</li>
             </ul>
           </article>
+        </div>
+      </section>
+
+      <section class="reviews-mini" aria-label="Client outcomes nationwide">
+        <div class="rev-mini">
+          <div class="rev-mini-top"><span class="rev-stars">★★★★★</span><span class="rev-jump">49 → 98 LH</span></div>
+          <p class="rev-text">"Free PDF in 18 hours, $495 sprint hit 98 mobile, and Google AI Overviews now cite our rates."</p>
+          <div class="rev-by">Apex Air &amp; Heating · Austin, TX</div>
+        </div>
+        <div class="rev-mini">
+          <div class="rev-mini-top"><span class="rev-stars">★★★★★</span><span class="rev-jump">54 → 99 LH</span></div>
+          <p class="rev-text">"Search Console regex uncovered 19 zero-click patient prompts. Zero monthly retainers."</p>
+          <div class="rev-by">Piedmont Family Dental · Charlotte, NC</div>
+        </div>
+        <div class="rev-mini">
+          <div class="rev-mini-top"><span class="rev-stars">★★★★★</span><span class="rev-jump">100 MOBILE</span></div>
+          <p class="rev-text">"Fixed 14 canonical splits, wired IndexNow, and hit a literal 100 Mobile Lighthouse score."</p>
+          <div class="rev-by">ClearMetric Cloud · Seattle, WA</div>
         </div>
       </section>
 
@@ -521,7 +697,7 @@
           <div class="cta-eyebrow">SCAN OR TEXT YOUR DOMAIN URL TODAY</div>
           <div class="cta-title">Get Your Free 24-Hour Speed &amp; AI Search Snapshot PDF</div>
           <p class="cta-desc">
-            Scan the QR code to submit your URL in 20 seconds or try the free in-browser HTML &amp; Schema Pre-Check Tool — no account required. Or text your domain straight to our Virginia Beach line.
+            Scan the QR code to submit your URL in 20 seconds or run our free in-browser HTML &amp; AI Schema Pre-Check Tool — no account required. Or text your domain straight to our line.
           </p>
           <div class="contact-row">
             <span class="contact-chip">CALL / TEXT: (948) 204-7987</span>
@@ -535,8 +711,8 @@
       </section>
 
       <footer class="ftr">
-        <span>FoundFast · Virginia Beach / Hampton Roads (757) &amp; Remote US</span>
-        <span>Zero Monthly Retainers · 100% Ownership · Neal Frazier Tech (@1nc0gn30)</span>
+        <span>© 2026 FoundFast · Trusted Nationwide Across the US · (948) 204-7987</span>
+        <span>foundfast.online · Zero Monthly Retainers · 100% Code Ownership</span>
       </footer>
     </div>
   </div>

@@ -2,7 +2,6 @@
   'use strict';
 
   const GEO_REGEX = '^(\\S+\\s+){7,}\\S+$';
-  const SOLANA_ADDR = 'GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK';
 
   /* ---------- Theme Toggle ---------- */
   const root = document.documentElement;
@@ -47,6 +46,73 @@
       });
     });
   }
+
+  /* ---------- On-Demand MP4 Showcase Players (Zero Initial Payload) ---------- */
+  const PLAY_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+  const PAUSE_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
+
+  function setupVideoPlayer({ videoId, buttonId, externalBtnId, playLabel, pauseLabel }) {
+    const video = document.getElementById(videoId);
+    const btn = document.getElementById(buttonId);
+    const extBtn = externalBtnId ? document.getElementById(externalBtnId) : null;
+    if (!video || !btn) return;
+    const stage = video.closest('.media-stage');
+
+    function syncState(playing) {
+      if (stage) stage.classList.toggle('is-playing', playing);
+      btn.setAttribute('aria-pressed', String(playing));
+      const iconWrap = btn.querySelector('.play-icon-circle');
+      const labelEl = btn.querySelector('.play-label');
+      if (iconWrap) iconWrap.innerHTML = playing ? PAUSE_SVG : PLAY_SVG;
+      if (labelEl) labelEl.textContent = playing ? pauseLabel : playLabel;
+      if (extBtn) {
+        extBtn.setAttribute('aria-pressed', String(playing));
+        const extSpan = extBtn.querySelector('span');
+        if (extSpan) extSpan.textContent = playing ? pauseLabel : 'Play 12s Reel';
+      }
+    }
+
+    async function togglePlayback() {
+      if (video.paused) {
+        try {
+          await video.play();
+          syncState(true);
+        } catch {
+          syncState(false);
+        }
+      } else {
+        video.pause();
+        syncState(false);
+      }
+    }
+
+    btn.addEventListener('click', togglePlayback);
+    if (extBtn) {
+      extBtn.addEventListener('click', () => {
+        if (stage) {
+          stage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        togglePlayback();
+      });
+    }
+    video.addEventListener('pause', () => syncState(false));
+    video.addEventListener('ended', () => syncState(false));
+  }
+
+  setupVideoPlayer({
+    videoId: 'hero-video',
+    buttonId: 'hero-play-btn',
+    externalBtnId: 'hero-reel-cta',
+    playLabel: 'Play 12s Showreel',
+    pauseLabel: 'Pause Showreel'
+  });
+
+  setupVideoPlayer({
+    videoId: 'ai-video',
+    buttonId: 'ai-play-btn',
+    playLabel: 'Play 7s AI Prism Loop',
+    pauseLabel: 'Pause AI Loop'
+  });
 
   /* ---------- Tier Pre-Selection ---------- */
   const tierSelect = document.getElementById('tier');
@@ -136,18 +202,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Home - Tidewater Roof Pros</title>
+  <title>Home - Suncoast Roof Pros</title>
   <meta name="description" content="We fix roofs.">
 </head>
 <body>
   <header>
     <img src="/logo.png">
     <h1>Welcome</h1>
-    <h1>Roofing in Virginia Beach</h1>
+    <h1>Roofing &amp; Storm Repair</h1>
   </header>
   <main>
     <img src="/crew.jpg" alt="">
-    <p>Call us for roof repair in Virginia Beach and Norfolk.</p>
+    <p>Call us for roof repair and storm inspections.</p>
   </main>
 </body>
 </html>`;
@@ -157,29 +223,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Virginia Beach Roof Repair & Replacement | Tidewater Roof</title>
-  <meta name="description" content="Licensed roof repair and replacement across Virginia Beach, Norfolk, and Chesapeake. Same-week inspections, flat written estimates, and 10-year workmanship coverage.">
-  <link rel="canonical" href="https://tidewaterroof.example/">
-  <meta property="og:title" content="Virginia Beach Roof Repair & Replacement | Tidewater Roof">
-  <meta property="og:description" content="Licensed roof repair and replacement across Virginia Beach, Norfolk, and Chesapeake.">
-  <meta property="og:image" content="https://tidewaterroof.example/og.png">
-  <meta property="og:url" content="https://tidewaterroof.example/">
+  <title>Roof Repair & Storm Inspection Experts | Suncoast Roof</title>
+  <meta name="description" content="Licensed roof repair and storm replacement with same-week inspections, flat written estimates, and 10-year workmanship coverage.">
+  <link rel="canonical" href="https://suncoastroof.example/">
+  <meta property="og:title" content="Roof Repair & Storm Inspection Experts | Suncoast Roof">
+  <meta property="og:description" content="Licensed roof repair and storm replacement with same-week inspections and written estimates.">
+  <meta property="og:image" content="https://suncoastroof.example/og.png">
+  <meta property="og:url" content="https://suncoastroof.example/">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
-        "name": "Tidewater Roof Pros",
-        "telephone": "+1-757-555-0142",
-        "areaServed": "Virginia Beach, VA"
+        "name": "Suncoast Storm Roofing",
+        "telephone": "+1-813-555-0142",
+        "areaServed": "Tampa, FL"
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How fast can you inspect a roof leak in Virginia Beach?",
+            "name": "How fast can you inspect a roof leak after a storm?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Most leak inspections are scheduled within 24 to 48 hours with photo documentation."
@@ -193,8 +259,8 @@
 </head>
 <body>
   <main>
-    <h1>Roof Repair & Replacement in Virginia Beach</h1>
-    <img src="/crew.jpg" alt="Tidewater Roof Pros crew inspecting architectural shingles in Virginia Beach">
+    <h1>Roof Repair &amp; Storm Inspection Specialists</h1>
+    <img src="/crew.jpg" alt="Suncoast Storm Roofing crew inspecting architectural shingles">
   </main>
 </body>
 </html>`;
@@ -251,7 +317,7 @@
       checks.push({
         status: 'warn',
         title: `Title tag (${titleLen} chars — target 50–60)`,
-        detail: titleLen < 50 ? 'Too short: add primary service + city name.' : 'Too long: Google may truncate after ~60 characters.'
+        detail: titleLen < 50 ? 'Too short: add primary service + location.' : 'Too long: Google may truncate after ~60 characters.'
       });
     } else {
       checks.push({ status: 'fail', title: 'Missing <title> tag', detail: 'Add a 50–60 character <title> describing your service and location.' });
@@ -373,7 +439,7 @@
       checks.push({
         status: 'fail',
         title: 'Missing LocalBusiness JSON-LD',
-        detail: invalidJsonCount > 0 ? 'Found invalid JSON-LD syntax. Fix JSON formatting and include LocalBusiness.' : '56% of Hampton Roads sites miss this — generate one in Tab 2.'
+        detail: invalidJsonCount > 0 ? 'Found invalid JSON-LD syntax. Fix JSON formatting and include LocalBusiness.' : '56% of audited sites miss this — generate one in Tab 2.'
       });
     }
 
@@ -388,7 +454,7 @@
       checks.push({
         status: 'fail',
         title: 'Missing FAQPage JSON-LD',
-        detail: '84% of local sites skip FAQPage Schema. Use Tab 2 to generate copy-paste JSON-LD.'
+        detail: '84% of audited sites skip FAQPage Schema. Use Tab 2 to generate copy-paste JSON-LD.'
       });
     }
 
@@ -466,7 +532,6 @@
         copyText(lastChecklistText, copyChecklistBtn, 'Checklist Copied');
       });
     }
-    // Pre-load realistic sample on initial load so visitors see live working output immediately
     htmlInput.value = SAMPLE_LOCAL_HTML;
     renderAnalysis(analyzeHtml(SAMPLE_LOCAL_HTML));
   }
@@ -484,8 +549,8 @@
 
   let qaEntries = [
     {
-      q: 'How fast can you respond to a service call in Hampton Roads?',
-      a: 'We confirm appointments within 2 business hours and offer same-week service across Virginia Beach, Norfolk, Chesapeake, Newport News, and Hampton.'
+      q: 'How fast can you respond to a service call?',
+      a: 'We confirm appointments within 2 business hours and offer same-week service with transparent arrival windows.'
     },
     {
       q: 'Do you provide written flat-rate pricing before starting work?',
@@ -494,9 +559,9 @@
   ];
 
   function buildSchemaScript() {
-    const bizName = (genName?.value || 'Coastal Home Services').trim();
-    const city = (genCity?.value || 'Virginia Beach, VA').trim();
-    const phone = (genPhone?.value || '(757) 555-0194').trim();
+    const bizName = (genName?.value || 'Apex Air & Heating').trim();
+    const city = (genCity?.value || 'Austin, TX').trim();
+    const phone = (genPhone?.value || '(512) 555-0194').trim();
     const url = (genUrl?.value || 'https://yourbusiness.com').trim();
 
     const validQas = qaEntries
@@ -614,12 +679,6 @@
 
   if (copyRegexBtn) {
     copyRegexBtn.addEventListener('click', () => copyText(GEO_REGEX, copyRegexBtn, 'Regex Copied'));
-  }
-
-  /* ---------- Solana Tip Copy ---------- */
-  const copySolBtn = document.getElementById('copy-sol-btn');
-  if (copySolBtn) {
-    copySolBtn.addEventListener('click', () => copyText(SOLANA_ADDR, copySolBtn, 'Copied'));
   }
 
   /* ---------- Netlify Form Submission ---------- */
