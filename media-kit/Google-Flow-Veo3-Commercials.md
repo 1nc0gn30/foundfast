@@ -1,61 +1,56 @@
-# FoundFast — Google Flow (Veo 3) Commercial Production Shotlist
+# FoundFast — Pro-Director Google Flow Ultra (Veo 3 + Lyria 3.5) Commercial Production Script
 
-Upload the staged Nano Banana keyframes in `media-kit/flow-frames/` into **Google Flow** (`https://labs.google/fx/tools/flow`) using **Frames to Video (Veo 3)**, paste the matching prompt below, generate at 16:9, and download the resulting MP4s.
-
----
-
-## Commercial 1 — Hero Brand Film (`12s` · 2 chained 8s Flow clips)
-**Purpose**: Main hero video on `https://foundfast.online/` + YouTube/LinkedIn/Meta paid ad.
-
-### Clip 1A — Optical Speed Prism (Upload Start Frame: `flow-frames/01-geo-prism.jpg`)
-**Flow Mode**: `Frames to Video` · **Model**: `Veo 3 Quality` · **Aspect**: `16:9`
-```text
-Slow, ultra-smooth cinematic dolly-in on the dark smoked-glass prism suspended in a pitch-black obsidian studio. Razor-sharp beams of electric cobalt blue and emerald light pulse through the glass prism, refracting cleanly across the floating holographic web and AI search panels as they gently drift in 3D parallax. Crisp anamorphic lens flare, subtle volumetric light dust, precision Apple Pro commercial lighting, 24fps film cadence. Audio: deep warm cinematic sub-bass swell with crisp subtle optical crystalline chime and sleek high-tech whoosh. No text, no watermarks.
-```
-
-### Clip 1B — IndexNow Broadcast Monolith (Upload Start Frame: `flow-frames/02-indexnow-beacon.jpg`)
-**Flow Mode**: `Frames to Video` · **Model**: `Veo 3 Quality` · **Aspect**: `16:9`
-```text
-Slow orbital crane shot gliding smoothly around the matte-black anodized aluminum and gold-chamfered monolith beacon on a dark obsidian grid floor. Luminous emerald sonar indexing pulses radiate continuously outward from the top optical core across the dark floor lines like live instant search pings reaching global servers. Precision hardware keynote commercial lighting, ultra-sharp metallic reflections, 24fps. Audio: clean sonar pulse sweep resolving into a refined emerald chord chime. No text, no watermarks.
-```
+**Production Upgrade**: Instead of a single 10s clip, chain these **4 cohesive photorealistic Nano Banana keyframes** inside **Google Flow Ultra** (`https://flow.google.com`) using **Frames to Video + SceneBuilder** (or Flow Ultra's multi-shot Director Chat with Lyria 3.5 music & native voiceover) to produce a broadcast-grade **30-second flagship commercial** + **2 punchy 15-second vertical/horizontal social ads**.
 
 ---
 
-## Commercial 2 — Live-Action Realistic US Business Ad (`8s` Text-to-Video)
-**Purpose**: Social media commercial (Instagram Reels / TikTok / YouTube Shorts / LinkedIn) for local service businesses (HVAC, roofing, dental, legal, electrical).
-
-**Flow Mode**: `Text to Video` · **Model**: `Veo 3 Quality` (with native audio & voiceover)
-```text
-Photorealistic 35mm commercial cinematography, shot on ARRI Alexa Mini LF. Inside a bright modern HVAC service van parked outside a sunny suburban American home, a confident small-business contractor in a clean navy polo glances down at his smartphone showing a green 99 speed gauge and incoming customer call notifications. Smooth over-the-shoulder push-in as his phone rings with a new customer lead. Warm natural morning sunlight, shallow depth of field, authentic documentary commercial look. Clear natural American male voiceover says: "When buyers ask Google or ChatGPT who to call, slow sites get skipped. FoundFast gets your site to ninety-nine on mobile and cited by AI, with zero monthly retainers." Crisp natural ambient sound.
-```
+## Staged Nano Banana Keyframes (`media-kit/flow-frames/`)
+1. `shot-01-slow-bounce.jpg` — Sunlit American kitchen; homeowner frustrated by a slow loading website on mobile.
+2. `shot-02-ai-search-shift.jpg` — Dusk architectural desk; buyer consulting AI search highlighting a #1 emerald-verified local answer.
+3. `shot-03-contractor-win.jpg` — Golden-hour suburban driveway; smiling US business owner beside his service truck receiving a live lead call with a green 99 score.
+4. `shot-04-obsidian-hero.jpg` — Twilight studio macro; space-black MacBook Pro + titanium phone displaying obsidian 99 speed gauges & cobalt growth curve.
 
 ---
 
-## Commercial 3 — "Ask ChatGPT & Google AI" Executive Ad (`8s` Text-to-Video)
-**Purpose**: B2B / agency / high-ticket local operator commercial demonstrating real-time AI search discovery.
+## Master 30-Second Multi-Shot Commercial (Flow Ultra Director Prompt)
+*Upload all 4 frames (`shot-01` through `shot-04`) to Flow's `All media`, then paste this single multi-shot Director prompt in Flow Ultra Chat (`Deep Thinking` or `Standard` mode with Lyria 3.5 score + voiceover):*
 
-**Flow Mode**: `Text to Video` · **Model**: `Veo 3 Quality`
 ```text
-Sleek commercial close-up in a dark modern architectural office at dusk overlooking city lights. Hands type a question on a matte space-black laptop: crisp dark search interface glows softly, reflecting cobalt blue and emerald highlights across the desk glass. Slow cinematic slider move left-to-right, shallow depth of field, Stripe and Apple commercial aesthetic. Calm, authoritative American female voiceover says: "Send your public domain URL. Get a free twenty-four-hour speed and AI search snapshot with zero logins. FoundFast dot online." Subtle tactile keyboard clicks and refined minimal synth resolve.
+Direct and assemble a broadcast-grade 30-second 16:9 commercial for FoundFast (foundfast.online) chaining these 4 uploaded reference frames in exact sequence with smooth match-cut pacing, consistent 35mm ARRI Alexa color grade, modern minimal electronic score (Lyria 3.5: warm pulsing sub-bass, subtle crisp percussion entering at 0:14, clean uplifting chord resolve at 0:26), crisp natural foley, and one confident, warm, conversational American male narrator throughout (NO cheesy radio announcer voice — Apple / Stripe commercial tone):
+
+- SHOT 1 (0:00–0:06) [Start from @shot-01-slow-bounce]: Slow handheld push-in as the homeowner frowns at the stalled mobile loading wheel, sighs subtly, and locks the phone screen.
+  VO (0:00.5–0:05.5): "Every day, ready-to-buy customers leave slow business websites in three seconds flat."
+
+- SHOT 2 (0:06–0:13) [Start from @shot-02-ai-search-shift]: Smooth slider push-in over the shoulder onto the glowing space-black MacBook at dusk as the AI search result locks onto the #1 emerald-verified answer card. Crisp tactile click sound.
+  VO (0:06.5–0:12.5): "Now they ask Google AI, ChatGPT, Claude, and Perplexity who to hire — and 84% of local sites never even get mentioned."
+
+- SHOT 3 (0:13–0:21) [Start from @shot-03-contractor-win]: Warm golden-hour push-in as the contractor's phone vibrates with a crisp chime, the green 99 gauge pulses, he taps accept and answers the new customer call with a genuine smile.
+  VO (0:13.5–0:20.5): "FoundFast engineers your site to ninety-nine mobile speed, installs AI-ready schema, and pushes every page live with IndexNow."
+
+- SHOT 4 (0:21–0:30) [Start from @shot-04-obsidian-hero]: Slow luxurious low-angle macro arc around the dark obsidian MacBook Pro and titanium phone as the emerald speed ring sweeps smoothly to 99 and the cobalt curve rises cleanly. Clean minimal white lower-third typography fades in at 0:24: "FoundFast.online — Free 24-Hour Speed & AI Snapshot · Zero Logins · Zero Retainers".
+  VO (0:21.5–0:28.5): "Send your public URL for a free twenty-four-hour snapshot PDF — zero logins, zero monthly retainers. Get found fast at FoundFast dot online."
 ```
 
 ---
 
-## Logo Reveal Bumper (`5s` · Upload Start Frame: `flow-frames/05-logo-emblem.jpg`)
-**Flow Mode**: `Frames to Video` · **Model**: `Veo 3 Fast`
+## Individual Frames-to-Video Prompts (If Rendering Shot-by-Shot in SceneBuilder)
+
+### Shot 1 (`shot-01-slow-bounce.jpg` · 6s)
 ```text
-Precision macro hardware reveal of the dark obsidian and metallic gold-and-emerald FoundFast lightning emblem. Soft directional studio light sweeps cleanly across the beveled metallic edges from left to right as the inner emerald bolt illuminates brightly and settles into a steady refined glow on pure pitch-black background. Audio: crisp metallic shimmer and deep refined bass resolve.
+Photorealistic 35mm commercial cinematography, subtle handheld push-in. The homeowner stares down at the stalled red mobile loading bar, lets out a quiet frustrated sigh, taps the side button to lock the screen, and sets the phone down on the marble island. Warm natural morning window light, shallow depth of field. Natural kitchen room tone + subtle phone lock click. American male narrator (calm Stripe/Apple commercial tone): "Every day, ready-to-buy customers leave slow websites in three seconds flat."
 ```
 
----
+### Shot 2 (`shot-02-ai-search-shift.jpg` · 7s)
+```text
+Smooth motorized cinema slider glide left-to-right over the buyer's shoulder in the dusk architectural office. Hands tap enter on the matte space-black MacBook; the dark AI search card illuminates softly with an emerald checkmark and cobalt pulse reflecting gently on the desk. Crisp single keyboard tap + subtle modern electronic pulse. Narrator: "Now they ask Google AI, ChatGPT, Claude, and Perplexity who to call — and 84% of local sites stay invisible."
+```
 
-## How to Drop Finished Flow Videos + NotebookLM Audio into `foundfast.online`
-Once you download your Flow MP4(s) and/or NotebookLM Audio Overview into `~/Downloads`, run **one command** to optimize, wire into `foundfast.online`, verify locally, and prepare a **single** Netlify deploy:
+### Shot 3 (`shot-03-contractor-win.jpg` · 8s)
+```text
+Warm golden-hour commercial push-in on the smiling US business owner beside his white service truck. His phone chimes crisply with an incoming lead notification over the emerald 99 speed ring; he taps accept and lifts the phone to his ear smiling genuinely as the call connects. Natural outdoor breeze + crisp modern chime. Narrator: "FoundFast engineers your site to ninety-nine mobile speed, verified AI schema, and instant IndexNow indexing."
+```
 
-```bash
-cd foundfast
-bash scripts/import_google_media.sh \
-  --hero-video ~/Downloads/flow-hero.mp4 \
-  --ai-video ~/Downloads/flow-beacon.mp4 \
-  --nlm-audio ~/Downloads/foundfast-audio-overview.wav
+### Shot 4 (`shot-04-obsidian-hero.jpg` · 8s)
+```text
+Ultra-smooth low-angle macro orbital camera glide around the matte space-black MacBook Pro and titanium phone on the dark brushed-obsidian desk at twilight. The emerald speedometer ring sweeps cleanly to 99 and subtle specular light glides across the anodized aluminum edges. Warm refined synth chord resolve. Clean minimal typography appears cleanly at bottom center: "FoundFast.online". Narrator: "Send your public URL for a free twenty-four-hour snapshot PDF. Zero logins. Zero monthly retainers. FoundFast dot online."
 ```

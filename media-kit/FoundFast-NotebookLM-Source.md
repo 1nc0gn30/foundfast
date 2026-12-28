@@ -1,51 +1,59 @@
-# FoundFast — Master Executive Source Pack for Google NotebookLM
+# FoundFast — Upgraded Gemini Notebook Ultra Production Pack
 
-> **How to use in Google NotebookLM (`https://notebooklm.google.com/`)**:
-> 1. Click **Create new notebook** -> **Upload source** -> select this file (`FoundFast-NotebookLM-Source.md`) AND `FoundFast-Commercial-Pitch-Deck.pdf`.
-> 2. In NotebookLM Studio (right panel), click:
->    - **Audio Overview** (Customize prompt: *"Host an energetic, concrete 3-minute executive briefing explaining why 84% of US small-business websites are invisible to Google AI Overviews, ChatGPT, Claude, and Perplexity — and how FoundFast's zero-login free 24-hour snapshot, $149 credited Search Console audit, and flat $495 sprint replace $1,500/mo agency retainers."*)
->    - **Video Overview** (Generates a narrated visual commercial deck directly from these facts & slides!)
+> **Why this produces 3× sharper NotebookLM outputs**:
+> Instead of vague raw notes, every section below is structured as **tight commercial beats, real contrast data, and direct executive soundbites** — preventing meandering 5-minute podcast filler and forcing crisp, persuasive Video Overviews, Audio Briefings, and Presenter Slides.
 
 ---
 
-## 1. Brand Identity & Core Promise
-- **Brand Name**: FoundFast
-- **Website**: https://foundfast.online
-- **Direct Call / Text Line**: (948) 204-7987
-- **Coverage**: Nationwide United States (38+ US states served, 240+ domains audited, 4.9/5 client rating)
-- **Core Tagline**: Load in milliseconds. Get cited by every AI.
-- **Core Positioning**: Website Speed Engineering, Google Search Console GEO (Generative Engine Optimization) Audits, and IndexNow AI Search Visibility — delivered at flat transparent pricing with **zero logins required to start**, **zero monthly retainers**, and **100% code ownership**.
+## Copy-Paste Custom Prompts for Gemini Notebook Ultra Studio
 
-## 2. Why Businesses Need FoundFast Right Now (2026 Market Benchmark Study)
-Across live crawls of active US local service and commercial websites:
-- **84%** ship zero `FAQPage` structured data — meaning Google AI Overviews, Gemini, ChatGPT Search, Claude, and Perplexity have no machine-readable Q&As to cite verbatim.
-- **56%** lack `LocalBusiness` JSON-LD entity markup (verified service areas, phone numbers, business categories).
-- **60%** suffer from truncated Google `<title>` tags, duplicate `<h1>` headings, or weak/missing meta descriptions that depress click-through rates.
-- **484 ms** median server TTFB (Time to First Byte) drag before technical speed optimization — compounded by unoptimized 4–6 MB images and render-blocking scripts that cause mobile prospects on cellular networks to bounce before the page finishes painting.
+### 1. Video Overview (`Short` or `Cinematic` — Paste into Custom Topic)
+```text
+Create a razor-sharp, commercial-grade 90-second executive explainer for FoundFast (foundfast.online).
+Structure strictly in 4 fast beats:
+1. Hook: 84% of US business websites are invisible to Google AI Overviews, ChatGPT, Claude, and Perplexity because they load slowly on mobile (484ms median drag) and ship zero FAQ/business schema.
+2. Contrast: Traditional SEO agencies charge $1,500–$2,500/month retainers and never fix Core Web Vitals or AI crawlers.
+3. Solution: FoundFast's zero-friction 3-step ladder — Step 01 Free 24-hour public URL Snapshot PDF (zero logins, zero DNS edits); Step 02 $149 Search Console & AI Buyer-Prompt Deep Audit (100% credited toward Step 03); Step 03 $495 flat live Speed, AI Schema & IndexNow Sprint ($346 after credit, 90–100 Mobile Lighthouse, 100% code ownership, $0 retainers).
+4. Proof & CTA: Cite verified lifts (49→98 HVAC Austin TX, 54→99 Dental Charlotte NC, 40→98 Roofing Tampa FL, 63→100 SaaS Seattle WA) and close directly with foundfast.online and (948) 204-7987.
+Visual tone: Dark obsidian executive telemetry, crisp numbers, zero fluff or generic stock metaphors.
+```
 
-## 3. Search Indexes & AI Answer Engines Covered
-FoundFast engineers sites to rank and get cited across both traditional search and modern AI answer engines:
+### 2. Audio Overview (`Brief` or `Immersive BETA` — Paste into Custom Focus)
+```text
+Deliver a tight, energetic 2-minute executive commercial briefing with ZERO filler small-talk at the start. Open immediately with the stat: "84% of US service business websites are completely invisible when buyers ask Google AI, ChatGPT, Claude, or Perplexity who to call." Walk cleanly through why mobile speed (484ms drag) + missing FAQ/LocalBusiness JSON-LD + no IndexNow kills high-intent leads, contrast $1,800/month agency retainers with FoundFast's transparent 3-step flat offer ($0 24-hour zero-login Snapshot PDF, $149 100%-credited Search Console AI prompt audit, $495 flat live sprint with 100% code ownership), highlight two real client lifts (Austin HVAC 49→98, Denver Law 0.000 CLS replacing $1,800/mo agency), and close cleanly with foundfast.online and text/call (948) 204-7987.
+```
+
+### 3. Slide Deck (`Presenter Slides` — Paste into Describe the Slide Deck)
+```text
+Build a crisp 8-slide Presenter Deck for FoundFast in a dark obsidian + electric blue + emerald visual style. Use giant headline metrics (84%, 56%, 484ms, 49→98, $0 / $149 / $495) and max 3 short bullets per slide — zero dense paragraphs. Cover: 1) The AI Search Shift (Google, ChatGPT, Claude, Gemini, Perplexity, Bing, DuckDuckGo), 2) 2026 Market Telemetry Gaps, 3) Why Slow Mobile Sites Lose Calls, 4) The FoundFast Technical Stack (Lighthouse 99 + JSON-LD + IndexNow), 5) Real US Vertical Lifts, 6) Transparent 3-Step Offer ($0/$149/$495, Zero Retainers), 7) Free Browser Pre-Check Tool, 8) Clear CTA (foundfast.online · (948) 204-7987).
+```
+
+---
+
+## Core Verified Facts & Commercial Soundbites (Source Grounding)
+
+### The Market Reality (2026 US Business Crawl Telemetry)
+- **84%** of active US service websites ship **zero `FAQPage` structured data** — making them invisible to Google AI Overviews, Gemini, ChatGPT Search, Claude, and Perplexity.
+- **56%** lack **`LocalBusiness` JSON-LD entity markup** (verified phone numbers, service areas, business categories).
+- **60%** have **weak or truncated Google titles, duplicate `<h1>` tags, or missing meta descriptions**.
+- **484 ms** median server TTFB drag compounded by bloated 4–6 MB pages that cause cellular mobile visitors to bounce before first paint.
+
+### Platforms Engineered For (All 10 Search & AI Discovery Channels)
 - **Search Indexes**: Google, Microsoft Bing, DuckDuckGo, Yahoo, Apple Spotlight.
-- **AI Answer Engines**: OpenAI ChatGPT Search (`OAI-SearchBot` / `GPTBot` + Bing IndexNow), Anthropic Claude (`ClaudeBot`), Google Gemini & AI Overviews (`Googlebot` / `Google-Extended`), Perplexity AI (`PerplexityBot`), Microsoft Copilot.
+- **AI Answer Engines**: OpenAI ChatGPT Search (`OAI-SearchBot` + `GPTBot` via Bing/IndexNow), Anthropic Claude (`ClaudeBot`), Google Gemini & AI Overviews (`Googlebot` / `Google-Extended`), Perplexity AI (`PerplexityBot`), Microsoft Copilot.
 
-## 4. The Zero-Friction 3-Step Offer Ladder
-1. **Step 01 — Free Public Website Snapshot PDF ($0 · Delivered in 24 Hours)**
-   - **Access Needed**: Zero passwords, zero DNS edits — just your public domain URL.
-   - **What You Get**: Live Mobile Google Lighthouse & Core Web Vitals capture, `LocalBusiness` & `FAQPage` Schema detection, `robots.txt` AI crawler permission audit (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), XML sitemap & canonical URL verification, and a 1-page prioritized quick-win fix checklist.
-2. **Step 02 — Full Search Console & AI Prompt Deep Audit ($149 One-Time · 100% Credited Toward Step 03)**
-   - **Access Needed**: Safe 30-second read-only Restricted user invite in Google Search Console (or 1 temporary DNS TXT record) — never share a password, revocable in 1 click.
-   - **What You Get**: Hidden 8+ word conversational AI buyer prompt mining (uncovering exact full-sentence questions real buyers already ask before landing on your site), unindexed/canonical split teardown, competitor answer-engine citation gap map, 30-day prioritized execution roadmap, and a 20-minute walkthrough. Every dollar of the $149 credits directly toward Step 03 within 30 days.
-3. **Step 03 — Live Speed, AI Search & IndexNow Implementation Sprint ($495 Flat · $346 After Audit Credit)**
-   - **No Retainers**: Flat one-time fee, 100% ownership of all code, schema, and pages.
-   - **What Ships Live**: 90–100 Mobile Lighthouse speed engineering (WebP/AVIF media, async fonts, zero blocking scripts, `0.000` CLS), direct-answer GEO copy & verified `LocalBusiness` + `FAQPage` JSON-LD installed live, IndexNow instant indexing wired so Bing/ChatGPT/Perplexity discover updates in hours instead of weeks, 2–3 new high-intent service or direct-answer landing pages, and verified Before/After Lighthouse proof.
+### Zero-Friction 3-Step Offer Ladder (Zero Retainers · 100% Code Ownership)
+1. **Step 01 — Free Public Website Snapshot PDF ($0 · 24-Hour Delivery)**: Zero logins, zero passwords, zero DNS changes. Runs live Mobile Google Lighthouse, Core Web Vitals, `LocalBusiness` & `FAQPage` schema detection, `robots.txt` AI crawler permissions, and XML sitemap verification strictly from your public URL.
+2. **Step 02 — Search Console & AI Prompt Deep Audit ($149 One-Time · 100% Credited Toward Step 03)**: Safe 30-second read-only Google Search Console invite (zero passwords, revocable in 1 click). Extracts hidden 8+ word conversational buyer prompts already hitting your domain, tears down unindexed/duplicate canonical URLs, maps competitor answer-engine gaps, and includes a 30-day roadmap + 20-minute walkthrough. Every dollar credits toward Step 03 within 30 days.
+3. **Step 03 — Live Speed, GEO & IndexNow Implementation Sprint ($495 Flat · $346 After Audit Credit)**: Ships live 90–100 Mobile Lighthouse engineering (`0.000` CLS, sub-second LCP), direct-answer AI copy + verified `LocalBusiness` & `FAQPage` JSON-LD, instant IndexNow broadcasting to Bing/ChatGPT/Perplexity/DuckDuckGo/Yahoo, 2–3 new high-intent service pages, Before/After Lighthouse proof, and 100% client code ownership.
 
-## 5. Verified Before & After Outcomes Across US Verticals
-- **Apex Air & Heating (Austin, TX — HVAC)**: Mobile Lighthouse `49 -> 98` (+49 pts), LCP `5.4s -> 0.9s`, `-91%` page weight. Emergency rates now cited in Google AI Overviews.
-- **Piedmont Family Dental (Charlotte, NC — Medical/Dental)**: Mobile Lighthouse `54 -> 99`, Search Console regex audit uncovered 19 unanswered patient prompts with zero existing pages. Zero monthly retainers.
-- **Suncoast Storm Roofing (Tampa, FL — Roofing)**: Mobile Lighthouse `40 -> 98`, `-88%` homepage weight, IndexNow pushed 3 new storm-claim pages into ChatGPT Search and Bing within 48 hours.
-- **Tidewater Panel & Wire (Virginia Beach, VA — Electrical)**: Mobile Lighthouse `58 -> 98`, installed missing LocalBusiness & FAQPage schema.
+### Verified Nationwide Client Outcomes (4.9/5 Rating · 38+ US States · 240+ Sites Audited)
+- **Apex Air & Heating (Austin, TX — HVAC)**: Mobile Lighthouse `49 → 98`, LCP `5.4s → 0.9s`, `-91%` page weight. Emergency rates cited in Google AI Overviews.
+- **Piedmont Family Dental (Charlotte, NC — Dental)**: Mobile Lighthouse `54 → 99`. Uncovered 19 unanswered patient prompts with zero existing pages.
+- **Suncoast Storm Roofing (Tampa, FL — Roofing)**: Mobile Lighthouse `40 → 98`, `-88%` page weight. Three new storm-claim pages surfaced in ChatGPT Search and Bing within 48 hours via IndexNow.
 - **Front Range Injury Law (Denver, CO — Legal)**: Eliminated `0.31` layout shift to `0.000` CLS, hit `97` Mobile Lighthouse, replaced `$1,800/mo` agency retainer; Perplexity and Gemini quote case FAQ verbatim.
-- **ClearMetric Cloud (Seattle, WA — B2B SaaS)**: Resolved 14 canonical URL splits hiding comparison pages from AI crawlers; reached `100` Mobile Lighthouse.
+- **ClearMetric Cloud (Seattle, WA — B2B SaaS)**: Fixed 14 canonical splits hiding comparison pages from AI crawlers; reached `100` Mobile Lighthouse.
 
-## 6. Free Client-Side Pre-Check Utility on `foundfast.online`
-Anyone can visit `https://foundfast.online/#live-check` to test raw HTML source locally in their browser (100% client-side, zero login) across 9 SEO/GEO checks and generate copy-paste `LocalBusiness` + `FAQPage` JSON-LD plus the 8+ word Google Search Console conversational prompt regex filter.
+### Direct Contact & Free In-Browser Pre-Check
+- **Website & Free Live HTML/Schema Analyzer**: https://foundfast.online
+- **Direct Call or Text**: (948) 204-7987
