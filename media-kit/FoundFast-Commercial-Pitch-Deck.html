@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FoundFast — Commercial Pitch Deck (16:9)</title>
+  <style>
+    @page { size: 13.333in 7.5in; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #05060a;
+      color: #f8fafc;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .slide {
+      width: 13.333in;
+      height: 7.5in;
+      padding: 56px 72px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background:
+        radial-gradient(ellipse 68% 48% at 50% -10%, rgba(59, 130, 246, 0.18), rgba(16, 185, 129, 0.04) 50%, transparent 76%),
+        #05060a;
+      page-break-after: always;
+      overflow: hidden;
+    }
+    .slide:last-child { page-break-after: auto; }
+    .top-rail {
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding-bottom: 18px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 800; letter-spacing: -0.03em; }
+    .brand img { width: 32px; height: 32px; border-radius: 7px; border: 1px solid rgba(255,255,255,0.18); }
+    .slide-num { font-size: 13px; color: #7c899f; letter-spacing: 0.1em; text-transform: uppercase; }
+    .kicker { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #60a5fa; margin-bottom: 14px; }
+    h1 { font-size: 68px; font-weight: 800; line-height: 1.06; letter-spacing: -0.042em; }
+    h2 { font-size: 46px; font-weight: 800; line-height: 1.1; letter-spacing: -0.038em; }
+    .accent { color: #93c5fd; }
+    .emerald { color: #34d399; }
+    .cobalt { color: #60a5fa; }
+    .red { color: #f87171; }
+    .lead { font-size: 21px; line-height: 1.55; color: #a1adc0; max-width: 780px; margin-top: 18px; }
+    .foot-rail {
+      display: flex; align-items: center; justify-content: space-between;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 14px;
+      font-size: 12.5px; color: #7c899f;
+    }
+
+    /* Slide Layouts */
+    .logo-row {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px; overflow: hidden; margin-top: 32px;
+    }
+    .logo-cell {
+      background: #090c13; padding: 20px 16px;
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      font-size: 16px; font-weight: 700; color: #e2e8f0;
+    }
+    .logo-cell img { width: 26px; height: 26px; object-fit: contain; }
+    .logo-cell img.wm { width: auto; height: 24px; }
+
+    .grid-4 {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 16px; overflow: hidden; margin-top: 32px;
+    }
+    .stat-cell { background: #090c13; padding: 34px 28px; display: flex; flex-direction: column; gap: 12px; }
+    .stat-big { font-size: 54px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #f8fafc; }
+    .bar { height: 4px; background: rgba(255,255,255,0.08); border-radius: 99px; overflow: hidden; }
+    .bar i { display: block; height: 100%; background: linear-gradient(90deg, #3b82f6, #34d399); }
+    .stat-cell h3 { font-size: 18px; font-weight: 700; }
+    .stat-cell p { font-size: 14.5px; color: #94a3b8; line-height: 1.5; }
+
+    .split-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; margin-top: 24px; }
+    .art-frame {
+      border-radius: 16px; border: 1px solid rgba(255,255,255,0.14);
+      overflow: hidden; background: #05060a;
+    }
+    .art-frame img { width: 100%; display: block; }
+
+    .steps-3 {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 16px; overflow: hidden; margin-top: 28px;
+    }
+    .tier { background: #090c13; padding: 30px 28px; display: flex; flex-direction: column; gap: 10px; }
+    .tier.feat { background: linear-gradient(180deg, rgba(59,130,246,0.16) 0%, #090c13 45%); border-top: 3px solid #3b82f6; }
+    .t-price { font-size: 46px; font-weight: 800; letter-spacing: -0.04em; }
+    .tier ul { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-top: 10px; }
+    .tier li { font-size: 14px; color: #cbd5e1; padding-left: 18px; position: relative; line-height: 1.4; }
+    .tier li::before { content: '✓'; position: absolute; left: 0; color: #34d399; font-weight: 800; }
+
+    .table-box {
+      border: 1px solid rgba(255,255,255,0.14); border-radius: 16px; overflow: hidden;
+      background: #090c13; margin-top: 26px;
+    }
+    .t-row {
+      display: grid; grid-template-columns: 1.4fr 0.8fr 0.8fr 1.4fr;
+      padding: 18px 26px; border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 15.5px; align-items: center;
+    }
+    .t-row:last-child { border-bottom: none; }
+    .t-head { background: #06080f; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #7c899f; }
+
+    .cta-panel {
+      display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 40px; align-items: center;
+      background: #090c13; border: 1px solid rgba(255,255,255,0.16); border-radius: 20px;
+      padding: 44px 52px; margin-top: 24px;
+    }
+    .qr-box {
+      background: #ffffff; border-radius: 16px; padding: 18px; text-align: center; color: #05060a;
+    }
+    .qr-box img { width: 210px; height: 210px; margin: 0 auto 10px; display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1: TITLE -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">01 / 08 &middot; EXECUTIVE OVERVIEW</div>
+    </div>
+    <div>
+      <div class="kicker mono">Trusted Nationwide Across 38+ US States &middot; 240+ Sites Audited</div>
+      <h1>Load in milliseconds.<br><span class="accent">Get cited by every AI.</span></h1>
+      <p class="lead">
+        Website Speed Engineering, Google Search Console GEO Audits, and IndexNow AI Visibility — starting with a free 24-hour snapshot from your public URL with zero logins and zero monthly retainers.
+      </p>
+      <div class="logo-row" style="grid-template-columns: repeat(6, 1fr);">
+        <div class="logo-cell"><img src="../public/assets/logos/google.svg" alt=""><span>Google</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/openai.svg" alt=""><span>OpenAI</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/claude.svg" alt=""><span>Claude</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/gemini.svg" alt=""><span>Gemini</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/perplexity.svg" alt=""><span>Perplexity</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/bing.svg" alt=""><span>Bing</span></div>
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>foundfast.online</span><span>(948) 204-7987 &middot; Zero Monthly Retainers</span></div>
+  </section>
+
+  <!-- SLIDE 2: THE MARKET PROBLEM -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">02 / 08 &middot; 2026 MARKET TELEMETRY</div>
+    </div>
+    <div>
+      <div class="kicker mono">Live Crawl Benchmark Across Active US Business Domains</div>
+      <h2>Why Most Websites Stay Invisible to Google &amp; AI</h2>
+      <div class="grid-4">
+        <div class="stat-cell">
+          <div class="stat-big mono">84%</div>
+          <div class="bar"><i style="width:84%"></i></div>
+          <h3>Missing Structured Answers</h3>
+          <p>Zero FAQPage schema for Google AI Overviews, Gemini, and Perplexity extraction.</p>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-big mono">56%</div>
+          <div class="bar"><i style="width:56%"></i></div>
+          <h3>Missing Business Entity Data</h3>
+          <p>Lack machine-readable service areas, verified phone numbers, and business types.</p>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-big mono">60%</div>
+          <div class="bar"><i style="width:60%"></i></div>
+          <h3>Weak Search Snippets</h3>
+          <p>Truncated titles, duplicate H1 headings, or missing meta descriptions suppress clicks.</p>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-big mono">484ms</div>
+          <div class="bar"><i style="width:72%"></i></div>
+          <h3>Median Server Drag</h3>
+          <p>Heavy templates and 4–6 MB unoptimized images cause mobile leads to bounce.</p>
+        </div>
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>foundfast.online</span><span>Real Measured Telemetry &middot; Zero Agency Fluff</span></div>
+  </section>
+
+  <!-- SLIDE 3: FULL PLATFORM COVERAGE -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">03 / 08 &middot; OMNICHANNEL DISCOVERY</div>
+    </div>
+    <div>
+      <div class="kicker mono">Search Indexes + AI Answer Engines</div>
+      <h2>One Technical Foundation. Ten Discovery Platforms.</h2>
+      <p class="lead">Buyers don't just search ten blue links anymore — they ask full-sentence questions across ChatGPT, Claude, Gemini, Perplexity, and Google AI Overviews.</p>
+      <div class="logo-row">
+        <div class="logo-cell"><img src="../public/assets/logos/google.svg" alt=""><span>Google</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/bing.svg" alt=""><span>Microsoft Bing</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/duckduckgo.png" alt=""><span>DuckDuckGo</span></div>
+        <div class="logo-cell"><img class="wm" src="../public/assets/logos/yahoo.svg" alt="Yahoo"></div>
+        <div class="logo-cell"><img src="../public/assets/logos/apple.svg" alt=""><span>Apple Spotlight</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/openai.svg" alt=""><span>OpenAI &middot; ChatGPT</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/claude.svg" alt=""><span>Anthropic &middot; Claude</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/gemini.svg" alt=""><span>Google Gemini</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/perplexity.svg" alt=""><span>Perplexity AI</span></div>
+        <div class="logo-cell"><img src="../public/assets/logos/copilot.svg" alt=""><span>Microsoft Copilot</span></div>
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>foundfast.online</span><span>Explicit robots.txt + Verified JSON-LD + IndexNow API</span></div>
+  </section>
+
+  <!-- SLIDE 4: BEFORE & AFTER ENGINE -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">04 / 08 &middot; SPEED ENGINEERING</div>
+    </div>
+    <div class="split-2">
+      <div>
+        <div class="kicker mono">Verified Lighthouse Performance Lift</div>
+        <h2>From 42 Mobile Drag to 99/100 Sub-Second Load</h2>
+        <p class="lead" style="font-size: 18px;">
+          We engineer actual templates, images, fonts, and scripts directly inside your site — cutting payload by up to 91% and eliminating layout shift to 0.000 CLS.
+        </p>
+        <div style="margin-top: 24px; display: grid; grid-template-columns: repeat(3,1fr); gap: 12px;">
+          <div style="background:#090c13;border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:18px;">
+            <div class="mono emerald" style="font-size:28px;font-weight:800;">0.8s</div>
+            <div style="font-size:13px;color:#94a3b8;margin-top:4px;">Mobile LCP</div>
+          </div>
+          <div style="background:#090c13;border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:18px;">
+            <div class="mono cobalt" style="font-size:28px;font-weight:800;">0.000</div>
+            <div style="font-size:13px;color:#94a3b8;margin-top:4px;">Layout Shift</div>
+          </div>
+          <div style="background:#090c13;border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:18px;">
+            <div class="mono emerald" style="font-size:28px;font-weight:800;">202 OK</div>
+            <div style="font-size:13px;color:#94a3b8;margin-top:4px;">IndexNow Push</div>
+          </div>
+        </div>
+      </div>
+      <div class="art-frame">
+        <img src="../public/assets/foundfast-hero.webp" alt="FoundFast 99/100 Mobile Lighthouse and AI citation telemetry">
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>foundfast.online</span><span>Verified Before &amp; After Google Lighthouse Proof</span></div>
+  </section>
+
+  <!-- SLIDE 5: HOW AI CITATIONS WORK -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">05 / 08 &middot; AI CITATION PIPELINE</div>
+    </div>
+    <div class="split-2">
+      <div class="art-frame">
+        <img src="../public/assets/foundfast-indexnow-sprint.webp" alt="FoundFast AI citation pipeline">
+      </div>
+      <div>
+        <div class="kicker mono">Generative Engine Optimization (GEO)</div>
+        <h2>How AI Engines Decide Who Gets Cited #1</h2>
+        <div style="margin-top: 22px; display: flex; flex-direction: column; gap: 18px;">
+          <div><strong class="cobalt mono">01 · SUB-SECOND SPEED</strong><p style="color:#a1adc0;font-size:16px;margin-top:4px;">Clean static HTML &amp; 90–100 Mobile Lighthouse ensures crawlers and mobile buyers load instantly.</p></div>
+          <div><strong class="cobalt mono">02 · VERIFIED ENTITY &amp; FAQ MARKUP</strong><p style="color:#a1adc0;font-size:16px;margin-top:4px;">Direct-answer copy paired with valid LocalBusiness &amp; FAQPage JSON-LD gives models verifiable facts to quote.</p></div>
+          <div><strong class="cobalt mono">03 · INSTANT INDEXNOW BROADCAST</strong><p style="color:#a1adc0;font-size:16px;margin-top:4px;">Pushes new pages directly to Bing, ChatGPT Search, Perplexity, DuckDuckGo &amp; Yahoo in hours instead of weeks.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>foundfast.online</span><span>Built for Googlebot, GPTBot, ClaudeBot, PerplexityBot &amp; Bingbot</span></div>
+  </section>
+
+  <!-- SLIDE 6: 3-STEP TRANSPARENT OFFER -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">06 / 08 &middot; TRANSPARENT PRICING</div>
+    </div>
+    <div>
+      <div class="kicker mono">Zero Retainers &middot; 100% Code Ownership</div>
+      <h2>Start Free With Just Your URL. Upgrade Only When Data Proves It.</h2>
+      <div class="steps-3">
+        <div class="tier">
+          <div class="mono" style="font-size:12px;color:#7c899f;">STEP 01 &middot; 24H SNAPSHOT</div>
+          <div class="t-price mono">$0</div>
+          <div style="font-size:15px;font-weight:700;">Free Public Snapshot PDF</div>
+          <ul>
+            <li>Zero logins, zero passwords, zero DNS</li>
+            <li>Live Mobile Lighthouse &amp; Core Web Vitals</li>
+            <li>Business &amp; FAQ structured data detection</li>
+            <li>AI crawler &amp; XML sitemap audit</li>
+            <li>Prioritized 1-page quick-win checklist</li>
+          </ul>
+        </div>
+        <div class="tier">
+          <div class="mono" style="font-size:12px;color:#7c899f;">STEP 02 &middot; 100% CREDITED</div>
+          <div class="t-price mono">$149</div>
+          <div style="font-size:15px;font-weight:700;">Search Console &amp; AI Prompt Audit</div>
+          <ul>
+            <li>Safe 30-second read-only GSC invite</li>
+            <li>Hidden 8+ word AI buyer prompt mining</li>
+            <li>Unindexed &amp; duplicate canonical teardown</li>
+            <li>Competitor answer-engine gap map</li>
+            <li>30-day roadmap + 20-minute walkthrough</li>
+          </ul>
+        </div>
+        <div class="tier feat">
+          <div class="mono cobalt" style="font-size:12px;font-weight:700;">STEP 03 &middot; FLAGSHIP LIVE SPRINT</div>
+          <div class="t-price mono">$495</div>
+          <div style="font-size:15px;font-weight:700;">Speed, GEO &amp; IndexNow Sprint ($346 w/ credit)</div>
+          <ul>
+            <li>90–100 Mobile Lighthouse engineering live</li>
+            <li>Direct-answer AI copy &amp; JSON-LD installed</li>
+            <li>IndexNow instant push wired live</li>
+            <li>2–3 new high-intent service pages shipped</li>
+            <li>Before/After proof &amp; 100% code ownership</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>foundfast.online</span><span>Every Dollar of Step 02 Credits 100% Toward Step 03 Within 30 Days</span></div>
+  </section>
+
+  <!-- SLIDE 7: NATIONWIDE CLIENT OUTCOMES -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">07 / 08 &middot; NATIONWIDE OUTCOMES</div>
+    </div>
+    <div>
+      <div class="kicker mono">4.9 / 5 Average Rating &middot; 38+ US States &middot; $0 Retainers</div>
+      <h2>Verified Speed &amp; AI Visibility Lifts Across US Verticals</h2>
+      <div class="table-box">
+        <div class="t-row t-head mono"><span>Client &amp; Vertical</span><span>Mobile LH Lift</span><span>Technical Win</span><span>Measured Outcome</span></div>
+        <div class="t-row"><strong>Apex Air &amp; Heating (Austin, TX &middot; HVAC)</strong><span class="mono emerald">49 &rarr; 98</span><span class="mono">-91% Weight</span><span>Emergency rates cited in Google AI Overviews</span></div>
+        <div class="t-row"><strong>Piedmont Family Dental (Charlotte, NC)</strong><span class="mono emerald">54 &rarr; 99</span><span class="mono">19 AI Prompts</span><span>Captured unanswered patient implant searches</span></div>
+        <div class="t-row"><strong>Suncoast Storm Roofing (Tampa, FL)</strong><span class="mono emerald">40 &rarr; 98</span><span class="mono">IndexNow 48h</span><span>3 storm pages live in ChatGPT Search &amp; Bing</span></div>
+        <div class="t-row"><strong>Front Range Injury Law (Denver, CO)</strong><span class="mono emerald">0.000 CLS / 97</span><span class="mono">$0 Retainer</span><span>Replaced $1,800/mo agency; cited in Perplexity</span></div>
+        <div class="t-row"><strong>ClearMetric Cloud (Seattle, WA &middot; SaaS)</strong><span class="mono emerald">63 &rarr; 100</span><span class="mono">14 Canonicals</span><span>Literal 100 Mobile Lighthouse &amp; full code ownership</span></div>
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>foundfast.online</span><span>Real Engineering Deliverables &middot; Owned 100% by the Client</span></div>
+  </section>
+
+  <!-- SLIDE 8: CALL TO ACTION -->
+  <section class="slide">
+    <div class="top-rail">
+      <div class="brand"><img src="../public/assets/foundfast-logo-128.webp" alt=""><span>FoundFast</span></div>
+      <div class="slide-num mono">08 / 08 &middot; NEXT STEP</div>
+    </div>
+    <div>
+      <div class="kicker mono">Zero Logins &middot; Zero Credit Card &middot; 24-Hour Turnaround</div>
+      <h2>Send Your Public URL Today.</h2>
+      <div class="cta-panel">
+        <div>
+          <p class="lead" style="margin-top:0; font-size: 20px;">
+            Receive your custom Mobile Lighthouse Speed &amp; AI Search Snapshot PDF within 24 hours — or run our free client-side HTML &amp; Schema Pre-Check immediately at <strong style="color:#fff;">foundfast.online</strong>.
+          </p>
+          <div style="margin-top: 28px; display: flex; flex-direction: column; gap: 10px;" class="mono">
+            <div style="font-size: 26px; font-weight: 800; color: #34d399;">https://foundfast.online</div>
+            <div style="font-size: 22px; font-weight: 700; color: #f8fafc;">Call or Text: (948) 204-7987</div>
+          </div>
+        </div>
+        <div class="qr-box">
+          <img src="../flyers/qr-foundfast.svg" alt="QR code to foundfast.online">
+          <div class="mono" style="font-size:12px;font-weight:800;letter-spacing:0.08em;">SCAN FOR FREE AUDIT</div>
+        </div>
+      </div>
+    </div>
+    <div class="foot-rail mono"><span>© 2026 FoundFast &middot; Trusted Nationwide Across the US</span><span>Zero Monthly Retainers &middot; 100% Code Ownership</span></div>
+  </section>
+
+</body>
+</html>
