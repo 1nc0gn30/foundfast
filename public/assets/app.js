@@ -201,7 +201,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Home - Suncoast Roof Pros</title>
+  <title>Home - Example Roof Pros</title>
   <meta name="description" content="We fix roofs.">
 </head>
 <body>
@@ -222,22 +222,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roof Repair & Storm Inspection Experts | Suncoast Roof</title>
+  <title>Roof Repair & Storm Inspection Experts | Example Roofing</title>
   <meta name="description" content="Licensed roof repair and storm replacement with same-week inspections, flat written estimates, and 10-year workmanship coverage.">
-  <link rel="canonical" href="https://suncoastroof.example/">
-  <meta property="og:title" content="Roof Repair & Storm Inspection Experts | Suncoast Roof">
+  <link rel="canonical" href="https://exampleroofing.example/">
+  <meta property="og:title" content="Roof Repair & Storm Inspection Experts | Example Roofing">
   <meta property="og:description" content="Licensed roof repair and storm replacement with same-week inspections and written estimates.">
-  <meta property="og:image" content="https://suncoastroof.example/og.png">
-  <meta property="og:url" content="https://suncoastroof.example/">
+  <meta property="og:image" content="https://exampleroofing.example/og.png">
+  <meta property="og:url" content="https://exampleroofing.example/">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
-        "name": "Suncoast Storm Roofing",
-        "telephone": "+1-813-555-0142",
-        "areaServed": "Tampa, FL"
+        "name": "Example Roofing Co.",
+        "telephone": "+1-757-555-0142",
+        "areaServed": "Virginia Beach, VA"
       },
       {
         "@type": "FAQPage",
@@ -259,7 +259,7 @@
 <body>
   <main>
     <h1>Roof Repair &amp; Storm Inspection Specialists</h1>
-    <img src="/crew.jpg" alt="Suncoast Storm Roofing crew inspecting architectural shingles">
+    <img src="/crew.jpg" alt="Example Roofing crew inspecting architectural shingles">
   </main>
 </body>
 </html>`;
@@ -575,9 +575,9 @@
   ];
 
   function buildSchemaScript() {
-    const bizName = (genName?.value || 'Apex Air & Heating').trim();
-    const city = (genCity?.value || 'Austin, TX').trim();
-    const phone = (genPhone?.value || '(512) 555-0194').trim();
+    const bizName = (genName?.value || 'Your Business Name').trim();
+    const city = (genCity?.value || 'Virginia Beach, VA').trim();
+    const phone = (genPhone?.value || '(757) 555-0194').trim();
     const url = (genUrl?.value || 'https://yourbusiness.com').trim();
 
     const validQas = qaEntries
