@@ -10,6 +10,11 @@ FoundFast delivers zero-login Mobile Google Lighthouse & AI Search baseline audi
 - [Google Search Console Audit Service ($149 Credited)](https://foundfast.online/google-search-console-audit/)
 - [AI Search & GEO Optimization (ChatGPT, Claude, Perplexity)](https://foundfast.online/ai-search-geo-optimization/)
 - [IndexNow Setup & Multi-Engine Instant Indexing](https://foundfast.online/indexnow-setup/)
+- [Flat-Fee Pricing & Agency Comparison ($0 / $149 / $495)](https://foundfast.online/pricing/)
+- [Website Speed & AI Search for Contractors, HVAC & Roofing](https://foundfast.online/website-speed-for-contractors-hvac-roofing/)
+- [Website Speed & AI Search for Dentists & Medical Practices](https://foundfast.online/website-speed-for-dentists-medical-practices/)
+- [Website Speed & AI Search for Law Firms](https://foundfast.online/website-speed-for-law-firms/)
+- [How to Get Cited by ChatGPT, Perplexity & Google AI Overviews (Guide)](https://foundfast.online/blog/how-to-get-cited-by-chatgpt-perplexity-google-ai-overviews/)
 - [XML Sitemap](https://foundfast.online/sitemap.xml)
 - [Crawler Permissions](https://foundfast.online/robots.txt)
 
